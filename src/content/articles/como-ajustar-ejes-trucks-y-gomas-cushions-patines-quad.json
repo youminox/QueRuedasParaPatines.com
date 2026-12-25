@@ -1,0 +1,225 @@
+{
+  "id": 50,
+  "slug": "como-ajustar-ejes-trucks-y-gomas-cushions-patines-quad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patines-cuatro-ruedas",
+  "title": "Cómo Ajustar los Trucks y Gomas (Cushions) en Quad",
+  "metaDescription": "Si tus patines de 4 ruedas nuevos no giran al inclinarte, los trucks vienen apretados de fábrica: aprende a regular el kingpin y elegir dureza de bushings.",
+  "primaryKeyword": "como ajustar ejes trucks gomas patines quad",
+  "secondaryKeywords": [
+    "como ajustar ejes trucks gomas patines quad amazon",
+    "como ajustar ejes trucks gomas patines quad espana",
+    "como ajustar ejes trucks gomas patines quad opiniones",
+    "sonic pro skate tool"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como ajustar ejes trucks gomas patines quad.",
+  "amazonBrandsModels": [
+    "Sonic Pro Skate Tool",
+    "Sure-Grip Super Cushions"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "57–65 mm (quad estándar)",
+    "durometer": "Cushions 72A–93A",
+    "skateType": "Patines de 4 ruedas (Quad)",
+    "bearingStandard": "608 / Eje kingpin 3/8\" o métrico",
+    "idealSurface": "Pista cubierta, baile y calle"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1803,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar los trucks de unos patines quad, afloja la tuerca del kingpin en sentido antihorario en cuartos de vuelta (90 grados) con una llave de 14 mm o 9/16\" hasta que puedas comprimir ligeramente las gomas (cushions) con la mano y girar inclinándote sin levantar las ruedas. Si pesas menos de 60 kg o buscas giros ágiles y sigues sintiendo el eje duro, cambia los cushions de fábrica por unos de dureza 78A–82A.",
+  "comparisonTable": {
+    "caption": "Guía rápida de dureza de cushions (gomas de suspensión) según peso y estilo",
+    "headers": [
+      "Dureza del Cushion",
+      "Peso recomendado",
+      "Sensación de giro",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "72A – 78A (Muy blando)",
+        "Menos de 58 kg",
+        "Respuesta inmediata con mínima inclinación",
+        "Jam skating, baile, niños y patinadores ligeros"
+      ],
+      [
+        "79A – 82A (Blando / Medio)",
+        "58 – 72 kg",
+        "Equilibrio entre agilidad y retorno estable",
+        "Patín urbano, transiciones suaves y carving"
+      ],
+      [
+        "85A – 88A (Medio / Firme)",
+        "73 – 88 kg",
+        "Estabilidad firme en velocidad sin flaneo",
+        "Roller derby, skatepark y rutas rápidas"
+      ],
+      [
+        "90A – 93A (Duro)",
+        "Más de 88 kg",
+        "Máxima sujeción sin mordida de rueda (wheel bite)",
+        "Saltos en rampa, patinadores altos o pesados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sonic Pro Skate Tool",
+      "badge": "Herramienta Imprescindible",
+      "bestFor": "Patinadores quad que necesitan ajustar kingpin, tuercas de ruedas y freno en ruta",
+      "diameterOrSize": "Vasos 9/16\", 1/2\" y 3/8\"",
+      "durometerOrSpec": "Acero endurecido + extractor",
+      "discipline": "Mantenimiento Quad y Línea",
+      "priceRange": "18–26 €/$",
+      "keySpecs": [
+        "Llave de vaso de 9/16\" (14 mm) para la tuerca del kingpin",
+        "Llave de 1/2\" (13 mm) para tuercas de ejes de rueda",
+        "Llave Allen de 4 mm y 5 mm integrada para frenos y planchas",
+        "Diseño compacto que cabe en cualquier riñonera o mochila"
+      ],
+      "pros": [
+        "Evita redondear las tuercas de bloqueo de nailon del kingpin",
+        "Sirve tanto para patines quad clásicos como para ejes de skate",
+        "Mango ergonómico que permite hacer palanca sin dañar los nudillos"
+      ],
+      "cons": [
+        "No incluye llave fija plana de 15/16\" para tuercas de toe stop imperiales gruesas",
+        "Algo más voluminosa que una llave en Y de bolsillo básica"
+      ],
+      "analysis": "Ajustar los trucks con unos alicates o una llave inglesa mal encajada es la forma más rápida de redondear la tuerca del kingpin y dejar el patín inutilizable hasta cortarla. La Sonic Pro Skate Tool resuelve ese problema de raíz porque incorpora el vaso exacto de 9/16 de pulgada que calza sobre las tuercas estándar de la mayoría de planchas quad (Riedell, Sure-Grip, Moxi, Chaya y Impala). Su mango largo ofrece la palanca necesaria para vencer el anillo de nailon de las tuercas autoblocantes sin esfuerzo, permitiendo hacer cuartos de vuelta precisos en ambos patines. Además, el vaso de 1/2 pulgada te permite verificar en segundos que las ruedas giran libres sin rozar el separador, todo con una sola pieza metálica robusta.",
+      "queryES": "Sonic Pro Skate Tool llave patines",
+      "queryUS": "Sonic Pro Skate Tool quad roller skates"
+    },
+    {
+      "name": "Sure-Grip Super Cushions",
+      "badge": "Mejor Mejora Barata",
+      "bestFor": "Sustituir gomas de fábrica rígidas en patines de iniciación y gama media",
+      "diameterOrSize": "Estándar Barrel / Conical",
+      "durometerOrSpec": "Uretano 72A, 79A, 85A, 93A",
+      "discipline": "Quad Urbano / Baile / Derby",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Pack completo de 8 gomas (4 superiores y 4 inferiores para un par)",
+        "Uretano de alto rebote que recupera el centro tras cada curva",
+        "Disponibles en formato Barrel (barril) o Barrel + Cone (cónico)",
+        "Código de colores claro: azul 72A, rojo 79A, amarillo 85A, morado 93A"
+      ],
+      "pros": [
+        "Transforman por completo la maniobrabilidad de un patín básico por poco dinero",
+        "Rebote vivo y progresivo frente al plástico reseco de serie",
+        "Compatibles con la gran mayoría de kingpins estándar tras ajustar arandelas"
+      ],
+      "cons": [
+        "Algunos modelos de plancha europea (como Chaya Shari) requieren recortar 1–2 mm o usar su formato específico",
+        "El modelo cónico puede requerir copas de arandela más pequeñas"
+      ],
+      "analysis": "Muchos patinadores novatos piensan que no saben girar en quad cuando el verdadero culpable son las gomas de fábrica. Los patines de entrada suelen montar cushions de goma sintética muy dura (90A o superior) que apenas se comprimen bajo 65 kg de peso. Instalar un juego de Sure-Grip Super Cushions en dureza 79A (rojos) o 85A (amarillos) cambia el comportamiento del patín en cinco minutos: el uretano de alto rebote permite inclinar el tobillo, activar los ejes y sentir que las cuatro ruedas siguen la curva sin tener que levantar la puntera. Es la actualización con mayor retorno por euro invertido en cualquier patín de cuatro ruedas.",
+      "queryES": "Sure-Grip Super Cushions gomas patines quad",
+      "queryUS": "Sure-Grip Super Cushions roller skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-patines-nuevos-no-giran",
+      "heading": "Por qué los patines quad nuevos vienen bloqueados de fábrica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando sacas unos patines de cuatro ruedas de la caja, es habitual notar que avanzan como sobre raíles y que, por mucho que inclines el peso hacia un lado, el patín sigue recto. Los fabricantes aprietan la tuerca del kingpin en exceso durante el ensamblaje para evitar que las piezas se suelten durante el transporte y para ofrecer una falsa sensación de estabilidad inicial en tienda.",
+        "El problema es que unos trucks excesivamente apretados aplastan las gomas (cushions o bushings) contra las arandelas metálicas. Sin espacio para comprimirse, el eje no puede pivotar dentro de la copa de pivote (pivot cup), obligando al patinador a levantar constantemente las ruedas delanteras para cambiar de dirección. Esto genera fatiga en los tobillos y malas posturas desde el primer día."
+      ],
+      "bullets": [
+        "Síntoma claro de exceso de apriete: las ruedas no giran si apoyas el peso en el borde interior o exterior.",
+        "Otro indicio: los cushions sobresalen deformados o abombados por los bordes de la arandela.",
+        "Aflojar un cuarto de vuelta suele liberar la suspensión de inmediato."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Nunca dejes la tuerca del kingpin tan suelta que el anillo de nailon (la goma azul o blanca de la rosca) no llegue a morder el tornillo. Si la tuerca gira con los dedos, corre riesgo de salirse patinando."
+      }
+    },
+    {
+      "id": "paso-a-paso-ajustar-kingpin",
+      "heading": "Paso a paso: cómo regular el kingpin con precisión",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar nada, comprueba el estado actual presionando cada rueda lateralmente con la mano o inclinando la bota sobre una alfombra. Si no percibes ningún juego elástico, necesitarás tu llave de patines (normalmente vaso de 9/16\" o 14 mm). Trabaja siempre por cuartos de vuelta (90 grados) y aplica exactamente el mismo ajuste en los cuatro ejes (dos delanteros y dos traseros) para mantener una respuesta simétrica.",
+        "Después de cada cuarto de vuelta en sentido contrario a las agujas del reloj, ponte los patines en una superficie segura y realiza giros amplios en forma de S (carving) sin despegar las ocho ruedas del suelo. El punto óptimo aparece cuando puedes trazar un círculo suave inclinando las rodillas y los tobillos sin sentir que el patín vibra o tambalea a velocidad media."
+      ],
+      "bullets": [
+        "Paso 1: Afloja todas las tuercas del kingpin 1/4 de vuelta en sentido antihorario.",
+        "Paso 2: Comprueba que las arandelas metálicas superiores no giran libres con los dedos; si bailan, vuelve a apretar un poco.",
+        "Paso 3: Prueba en el suelo haciendo círculos; si sigue rígido, repite otro cuarto de vuelta.",
+        "Paso 4: Verifica que al girar al máximo la rueda no toque la suela de la bota (wheel bite)."
+      ]
+    },
+    {
+      "id": "diferencia-barrel-vs-cone-y-arandelas",
+      "heading": "Cushions tipo barril vs cónicos y el papel de las arandelas",
+      "level": 2,
+      "paragraphs": [
+        "No todas las gomas tienen la misma geometría. Las configuraciones estándar suelen usar dos gomas cilíndricas (barrel/barrel) o una combinación de barril abajo (junto a la plancha) y cono arriba (junto a la tuerca). El formato doble barril ofrece mayor superficie de contacto y un retorno firme al centro, ideal para calle, skatepark y patinaje de velocidad o derby.",
+        "El formato cónico en la parte superior reduce la cantidad de uretano cerca del borde, permitiendo inclinaciones más profundas con menos fuerza lateral. Es el favorito en baile, slalom y patinaje artístico recreativo. Recuerda que si cambias de barril a cónico también debes cambiar la arandela superior por una de diámetro adecuado para no dañar el uretano al comprimirlo."
+      ],
+      "bullets": [
+        "Barrel + Barrel: máxima estabilidad en línea recta y recepción de saltos.",
+        "Barrel + Cone: respuesta rápida para giros cerrados, transiciones y pasos de baile.",
+        "Copas de pivote (pivot cups): si escuchas un clic o crujido al girar, lubrica el hueco del pivote con unas gotas de cera o jabón seco, nunca aceite líquido."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-cuando-cambiar-gomas",
+      "heading": "Cuándo cambiar las gomas y evitar la mordida de rueda",
+      "level": 2,
+      "paragraphs": [
+        "El uretano de los cushions envejece con el uso, el calor y la compresión continua. Si notas grietas finas alrededor de las arandelas, si el patín tiende a irse hacia un lado aunque no inclines el peso o si la goma se queda aplastada y ha perdido elasticidad, ha llegado el momento de sustituir el juego completo.",
+        "Al instalar gomas más blandas, presta atención al espacio entre la rueda y la bota. Si llevas ruedas anchas de exterior (como 65 mm) y cushions muy blandos (72A–78A), un giro brusco podría hacer que la goma de la rueda roce contra la suela, frenándote en seco. En ese caso, sube un punto la dureza del cushion o añade medio giro al kingpin."
+      ],
+      "bullets": [
+        "Revisa el estado de las gomas cada 3 a 6 meses si patinas varias veces por semana.",
+        "Nunca aprietes la tuerca del kingpin hasta deformar la goma para compensar unos cushions demasiado blandos.",
+        "Lleva siempre tu llave de patines en las primeras tres salidas tras cambiar cushions hasta encontrar tu punto exacto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar repuestos para tus ejes quad",
+    "paragraphs": [
+      "Antes de pedir un juego de cushions nuevos, mide la altura de tus gomas actuales y verifica si tu plancha usa kingpin estándar de 3/8 de pulgada o tornillería métrica especial. Marcas como Sure-Grip, Riedell y Moxi comparten compatibilidad casi universal con los juegos estándar de barril y cono, mientras que algunas planchas compuestas europeas utilizan gomas ligeramente más bajas.",
+      "Invierte siempre en una llave de patines dedicada con vaso de 9/16 pulgadas y 1/2 pulgada antes de experimentar con llaves fijas de ferretería. Un buen ajuste de ejes transforma por completo unos patines quad económicos, aportando seguridad en los giros y reduciendo la sobrecarga en rodillas y tobillos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto debo aflojar la tuerca del kingpin al estrenar patines?",
+      "answer": "Empieza aflojando solo un cuarto de vuelta (90 grados) en los cuatro ejes y prueba a patinar. Si siguen rígidos, afloja otro cuarto de vuelta. Nunca superes el punto en que la arandela baila suelta o el anillo de nailon de la tuerca deja de tocar la rosca del tornillo."
+    },
+    {
+      "question": "¿Por qué me chirrían los patines quad al inclinarme para girar?",
+      "answer": "El chirrido suele producirse por la fricción en seco entre la punta del truck y el pivot cup de plástico, o entre la goma del cushion y la arandela metálica. Desmonta el eje, limpia el polvo y frota un poco de jabón de pastilla seco o cera de skate en el interior del pivot cup."
+    },
+    {
+      "question": "¿Puedo llevar los ejes delanteros más flojos que los traseros?",
+      "answer": "Sí, muchos patinadores de calle y derby llevan el truck delantero ligeramente más suelto (un cuarto de vuelta menos) para iniciar el giro con agilidad, manteniendo el trasero un poco más firme para ganar estabilidad en la salida de la curva."
+    },
+    {
+      "question": "¿Qué pasa si aprieto demasiado unas gomas blandas?",
+      "answer": "Aplastar unas gomas 78A para intentar que se comporten como unas 88A destruye la estructura interna del uretano, provoca grietas prematuras y elimina el rebote progresivo. Si necesitas más firmeza, cambia a unos cushions de mayor dureza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patines-4-ruedas-quad-adultos",
+    "mejores-patines-4-ruedas-principiantes",
+    "mejores-patines-4-ruedas-calle-exterior",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

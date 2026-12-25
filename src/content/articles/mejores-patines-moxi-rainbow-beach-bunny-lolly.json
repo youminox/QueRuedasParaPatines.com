@@ -1,0 +1,289 @@
+{
+  "id": 151,
+  "slug": "mejores-patines-moxi-rainbow-beach-bunny-lolly",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "patines-cuatro-ruedas",
+  "title": "Patines Moxi: Diferencias entre Rainbow, Beach Bunny y Lolly",
+  "metaDescription": "Comparativa completa de la gama Moxi Skates en Amazon: Rainbow Rider, Beach Bunny, Panther y Lolly en ante, además de sus ruedas Gummy 65mm y Fundae.",
+  "primaryKeyword": "mejores patines moxi modelos",
+  "secondaryKeywords": [
+    "mejores patines moxi modelos amazon",
+    "mejores patines moxi modelos espana",
+    "mejores patines moxi modelos opiniones",
+    "moxi rainbow rider"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para comparar y comprar mejores patines moxi modelos en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Moxi Rainbow Rider",
+    "Moxi Beach Bunny",
+    "Moxi Panther",
+    "Moxi Lolly",
+    "Moxi Gummy"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "58 mm a 65 mm",
+    "durometer": "78A exterior / 82A recreativo",
+    "skateType": "Patines de 4 ruedas (quad)",
+    "bearingStandard": "608 estándar (eje 8 mm)",
+    "idealSurface": "Asfalto, paseo marítimo y skatepark"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "10 min de lectura",
+  "wordCount": 1930,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de la gama Moxi Skates, el Rainbow Rider es el modelo de iniciación económica con plancha de aluminio básica y freno fijo; el Beach Bunny sube el nivel con mejor acolchado, ruedas 78A para calle y toe stop regulable; el Panther añade exterior de ante auténtico más resistente a rozaduras; y el Lolly es el icono profesional en ante suave hecho en EE. UU., mucho más flexible, ligero y con ruedas Moxi Gummy 65 mm de serie.",
+  "comparisonTable": {
+    "caption": "Comparativa de los principales modelos de patines quad Moxi y sus especificaciones",
+    "headers": [
+      "Modelo Moxi",
+      "Material de bota",
+      "Plancha / Chasis",
+      "Ruedas de serie",
+      "Freno (Toe Stop)",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Moxi Rainbow Rider",
+        "Vinilo acolchado",
+        "Aluminio fundido básico",
+        "58×40 mm 82A",
+        "Fijo con tornillo",
+        "100–130 €/USD"
+      ],
+      [
+        "Moxi Beach Bunny",
+        "Vinilo rígido Drum-Dyed",
+        "Aluminio Marvel",
+        "58×33 mm 78A",
+        "Regulable con rosca",
+        "150–185 €/USD"
+      ],
+      [
+        "Moxi Panther",
+        "Ante auténtico (suede)",
+        "Aluminio Marvel",
+        "58×33 mm 78A",
+        "Regulable con rosca",
+        "210–245 €/USD"
+      ],
+      [
+        "Moxi Lolly",
+        "Ante suave sin rigidez",
+        "Nylon reforzado PowerDyne Thrust",
+        "Moxi Gummy 65 mm 78A",
+        "Regulable con rosca",
+        "320–380 €/USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Moxi Rainbow Rider",
+      "badge": "Iniciación Económica",
+      "bestFor": "Principiantes que buscan estética Moxi con presupuesto contenido",
+      "diameterOrSize": "58 mm × 40 mm",
+      "durometerOrSpec": "82A recreativo",
+      "discipline": "Quad paseo básico / Iniciación",
+      "priceRange": "100–130 €/$",
+      "keySpecs": [
+        "Bota alta de vinilo con buen acolchado en tobillo",
+        "Plancha de aluminio resistente al peso adulto",
+        "Ruedas anchas de 58×40 mm en dureza 82A",
+        "Rodamientos ABEC 5 estándar"
+      ],
+      "pros": [
+        "Precio mucho más accesible que el resto del catálogo Moxi",
+        "Estabilidad inicial muy noble gracias al ancho de 40 mm",
+        "Estética cuidada con colores vivos y acabados limpios"
+      ],
+      "cons": [
+        "Freno delantero fijo (no permite ajustar la altura ni poner tacos pro)",
+        "Las ruedas 82A vibran más en asfalto rugoso que las 78A del Beach Bunny"
+      ],
+      "analysis": "El Moxi Rainbow Rider nació como puerta de entrada a la marca para quienes no querían empezar gastando casi 200 euros. Su bota de vinilo tiene un soporte bastante firme en el tobillo, algo que agradecen quienes dan sus primeros pasos sobre cuatro ruedas. Sin embargo, para abaratar costes, incorpora un freno de campana fijo sujeto con un tornillo central en lugar de una rosca regulable, y unas ruedas de 82A ligeramente más firmes que las de sus hermanos mayores. Para paseos tranquilos por explanadas lisas, parques o carriles bici cuidados cumple de sobra, pero si piensas meterte en skatepark o asfalto muy roto pronto pedirás mejorar ruedas y freno.",
+      "queryES": "Moxi Rainbow Rider patines 4 ruedas",
+      "queryUS": "Moxi Rainbow Rider roller skates"
+    },
+    {
+      "name": "Moxi Beach Bunny",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Patinaje recreativo en calle, paseos habituales y primeros giros",
+      "diameterOrSize": "58 mm × 33 mm",
+      "durometerOrSpec": "78A exterior con purpurina",
+      "discipline": "Quad calle / Urbano / Baile suave",
+      "priceRange": "150–185 €/$",
+      "keySpecs": [
+        "Plancha de aluminio Marvel con toe stop regulable",
+        "Ruedas Moxi 58 mm 78A blandas para exterior",
+        "Forro interior Dri-Lex que evacua la humedad",
+        "Incluye punteras protectoras a juego en la caja"
+      ],
+      "pros": [
+        "Ya incluye freno regulable compatible con tacos de recambio estándar",
+        "Ruedas mucho más suaves y ágiles en calle que las del Rainbow",
+        "Gran relación calidad-precio dentro de la gama media"
+      ],
+      "cons": [
+        "La bota de vinilo es rígida al principio y requiere varias sesiones para amoldarse",
+        "El vinilo se marca con facilidad si raspas en caídas sobre asfalto"
+      ],
+      "analysis": "El Moxi Beach Bunny es probablemente el modelo más equilibrado para la mayoría de patinadores que compran en Amazon. Por unos 40 o 50 euros más que el Rainbow Rider, das un salto técnico enorme: ganas una plancha Marvel con freno delantero regulable (vital para ajustar tu ángulo de frenada o montar frenos grandes de skatepark), unas ruedas de 58×33 mm en 78A mucho más cómodas en asfalto y un forro interno más transpirable. Su único peaje es la rigidez inicial de la bota de vinilo, que tarda unas cuatro o cinco salidas en suavizarse alrededor del tobillo, aunque a cambio ofrece un soporte lateral excelente.",
+      "queryES": "Moxi Beach Bunny patines 4 ruedas",
+      "queryUS": "Moxi Beach Bunny roller skates"
+    },
+    {
+      "name": "Moxi Panther",
+      "badge": "Durabilidad Urbana",
+      "bestFor": "Quienes patinan en calle dura y skatepark ocasional",
+      "diameterOrSize": "58 mm × 33 mm",
+      "durometerOrSpec": "78A exterior",
+      "discipline": "Quad calle / Skatepark iniciación",
+      "priceRange": "210–245 €/$",
+      "keySpecs": [
+        "Exterior en ante auténtico negro resistente a rozaduras",
+        "Misma plancha de aluminio Marvel con freno regulable",
+        "Lengüeta acolchada y forro interior estampado",
+        "Ruedas 58 mm 78A y rodamientos ABEC 5"
+      ],
+      "pros": [
+        "El ante soporta caídas y roces mucho mejor que el vinilo",
+        "Mantiene el soporte firme en el tobillo propio del chasis Beach Bunny",
+        "Se adapta mejor al empeine tras las primeras semanas de uso"
+      ],
+      "cons": [
+        "Más pesado que el Lolly por llevar plancha de aluminio y refuerzo interno",
+        "El ante negro requiere cepillo específico si lo ensucias de polvo"
+      ],
+      "analysis": "El Moxi Panther comparte la arquitectura interna y la plancha Marvel del Beach Bunny, pero sustituye la capa exterior de vinilo por ante genuino. Ese cambio marca una gran diferencia si patinas en exteriores abrasivos o te animas a probar rampas y bordillos: mientras el vinilo se pela con un raspón, el ante apenas se marca y envejece con mucha dignidad. Conserva además el refuerzo interno que da firmeza al tobillo, situándose justo a mitad de camino entre la rigidez del Beach Bunny y la flexibilidad total del Lolly.",
+      "queryES": "Moxi Panther patines quad ante",
+      "queryUS": "Moxi Panther roller skates suede"
+    },
+    {
+      "name": "Moxi Lolly",
+      "badge": "Icono Profesional",
+      "bestFor": "Rutas largas, roller dance y patinadores avanzados",
+      "diameterOrSize": "65 mm × 40 mm (Moxi Gummy)",
+      "durometerOrSpec": "78A exterior extra blando",
+      "discipline": "Quad rutas / Baile / Skatepark con upgrade",
+      "priceRange": "320–380 €/$",
+      "keySpecs": [
+        "Bota de ante suave fabricada por Riedell en EE. UU.",
+        "Plancha PowerDyne Thrust de nylon reforzado ultra ligera",
+        "Ruedas Moxi Gummy 65 mm 78A de serie para calle",
+        "Rodamientos Kwik ABEC 5 de giro suave"
+      ],
+      "pros": [
+        "Comodidad tipo guante desde el primer día sin rozaduras",
+        "Mucho más ligero que los modelos con plancha de aluminio",
+        "Ruedas grandes de 65 mm ideales para devorar kilómetros en asfalto"
+      ],
+      "cons": [
+        "Precio elevado casi el doble que el Beach Bunny",
+        "Menor sujeción rígida en el tobillo para principiantes absolutos"
+      ],
+      "analysis": "El Moxi Lolly es el modelo legendario que popularizó la marca en todo el mundo. Fabricado en ante natural flexible sin apenas refuerzos rígidos en la caña, se moldea al contorno exacto de tu pie y tobillo como un calzado artesanal. Al combinarlo con la plancha PowerDyne Thrust de nylon y las enormes ruedas Moxi Gummy de 65 mm y 78A, el conjunto resulta sorprendentemente ligero y cómodo para rutas de muchos kilómetros o sesiones fluidas de baile. Eso sí, si tienes poca fuerza en los tobillos o prefieres una bota que te sujete como una férula, el Panther o el Beach Bunny te darán mayor sensación de control inicial.",
+      "queryES": "Moxi Lolly patines quad ante",
+      "queryUS": "Moxi Lolly roller skates"
+    },
+    {
+      "name": "Moxi Gummy 65mm 78A",
+      "badge": "Recambio Original",
+      "bestFor": "Mejorar cualquier patín quad para rodar sobre asfalto roto",
+      "diameterOrSize": "65 mm × 40 mm",
+      "durometerOrSpec": "78A blando",
+      "discipline": "Quad exterior / Rutas",
+      "priceRange": "45–60 €/$ (pack 4) / 90–110 €/$ (pack 8)",
+      "keySpecs": [
+        "Las ruedas de serie que equipa el Moxi Lolly",
+        "Ancho de 40 mm para estabilidad máxima en calle",
+        "Compuesto 78A que absorbe grietas y piedritas",
+        "Compatible con rodamientos 608 estándar"
+      ],
+      "pros": [
+        "Transforman inmediatamente la suavidad de un Beach Bunny o Rainbow",
+        "Gran pisada estable para patinar al aire libre",
+        "Colores combinables con toda la línea Moxi"
+      ],
+      "cons": [
+        "Más pesadas y anchas que unas Moxi Fundae o Radar Energy",
+        "Menos ágiles para trucos de pie cerrado"
+      ],
+      "analysis": "Si ya tienes unos patines de iniciación y quieres experimentar la suavidad por la que es famoso el Lolly sin gastar 350 euros, montar unas ruedas Moxi Gummy 65 mm 78A (o alternativamente unas Moxi Fundae si buscas un híbrido calle-skatepark) es la mejora más directa que puedes hacer. Su enorme volumen de uretano blando filtra las vibraciones del asfalto rugoso y da mucha confianza en rutas exteriores.",
+      "queryES": "Moxi Gummy 65mm 78A ruedas patines",
+      "queryUS": "Moxi Gummy 65mm 78A roller skate wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-bota-vinilo-vs-ante",
+      "heading": "Vinilo frente a ante: la diferencia que más notas al calzarte unos Moxi",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar los cuatro modelos principales de Moxi, la división real está en el material de la bota. Tanto el Rainbow Rider como el Beach Bunny utilizan vinilo sintético con refuerzo interno. Este material aporta un soporte firme en el tobillo desde el primer minuto, pero no cede con el calor del pie igual que la piel y exige un periodo de adaptación de varias salidas.",
+        "El Panther y el Lolly apuestan por ante natural (suede), aunque con comportamientos distintos: el Panther mantiene un forro acolchado robusto ideal para calle dura y saltos, mientras que el Lolly es casi pura piel flexible sin refuerzo plástico, permitiendo flexionar el tobillo con total libertad para bailar o hacer rutas cómodas."
+      ]
+    },
+    {
+      "id": "plancha-aluminio-vs-nylon",
+      "heading": "Plancha de aluminio Marvel frente a nylon PowerDyne Thrust",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente asume que el aluminio siempre es mejor que el nylon, pero en patines quad depende de la calidad del polímero. La plancha Marvel de aluminio que montan el Beach Bunny y el Panther es sólida y estable, aunque añade algo de peso bajo el pie.",
+        "La PowerDyne Thrust del Lolly está fabricada en nylon reforzado de alta resistencia: flexiona ligeramente para absorber vibraciones, reduce varios cientos de gramos en el par completo y aguanta sin problemas a patinadores de peso medio. Solo en saltos agresivos continuos de skatepark conviene plantearse a largo plazo una plancha metálica de gama alta."
+      ]
+    },
+    {
+      "id": "ruedas-moxi-gummy-vs-fundae",
+      "heading": "Ruedas de serie: de las 58 mm recreativas a las Gummy 65 mm y Fundae",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas que vienen montadas definen dónde disfrutarás más tus patines recién sacados de la caja. Las 58×33 mm 78A del Beach Bunny y Panther son un punto medio muy agradecido: suficientemente blandas para la calle y suficientemente estrechas para girar con soltura.",
+        "Las Moxi Gummy de 65×40 mm que trae el Lolly están pensadas para paseos largos y asfalto malo; si después quieres probar el skatepark con ese mismo patín, la propia marca ofrece las Moxi Fundae (57 mm, dureza híbrida cercana a 92A), que permiten deslizar en rampa sin volverse incómodas en aceras lisas."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Antes de tu primera salida en unos Moxi nuevos, revisa con una llave skate las ocho tuercas de las ruedas y ajusta los cushions (gomas de los ejes) un cuarto de vuelta si notas que el patín apenas gira al inclinar el peso."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con la talla y elegir tu Moxi en Amazon",
+    "paragraphs": [
+      "El error número uno al comprar patines Moxi por internet es pedir tu talla habitual de zapatilla deportiva sin consultar la tabla en centímetros (mondopoint) del modelo concreto. Moxi utiliza tallaje americano femenino de referencia (por ejemplo, una talla 7 US suele equivaler a un 38–39 EU según el modelo), y el tallaje del Rainbow Rider no coincide exactamente con el del Lolly.",
+      "Mide siempre tu pie descalzo apoyando el talón contra una pared sobre un folio, marca el dedo más largo y compara esa medida en milímetros con la guía oficial de Moxi. En botas de ante como el Lolly o el Panther, busca un ajuste ceñido sin que los dedos toquen la punta con dolor, porque el ante cederá unos milímetros a lo ancho tras las primeras sesiones; en el Beach Bunny de vinilo, si tienes el pie muy ancho, ten en cuenta que su horma es algo estrecha."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia práctica entre Moxi Beach Bunny y Moxi Panther?",
+      "answer": "Comparten la misma plancha de aluminio Marvel, el mismo freno regulable y las mismas ruedas 58 mm 78A. La diferencia clave es el material exterior: el Beach Bunny es de vinilo rígido (más sensible a raspones pero muy colorido) y el Panther es de ante negro auténtico, mucho más resistente a caídas y roces en calle o skatepark."
+    },
+    {
+      "question": "¿Merece la pena pagar la diferencia por el Moxi Lolly si soy principiante?",
+      "answer": "Solo si tienes claro que vas a patinar mucho al aire libre y priorizas la ligereza y la comodidad inmediata del ante suave. Sin embargo, muchos principiantes agradecen el mayor soporte lateral en el tobillo que ofrecen el Beach Bunny o el Panther mientras fortalecen la musculatura."
+    },
+    {
+      "question": "¿Los Moxi Rainbow Rider sirven para skatepark?",
+      "answer": "No son recomendables para skatepark. Su freno delantero es fijo con tornillo y su plancha básica no está pensada para recibir impactos fuertes de saltos o montar bloques de grindado. Para iniciarte en rampa elige al menos el Beach Bunny o el Panther."
+    },
+    {
+      "question": "¿Cómo se limpian los patines Moxi de ante (Lolly y Panther)?",
+      "answer": "Nunca los mojes bajo el grifo ni los metas en la lavadora. Usa un cepillo específico de cerdas suaves o goma para ante en seco para retirar el polvo y revitalizar el pelo de la piel. Para manchas puntuales, aplica una goma de borrar para ante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patines-4-ruedas-quad-adultos",
+    "mejores-patines-4-ruedas-principiantes",
+    "mejores-patines-4-ruedas-calle-exterior",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

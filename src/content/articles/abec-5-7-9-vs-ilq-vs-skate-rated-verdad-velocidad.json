@@ -1,0 +1,216 @@
+{
+  "id": 34,
+  "slug": "abec-5-7-9-vs-ilq-vs-skate-rated-verdad-velocidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodamientos-frenos-herramientas",
+  "title": "ABEC 5, 7, 9 vs ILQ vs Skate-Rated: La Verdad Real",
+  "metaDescription": "Por qué un ABEC 9 barato no te hará ir más rápido que un Bones Reds: qué mide realmente la escala industrial ABEC y qué importa al patinar.",
+  "primaryKeyword": "diferencia abec 5 7 9 ilq rodamientos patines",
+  "secondaryKeywords": [
+    "diferencia abec 5 7 9 ilq rodamientos patines amazon",
+    "diferencia abec 5 7 9 ilq rodamientos patines espana",
+    "diferencia abec 5 7 9 ilq rodamientos patines opiniones",
+    "bones reds"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre diferencia abec 5 7 9 ilq rodamientos patines.",
+  "amazonBrandsModels": [
+    "Bones Reds",
+    "Rollerblade Twincam ILQ-9 Pro"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "Estándar 608 (22×8×7 mm)",
+    "durometer": "Acero cromado / Cerámica Si3N4",
+    "skateType": "Patines en línea y quad",
+    "bearingStandard": "ABEC / ILQ / Skate-Rated",
+    "idealSurface": "Asfalto urbano, pista y slalom"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1551,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La escala ABEC (1, 3, 5, 7, 9) solo mide tolerancias geométricas de mecanizado para maquinaria industrial de alta velocidad (20.000+ RPM), no la rapidez ni la durabilidad en patinaje. A 30 km/h una rueda de 80 mm gira apenas a 1.990 RPM. Un rodamiento Skate-Rated como Bones Reds o un Twincam ILQ-7/9 con acero de calidad, buena jaula y lubricación correcta rueda más suave y dura más que un ABEC 9 genérico.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre escalas ABEC, ILQ y Skate-Rated en patinaje",
+    "headers": [
+      "Sistema / Escala",
+      "Qué mide realmente",
+      "Niveles habituales",
+      "Uso real en patines",
+      "Limitación principal"
+    ],
+    "rows": [
+      [
+        "ABEC (Annular Bearing Engineering Committee)",
+        "Tolerancia dimensional de pistas y anillos en micras",
+        "ABEC 1, 3, 5, 7, 9",
+        "Referencia básica de precisión; no evalúa impactos",
+        "Ignora calidad del acero, jaula, sellado y cargas laterales"
+      ],
+      [
+        "ILQ (InLine Qualified - Twincam)",
+        "Estándar específico para patinaje en línea (6 bolas en ILQ-9 Pro)",
+        "ILQ-5, ILQ-7, ILQ-9",
+        "Muy común en Rollerblade, K2 y Powerslide de gama media-alta",
+        "Marca registrada; no es un estándar universal de laboratorio"
+      ],
+      [
+        "Skate-Rated (Bones Bearings)",
+        "Diseño integral para cargas axiales, suciedad e impactos",
+        "Reds, Super Reds, Swiss",
+        "Referencia en freeskate, agresivo, quad y skatepark",
+        "Sin número ABEC visible; requiere fiarse del fabricante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bones Reds (Pack 16 unidades)",
+      "badge": "Referencia Skate-Rated",
+      "bestFor": "Patinadores urbanos, quad y fitness que buscan rodamiento rápido y fácil de limpiar",
+      "diameterOrSize": "608 (22×8×7 mm)",
+      "durometerOrSpec": "Skate-Rated · Acero cromado",
+      "discipline": "Freeskate / Quad / Urbano",
+      "priceRange": "32–42 €/$",
+      "keySpecs": [
+        "Escudo único de goma roja sin contacto desmontable",
+        "Jaula de nailon de alta velocidad con baja fricción",
+        "Pre-lubricados con aceite sintético Speed Cream",
+        "Tolerancias internas adaptadas a cargas laterales"
+      ],
+      "pros": [
+        "Limpieza y mantenimiento rapidísimos gracias a su tapa extraíble",
+        "Resistencia excelente en giros cerrados, derrapes y saltos",
+        "Rodaje inmediato sin necesidad de rodamientos cerámicos caros"
+      ],
+      "cons": [
+        "No incluye separadores (spacers) en el pack estándar de 16",
+        "El lado abierto requiere montaje mirando hacia el interior de la rueda"
+      ],
+      "analysis": "Bones Reds lleva décadas demostrando por qué el número ABEC no define la velocidad en calle. Fabricados bajo especificaciones Skate-Rated de George Powell, estos rodamientos 608 combinan bolas de acero de alta pureza con una holgura interna ligeramente superior a la industrial para absorber dilataciones térmicas y golpes laterales sin gripar. Su escudo de goma roja sin fricción se retira con la uña o un alfiler en dos segundos, lo que facilita limpiar el polvo urbano y aplicar dos gotas de aceite Speed Cream. En pruebas reales sobre asfalto, un juego de Bones Reds bien mantenido mantiene el giro libre mucho más tiempo que un pack ABEC 9 económico de acero blando.",
+      "queryES": "Bones Reds rodamientos 16 unidades patines",
+      "queryUS": "Bones Reds bearings 16 pack skate"
+    },
+    {
+      "name": "Rollerblade Twincam ILQ-9 Pro",
+      "badge": "Mejor Estándar ILQ",
+      "bestFor": "Rutas largas, fitness rápido y triskates de 100–110 mm",
+      "diameterOrSize": "608 (22×8×7 mm)",
+      "durometerOrSpec": "ILQ-9 · 6 bolas · Gel TK",
+      "discipline": "Fitness / Velocidad / Urbano",
+      "priceRange": "38–50 €/$",
+      "keySpecs": [
+        "Diseño de 6 bolas de mayor diámetro que reparten mejor la carga",
+        "Lubricante TK Racing Gel japonés de baja viscosidad",
+        "Escudo SCRS (S-Channel Rubber Shield) contra polvo y humedad",
+        "Incluye 8 separadores de aluminio de precisión"
+      ],
+      "pros": [
+        "Sellado superior frente a polvo fino y asfalto húmedo",
+        "Menor fricción de rodadura bajo peso corporal alto",
+        "Incluye separadores listos para montar en guías de 8 mm"
+      ],
+      "cons": [
+        "Precio más elevado que unos rodamientos ABEC 7 estándar",
+        "El escudo sellado cuesta algo más de abrir en la primera limpieza"
+      ],
+      "analysis": "El estándar ILQ desarrollado por Twincam nació precisamente para corregir las carencias de la escala ABEC en patinaje. En la versión ILQ-9 Pro, en lugar de montar siete bolas pequeñas, se utilizan seis bolas más grandes que reducen la superficie de contacto con la pista y soportan mejor el peso en frenadas en T o rutas con ruedas grandes de 100 y 110 mm. Vienen lubricados de fábrica con TK Racing Gel, que protege mejor frente a la humedad ocasional que un aceite ultraligero, y su labio sellado SCRS retrasa la entrada de arenilla.",
+      "queryES": "Twincam ILQ-9 Pro rodamientos patines",
+      "queryUS": "Twincam ILQ-9 Pro skate bearings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-mide-realmente-la-escala-abec",
+      "heading": "Qué mide realmente la escala ABEC (y por qué no mide la velocidad)",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas ABEC corresponden al Annular Bearing Engineering Committee, un organismo de la industria estadounidense creado para clasificar la precisión dimensional de rodamientos destinados a motores eléctricos, turbinas y husillos CNC. Un rodamiento ABEC 9 tiene tolerancias de redondez y concentricidad medidas en apenas unas pocas micras, pensadas para girar a más de 20.000 revoluciones por minuto sin vibrar ni sobrecalentarse.",
+        "Al trasladar esa cifra al patinaje ocurre una desconexión física evidente. Incluso rodando a 35 km/h con ruedas de 80 mm, el rodamiento apenas alcanza las 2.320 RPM, es decir, menos del 12% del régimen para el que se diseñó la escala. Además, el estándar ABEC no evalúa la dureza del acero, la calidad de las pistas pulidas, el material de la jaula ni las fuerzas laterales que sufre un patín al girar, saltar o derrapar."
+      ],
+      "bullets": [
+        "ABEC 1 y 3: tolerancias amplias; suficientes para patines infantiles o paseos suaves.",
+        "ABEC 5 y 7: el punto dulce en precisión industrial para patinaje recreativo y fitness.",
+        "ABEC 9: tolerancias mínimas que solo se aprovechan si el acero y el lubricante acompañan."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Un rodamiento ABEC 9 barato fabricado con acero al carbono blando se deforma en el primer salto de acera y gira peor que un ABEC 5 o un Skate-Rated de acero cromado."
+      }
+    },
+    {
+      "id": "ilq-vs-skate-rated-cual-es-la-diferencia",
+      "heading": "ILQ vs Skate-Rated: qué aporta cada estándar específico de patinaje",
+      "level": 2,
+      "paragraphs": [
+        "Ante el abuso comercial del sello ABEC 9 y ABEC 11 (este último ni siquiera existe en la norma oficial), dos grandes fabricantes crearon sus propias referencias orientadas al asfalto. Twincam introdujo la clasificación ILQ (InLine Qualified), apostando por reducir la fricción interna mediante geometrías de seis bolas en sus gamas altas y jaulas resistentes al impacto.",
+        "Por su parte, Bones Bearings popularizó el concepto Skate-Rated. En lugar de perseguir tolerancias microscópicas que se pierden en cuanto entra una mota de polvo o se recibe una carga axial en un giro cerrado, Skate-Rated optimiza la holgura interna, el acabado espejo de las pistas y el uso de escudos desmontables que simplifican la limpieza periódica."
+      ],
+      "bullets": [
+        "ILQ-7 e ILQ-9 destacan por su suavidad inicial y buen sellado frente al polvo fino.",
+        "Skate-Rated prioriza longevidad, resistencia a impactos laterales y facilidad de mantenimiento."
+      ]
+    },
+    {
+      "id": "que-importa-de-verdad-para-ir-mas-rapido",
+      "heading": "Qué determina de verdad la velocidad y fluidez de tus patines",
+      "level": 2,
+      "paragraphs": [
+        "Si sientes que tus patines no corren o se frenan rápido al dejar de impulsar, el problema rara vez está en el número ABEC grabado en la tapa. Más del 80% de la eficiencia de rodadura depende del diámetro de la rueda, de la calidad y rebote del uretano (SHR), de la presión del tornillo sobre los separadores y del estado del lubricante.",
+        "Un separador (spacer) ausente o unas décimas de milímetro más corto de lo debido provoca que, al apretar el eje de la guía, las pistas interiores del rodamiento queden comprimidas lateralmente. En ese escenario, da igual llevar cerámica o ILQ-9: la rueda se frenará en seco al girarla con la mano."
+      ],
+      "bullets": [
+        "Uretano de alto rebote (85A–86A SHR): marca una diferencia enorme frente a ruedas blandas de plástico.",
+        "Separadores precisos de 10,2 mm: permiten apretar los ejes a fondo sin estrangular el giro.",
+        "Limpieza y lubricación: dos gotas de aceite sintético devuelven el giro a unos rodamientos ruidosos."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-comprar-rodamientos",
+      "heading": "Errores frecuentes al comprar rodamientos en internet",
+      "level": 2,
+      "paragraphs": [
+        "El mercado online está lleno de packs llamativos etiquetados como ABEC 11 o Titanium Gold a precios irrisorios. Muchos de estos rodamientos utilizan sellos metálicos remachados imposibles de abrir para limpiar, acero sin temple adecuado que se oxida tras pisar un charco y grasa industrial espesa que frena la rueda desde el primer metro.",
+        "Al elegir un juego nuevo, verifica siempre la medida estándar 608 (22 mm de diámetro exterior, 8 mm de diámetro interior y 7 mm de ancho), salvo que compitas en patinaje de velocidad con ejes especiales micro-bearing 688. Comprar marcas contrastadas como Bones, Twincam, Wicked o Rollerblade garantiza repuestos fiables durante varias temporadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tus rodamientos según tu modalidad",
+    "paragraphs": [
+      "Para patinaje urbano, freeskate, saltos o patines quad en calle, prioriza rodamientos con jaula de nailon y escudo de goma extraíble como Bones Reds o Wicked ABEC 7. Te permitirán desmontar, limpiar el polvo acumulado tras varias salidas y volver a lubricar en quince minutos.",
+      "Si practicas fitness en carril bici o rutas largas con ruedas de 90, 100 o 110 mm, un juego Twincam ILQ-9 Pro o Wicked Freespin ofrece una rodadura muy silenciosa y una retención del lubricante superior. Recuerda montar siempre los separadores entre ambos rodamientos dentro de cada rueda para evitar holguras y desgaste prematuro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Existe realmente la clasificación ABEC 11 en rodamientos?",
+      "answer": "No. La escala oficial del Annular Bearing Engineering Committee termina en ABEC 9. Cualquier rodamiento anunciado como ABEC 11 o ABEC 15 utiliza una etiqueta meramente comercial sin respaldo normativo."
+    },
+    {
+      "question": "¿Notaré diferencia pasando de ABEC 5 a ABEC 9 al patinar?",
+      "answer": "Si ambos rodamientos están limpios, bien lubricados y fabricados con acero de buena calidad, la diferencia de velocidad en calle es prácticamente imperceptible. Notarás mucha más mejora cambiando a ruedas de uretano SHR de 85A."
+    },
+    {
+      "question": "¿Cuántos rodamientos necesito para un par de patines?",
+      "answer": "Cada rueda lleva 2 rodamientos. Un par de patines de 4 ruedas (en línea o quad) necesita 16 rodamientos. Si usas patines triskate de 3 ruedas por pie, necesitarás 12 rodamientos en total."
+    },
+    {
+      "question": "¿Son mejores los rodamientos cerámicos para uso urbano?",
+      "answer": "Para uso urbano no suelen compensar. Aunque las bolas de nitruro de silicio no se oxidan y reducen algo la fricción en pista limpia, son más frágiles ante impactos secos en bordillos y cuestan el triple que unos buenos rodamientos de acero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodamientos-patines-abec-ilq-bones",
+    "mejores-herramientas-kits-limpieza-patines",
+    "bones-reds-rodamientos-patines-analisis-opiniones",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

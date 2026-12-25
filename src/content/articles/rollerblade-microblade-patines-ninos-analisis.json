@@ -1,0 +1,253 @@
+{
+  "id": 85,
+  "slug": "rollerblade-microblade-patines-ninos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patines-en-linea",
+  "title": "Rollerblade Microblade: Análisis Patines Infantiles",
+  "metaDescription": "Todo sobre los Rollerblade Microblade y Microblade Free 3WD para niños: ajuste de 4 tallas, guía híbrida 4×72 mm / 3×80 mm y seguridad del tobillo.",
+  "primaryKeyword": "rollerblade microblade patines ninos",
+  "secondaryKeywords": [
+    "rollerblade microblade patines ninos amazon",
+    "rollerblade microblade patines ninos espana",
+    "rollerblade microblade patines ninos opiniones",
+    "rollerblade microblade"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para comparar y comprar rollerblade microblade patines ninos en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Rollerblade Microblade",
+    "Rollerblade Microblade Free 3WD",
+    "K2 Raider Pro"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "4×72 mm (admite 3×80 mm en guía híbrida)",
+    "durometer": "80A (confort y agarre infantil)",
+    "skateType": "Patines en línea infantiles extensibles (4 tallas)",
+    "bearingStandard": "SG3 (608) con ejes estándar",
+    "idealSurface": "Parques, carril bici, pistas lisas y asfalto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "9 min de lectura",
+  "wordCount": 1872,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los Rollerblade Microblade son la referencia más sólida en patines en línea infantiles extensibles gracias a su chasis monocasco integrado con centro de gravedad bajo, su ajuste real de 4 tallas mediante botón y su guía híbrida capaz de pasar de 4×72 mm a 3×80 mm cuando el niño gana nivel. Frente a modelos de juguetería, sujetan de verdad el tobillo y ruedan suave sin atascarse.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Rollerblade Microblade frente a sus rivales directos infantiles",
+    "headers": [
+      "Modelo",
+      "Configuración ruedas",
+      "Sistema de ajuste",
+      "Cierres",
+      "Soporte de tobillo",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Rollerblade Microblade",
+        "4×72 mm 80A (híbrida 3×80)",
+        "Botón lateral (4 tallas)",
+        "Carraca + velcro 45° + cordones",
+        "Alto (caña integrada)",
+        "95–120 €/$"
+      ],
+      [
+        "Rollerblade Microblade Free 3WD",
+        "3×76 mm u 80 mm (triskate)",
+        "Botón lateral (4 tallas)",
+        "Sin cordones (carraca + velcro)",
+        "Alto (caña integrada)",
+        "105–130 €/$"
+      ],
+      [
+        "K2 Raider Pro",
+        "4×70 mm o 72 mm 80A",
+        "Botón lateral (5 tallas)",
+        "Cordón rápido Speed Lacing + velcro",
+        "Medio-alto (bota blanda)",
+        "90–115 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Microblade",
+      "badge": "Mejor Patín Infantil",
+      "bestFor": "Niños y niñas de 4 a 12 años que empiezan o ya patinan en parque y calle",
+      "diameterOrSize": "4×72 mm (admite 3×80 mm)",
+      "durometerOrSpec": "80A con rodamientos SG3",
+      "discipline": "Infantil / Aprendizaje / Fitness",
+      "priceRange": "95–120 €/$",
+      "keySpecs": [
+        "Extensible en 4 tallas completas con botón lateral y marcas numéricas visibles",
+        "Chasis monocasco integrado que baja la altura al suelo para dar estabilidad",
+        "Guía híbrida: de serie 4×72 mm, compatible con montaje 3×80 mm al crecer",
+        "Freno de taco montado en el patín derecho (desmontable)"
+      ],
+      "pros": [
+        "Sujeción de tobillo muy firme sin doblarse hacia dentro al empujar",
+        "Botín acolchado transpirable que no roza tras sesiones largas",
+        "Las ruedas de 72 mm 80A agarran muy bien y absorben vibraciones"
+      ],
+      "cons": [
+        "Los cordones tradicionales requieren ayuda en niños pequeños (existe versión Free sin cordones)",
+        "Los rodamientos SG3 están pensados para seguridad inicial, no para velocidad alta"
+      ],
+      "analysis": "El Rollerblade Microblade resuelve los dos defectos que arruinan la experiencia de la mayoría de patines infantiles baratos: la falta de rigidez en el tobillo y unas ruedas de plástico duro que resbalan y vibran. Su estructura monocasco une la base de la bota directamente con la guía de composite, eliminando milímetros innecesarios de altura para que el niño sienta el suelo más cerca y mantenga el equilibrio con mucha más facilidad. A nivel de crecimiento, el pulsador lateral extiende la puntera en 4 tallas reales sin dejar huecos incómodos en el talón, mientras que el velcro de 45 grados fija el empeine para que el pie no baile. Además, el detalle de su guía híbrida permite actualizarlo en el futuro a tres ruedas de 80 mm cuando el niño pida más velocidad.",
+      "queryES": "rollerblade microblade patines ninos",
+      "queryUS": "rollerblade microblade kids inline skates"
+    },
+    {
+      "name": "Rollerblade Microblade Free 3WD",
+      "badge": "Más Fácil de Calzar",
+      "bestFor": "Niños que quieren ponerse los patines solos y buscan agilidad en 3 ruedas",
+      "diameterOrSize": "3×76 mm / 3×80 mm",
+      "durometerOrSpec": "80A con rodamientos SG3",
+      "discipline": "Infantil / Urbano ligero",
+      "priceRange": "105–130 €/$",
+      "keySpecs": [
+        "Diseño 'Free' sin cordones: cierre mediante carraca superior y banda de ajuste",
+        "Configuración de 3 ruedas más ligera y manejable al girar",
+        "Misma bota acolchada y extensión de 4 tallas que el Microblade estándar",
+        "Admite volver a configuración 4×72 mm si se desea"
+      ],
+      "pros": [
+        "Autonomía total del niño para calzarse y descalzarse en segundos",
+        "Menor peso total del conjunto al llevar tres ruedas por patín",
+        "Excelente maniobrabilidad en giros cerrados y slalom básico"
+      ],
+      "cons": [
+        "Un poco más caro que el Microblade de 4 ruedas",
+        "En tallas muy pequeñas (28–32), cuatro ruedas suelen dar un punto extra de estabilidad longitudinal"
+      ],
+      "analysis": "La versión Microblade Free 3WD toma la misma plataforma de bota y caña del Microblade clásico, pero sustituye los cordones por un sistema rápido sin atado y cambia la configuración de serie a tres ruedas (3WD). Para niños de entre 6 y 11 años que se frustran haciendo nudos o que quieren salir a patinar rápido en el parque, la ausencia de cordones es una ventaja práctica enorme. Al tener una rueda menos por pie y una distancia entre ejes ligeramente más viva, girar cuesta menos esfuerzo, manteniendo la posibilidad de montar cuatro ruedas de 72 mm en el futuro si se prefiere.",
+      "queryES": "rollerblade microblade free 3wd patines ninos",
+      "queryUS": "rollerblade microblade free 3wd kids skates"
+    },
+    {
+      "name": "K2 Raider Pro",
+      "badge": "Alternativa 5 Tallas",
+      "bestFor": "Familias que buscan el mayor rango de extensión (5 tallas) y bota muy mullida",
+      "diameterOrSize": "4×70 mm o 4×72 mm",
+      "durometerOrSpec": "80A con rodamientos ABEC 3",
+      "discipline": "Infantil / Fitness recreativo",
+      "priceRange": "90–115 €/$",
+      "keySpecs": [
+        "Extensible en 5 tallas completas para estirar la vida útil un año más",
+        "Sistema K2 Speed Lacing de un solo tirón para apretar el empeine",
+        "Bota Original SoftBoot muy blanda y cómoda desde el primer día",
+        "Chasis F.B.I. de composite que absorbe vibraciones del asfalto"
+      ],
+      "pros": [
+        "Cinco tallas de ajuste frente a las cuatro habituales",
+        "Acolchado muy suave ideal para pies anchos o sensibles",
+        "Cordón rápido muy cómodo que no se desata en marcha"
+      ],
+      "cons": [
+        "Sujeción lateral de tobillo algo más blanda que la caña del Microblade",
+        "No ofrece guía híbrida para montar ruedas de 80 mm"
+      ],
+      "analysis": "El K2 Raider Pro es el competidor histórico más cercano al Rollerblade Microblade. Su mayor argumento de venta es la extensión de 5 tallas y la famosa bota blanda SoftBoot de K2, que resulta sumamente confortable para niños con empeine ancho. Su sistema Speed Lacing permite tensar el cordón de un solo tirón y guardar el sobrante en un bolsillo de la lengüeta. Frente al Microblade, cede un punto en firmeza lateral del tobillo y en polivalencia de ruedas, pero sigue siendo una opción muy fiable frente a cualquier patín genérico.",
+      "queryES": "k2 raider pro patines ninos",
+      "queryUS": "k2 raider pro kids inline skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ajuste-4-tallas-y-guia-de-medicion",
+      "heading": "Cómo funciona el ajuste de 4 tallas y qué rango elegir según el pie",
+      "level": 2,
+      "paragraphs": [
+        "El Rollerblade Microblade se fabrica en tres bloques de tallas extensibles: pequeño (aprox. EU 28–32 / 17,5–20,5 cm), mediano (EU 33–36,5 / 21–23 cm) y grande (EU 36,5–40,5 / 23–26 cm). A diferencia de otros patines extensibles donde solo se desliza una puntera fina de plástico, el Microblade desplaza toda la parte delantera del botín manteniendo el talón anclado en su sitio.",
+        "Para acertar con la compra, mide el pie del niño descalzo apoyando el talón contra una pared y midiendo hasta el dedo más largo en centímetros. Elige el bloque de talla en el que su medida actual quede en la primera o segunda posición: así tendrá margen real de crecimiento durante dos o tres temporadas sin que el patín le quede gigante el primer día."
+      ],
+      "bullets": [
+        "EU 28–32 (17,5 a 20,5 cm): ideal para niños de 4 a 6 años que empiezan.",
+        "EU 33–36,5 (21 a 23 cm): el rango más popular entre los 6 y 9 años.",
+        "EU 36,5–40,5 (23 a 26 cm): perfecto para preadolescentes antes de pasar a talla adulta."
+      ],
+      "callout": {
+        "label": "Consejo de Tallaje",
+        "text": "Nunca compres un bloque superior pensando 'así le dura más' si al niño le baila el talón en la talla mínima. Un patín grande dobla los tobillos hacia dentro y provoca ampollas desde el primer paseo."
+      }
+    },
+    {
+      "id": "guia-hibrida-4x72-vs-3x80",
+      "heading": "La ventaja oculta: su guía híbrida 4×72 mm compatible con 3×80 mm",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los detalles técnicos que distinguen al Microblade de casi toda su competencia es el diseño de su chasis integrado. Aunque viene montado de serie con cuatro ruedas de 72 mm y dureza 80A (la configuración más estable para aprender), la guía incorpora orificios intermedios que permiten instalar tres ruedas de hasta 80 mm.",
+        "Este cambio tiene mucho sentido cuando el niño lleva un año patinando, ya domina el freno de taco y la postura de seguridad, y empieza a quedarse atrás en rutas familiares porque sus ruedas pequeñas pierden inercia rápido. Con solo comprar un pack de 6 ruedas de 80 mm y aprovechar los mismos rodamientos, transformas el patín en un triskate ligero."
+      ],
+      "bullets": [
+        "4×72 mm: máxima estabilidad longitudinal y menor altura al suelo para principiantes.",
+        "3×80 mm: mayor velocidad de crucero, mejor paso sobre adoquines y menor peso.",
+        "Recuerda que el montaje 3×80 mm también funciona muy bien en la talla mediana y grande."
+      ]
+    },
+    {
+      "id": "seguridad-tobillo-y-calidad-rodadura",
+      "heading": "Seguridad del tobillo, cierres y calidad de rodadura frente a patines de juguetería",
+      "level": 2,
+      "paragraphs": [
+        "Quien haya visto a un niño patinar con un modelo de gran superficie muy económico reconoce al instante el síntoma: los tobillos se vencen hacia el interior formando una V (pronación excesiva) y las ruedas apenas giran medio segundo al impulsarlas con la mano. Esa combinación cansa las piernas en cinco minutos y quita las ganas de volver a patinar.",
+        "En el Rollerblade Microblade, la caña rígida trasera envuelve el tobillo con un cierre de carraca superior muy firme, apoyado por un velcro inclinado a 45 grados sobre el empeine que sujeta el talón atrás. Sus rodamientos SG3 vienen lubricados con grasa protectora que gira suave pero sin descontrolar la velocidad en ligeras pendientes, dando al niño una sensación de control real."
+      ],
+      "bullets": [
+        "Cierre superior de carraca con memoria para ajustar siempre en el mismo punto.",
+        "Velcro de 45 grados que evita que el talón se levante al impulsar.",
+        "Freno de taco de goma resistente montado de fábrica en el pie derecho."
+      ]
+    },
+    {
+      "id": "microblade-clasico-vs-microblade-free",
+      "heading": "Rollerblade Microblade clásico o Microblade Free: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre el Microblade estándar (con cordones) y el Microblade Free (sin cordones) depende de la edad y la paciencia de tu hijo al calzarse. En el modelo clásico, los cordones permiten un ajuste milimétrico en la zona del empeine, lo que viene genial si el niño tiene el pie estrecho o muy fino.",
+        "En el Microblade Free, la lengüeta elástica y la banda superior sustituyen a los cordones por completo. El ajuste es igual de seguro para patinaje recreativo y evita el típico problema de cordones desatados que pueden engancharse en las ruedas, convirtiéndolo en la opción favorita para niños más pequeños o clases extraescolares donde tienen que calzarse rápido."
+      ],
+      "bullets": [
+        "Elige Microblade clásico si buscas el mejor ajuste para pie estrecho o prefieres 4 ruedas desde el primer día.",
+        "Elige Microblade Free 3WD si priorizas que se los ponga solo en 20 segundos sin cordones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: Qué revisar antes de pedir los Rollerblade Microblade",
+    "paragraphs": [
+      "Lo más importante al comprar unos Rollerblade Microblade es medir el pie en centímetros con el calcetín de patinaje puesto y comprobar la tabla oficial de la marca, ya que las tallas infantiles varían ligeramente respecto al calzado deportivo convencional. Si el pie mide exactamente 20,5 cm, conviene pasar ya al bloque 33–36,5 para no agotar el patín en pocos meses.",
+      "También es buen momento para revisar si necesitas un set de protecciones completo (casco homologado, rodilleras, coderas y muñequeras) en el mismo pedido. Unos buenos patines hacen que el aprendizaje sea mucho más fluido, pero las protecciones rígidas son las que dan al niño la tranquilidad de caer sin miedo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los Rollerblade Microblade valen tanto para niño como para niña?",
+      "answer": "Sí, la horma y la estructura técnica son exactamente las mismas; solo cambian las combinaciones de colores (negro/rojo, azul/lima, rosa/blanco, etc.). Elige el diseño que más le guste y céntrate en acertar con el rango de centímetros."
+    },
+    {
+      "question": "¿Se puede cambiar el freno de taco al pie izquierdo?",
+      "answer": "Sí. Aunque vienen montados de fábrica en el patín derecho, el soporte del freno y el eje largo incluido se pueden desmontar con una llave Allen para pasarlos al patín izquierdo o retirarlos por completo cuando el niño frene en T."
+    },
+    {
+      "question": "¿Hacen ruido o vibran mucho en la acera?",
+      "answer": "No. Sus ruedas de poliuretano 80A tienen buen rebote y absorben mucho mejor las irregularidades que las ruedas de PVC duro de patines baratos. En asfalto normal ruedan de forma silenciosa y fluida."
+    },
+    {
+      "question": "¿Incluyen llave Allen para apretar ejes o quitar el freno?",
+      "answer": "Sí, en la caja suele venir una llave Allen de 4 mm para revisar los tornillos de las ruedas y desmontar el freno si hace falta. Conviene comprobar el apriete de los ejes antes del primer uso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patines-en-linea-adultos-amazon",
+    "mejores-patines-infantiles-extensibles-ninos",
+    "mejores-patines-en-linea-principiantes",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

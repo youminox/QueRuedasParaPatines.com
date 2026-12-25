@@ -1,0 +1,203 @@
+{
+  "id": 66,
+  "slug": "wheel-bite-roce-ruedas-65mm-patines-quad-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-quad",
+  "title": "Roce de Ruedas Grandes (Wheel Bite) en Quad: Solución",
+  "metaDescription": "Qué hacer si al montar ruedas de 65 mm rozan contra la bota o los tornillos al girar: ajuste de gomas (cushions), tuerca del kingpin y arandelas.",
+  "primaryKeyword": "wheel bite roce ruedas 65mm patines quad",
+  "secondaryKeywords": [
+    "wheel bite roce ruedas 65mm patines quad amazon",
+    "wheel bite roce ruedas 65mm patines quad espana",
+    "wheel bite roce ruedas 65mm patines quad opiniones",
+    "atom pulse lite 62mm 78a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre wheel bite roce ruedas 65mm patines quad.",
+  "amazonBrandsModels": [
+    "Atom Pulse Lite 62mm 78A",
+    "Sure-Grip Cushions"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "62 mm – 65 mm",
+    "durometer": "78A (exterior)",
+    "skateType": "Patines de 4 ruedas (quad)",
+    "bearingStandard": "608 (eje 8 mm o 7 mm)",
+    "idealSurface": "Asfalto rugoso y paseos marítimos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1581,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El wheel bite en patines quad ocurre cuando una rueda de 65 mm toca la suela de la bota o los tornillos de montaje al inclinar los ejes en un giro cerrado, frenando el patín de golpe. Para solucionarlo sin cambiar de plancha, aprieta un cuarto de vuelta la tuerca del kingpin, sustituye los cushions blandos por gomas de mayor dureza (85A–93A), recorta los tornillos sobrantes o baja a ruedas de 62 mm como las Atom Pulse Lite.",
+  "comparisonTable": {
+    "caption": "Diagnóstico y soluciones técnicas para el roce de ruedas (wheel bite) en patines quad",
+    "headers": [
+      "Punto de roce detectado",
+      "Causa mecánica habitual",
+      "Solución inmediata en taller",
+      "Coste / Dificultad"
+    ],
+    "rows": [
+      [
+        "Suela de la bota (zona exterior)",
+        "Cushions demasiado blandos (72A–78A) o kingpin flojo",
+        "Apretar kingpin 1/4–1/2 vuelta o montar cushions 85A–93A",
+        "Gratis o 12–18 € / Fácil"
+      ],
+      [
+        "Tornillos de montaje de la plancha",
+        "Pernos largos que sobresalen por debajo de la suela",
+        "Cortar rosca sobrante con sierra o colocar tuercas ciegas",
+        "2–5 € / Media"
+      ],
+      [
+        "Base de la plancha o pivot cup",
+        "Ángulo de kingpin cerrado (10°) con rueda de 65 mm muy ancha",
+        "Añadir arandela elevadora (riser) o pasar a 62 mm",
+        "15–45 € / Fácil"
+      ],
+      [
+        "Tuerca del eje o cara interna",
+        "Falta de arandelas espaciadoras en el axle",
+        "Insertar 1–2 speed rings entre rueda y hanger",
+        "3–6 € / Muy fácil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Atom Pulse Lite 62mm 78A (Pack 4 ruedas)",
+      "badge": "Alternativa Sin Roce",
+      "bestFor": "Patinadores quad con botas de tacón o planchas estrechas que sufren wheel bite con 65 mm",
+      "diameterOrSize": "62 mm × 33 mm",
+      "durometerOrSpec": "78A (tecnología Hollow Core)",
+      "discipline": "Calle / Paseo exterior",
+      "priceRange": "32–42 €/$",
+      "keySpecs": [
+        "Diámetro compacto de 62 mm frente a los 65 mm estándar",
+        "Ancho reducido de 33 mm que libera espacio lateral",
+        "Núcleo hueco Hollow Core que aligera el peso por rueda",
+        "Uretano 78A de alto rebote para asfalto rugoso"
+      ],
+      "pros": [
+        "Elimina el roce en giros cerrados manteniendo la suavidad del 78A",
+        "Más ágil y ligera para transiciones y frenadas en T",
+        "No requiere modificar la plancha ni añadir elevadores"
+      ],
+      "cons": [
+        "Mantiene algo menos de inercia en rectas largas que la versión de 65 mm",
+        "Se venden en packs de 4 unidades (necesitas 2 packs por par de patines)"
+      ],
+      "analysis": "Cuando una plancha de serie —especialmente en patines recreativos como Impala, Moxi Beach Bunny o Rookie— tiene poca distancia libre entre el eje y la suela, forzar una rueda de 65 mm × 37 mm suele traducirse en bloqueos peligrosos al carvear. Las Atom Pulse Lite mantienen exactamente la misma fórmula de uretano 78A y el núcleo hueco de las Pulse originales, pero reducen el diámetro a 62 mm y estrechan la pisada a 33 mm. Esos 3 milímetros menos de radio y 4 milímetros menos de ancho liberan el margen crítico para que el truck incline al máximo sin morder la bota.",
+      "queryES": "Atom Pulse Lite 62mm 78A ruedas quad",
+      "queryUS": "Atom Pulse Lite 62mm 78A quad wheels"
+    },
+    {
+      "name": "Sure-Grip Super Cushions (Barril / Cónico)",
+      "badge": "Ajuste de Suspensión",
+      "bestFor": "Controlar el recorrido del truck y evitar que la rueda suba hasta tocar la suela",
+      "diameterOrSize": "Estándar (compatibles con la mayoría de kingpins)",
+      "durometerOrSpec": "72A / 79A / 85A / 93A",
+      "discipline": "Calle / Pista / Roller Derby",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Uretano de alta densidad con retorno progresivo",
+        "Disponibles en durezas codificadas por color (azul, amarillo, morado, rojo)",
+        "Pack completo de 8 gomas para ambos patines",
+        "Formato barril + cónico o doble barril para máxima estabilidad"
+      ],
+      "pros": [
+        "Permiten endurecer el giro según el peso del patinador",
+        "Mejoran la respuesta y devuelven energía al salir de cada curva",
+        "Solución económica antes de cambiar ruedas o planchas"
+      ],
+      "cons": [
+        "Algunas planchas métricas asiáticas requieren recortar 1–2 mm la altura del cushion",
+        "Aumentar demasiado la dureza resta capacidad de giro en slalom"
+      ],
+      "analysis": "Muchos patinadores culpan a las ruedas de 65 mm cuando el verdadero culpable del wheel bite son unos cushions de fábrica excesivamente blandos o deformados. Si pesas más de 70 kg y usas las gomas blandas de serie, el truck cede por completo al apoyar el canto interior o exterior. Instalar un juego de Sure-Grip Super Cushions en dureza 85A (amarillo) o 93A (morado) introduce un tope elástico progresivo: sigues girando con fluidez, pero la suspensión frena la inclinación justo antes de que el uretano toque la bota.",
+      "queryES": "Sure-Grip Super Cushions gomas patines quad",
+      "queryUS": "Sure-Grip Super Cushions urethane quad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ocurre-wheel-bite-65mm",
+      "heading": "Por qué las ruedas de 65 mm provocan wheel bite en patines quad",
+      "level": 2,
+      "paragraphs": [
+        "El wheel bite (literalmente «mordida de rueda») se produce cuando el borde superior de la rueda entra en contacto con la parte inferior de la bota o con la cabeza de un tornillo mientras el eje bascula en un giro. Aunque en patines de 4 ruedas suele asociarse a cambios de ruedas hacia diámetros de 65 mm como las Atom Pulse o Radar Energy 65, también influyen el ancho de la huella (35 a 38 mm) y la geometría de la plancha.",
+        "La mayoría de patines quad de gama iniciación y media vienen montados de serie con ruedas de 57 mm o 58 mm. Al pasar a 65 mm, estás sumando entre 3,5 y 4 milímetros de radio extra hacia arriba. Si tu plancha tiene un ángulo de kingpin bajo o una bota con suela gruesa de PVC, ese margen desaparece en cuanto cargas peso sobre el canto."
+      ],
+      "bullets": [
+        "Frenazo brusco en medio de una curva cerrada o transición, con riesgo de caída hacia delante.",
+        "Marcas negras o rayaduras circulares visibles debajo de la suela de la bota.",
+        "Surcos en la banda de rodadura de la rueda causados por la rosca de un tornillo metálico."
+      ],
+      "callout": {
+        "label": "Prueba rápida en casa",
+        "text": "Ponte los patines sobre una alfombra, flexiona las rodillas y carga todo tu peso sobre un canto exterior hasta el límite del giro. Pide a alguien que mire si queda al menos 3 mm de luz entre la rueda y la bota."
+      }
+    },
+    {
+      "id": "ajuste-kingpin-y-cushions",
+      "heading": "Paso 1: Ajustar la tuerca del kingpin y elegir la dureza de cushions",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar dinero en piezas nuevas, revisa la tensión de la tuerca del kingpin (el perno central que atraviesa los trucks). Con una llave fija de 14 mm o 9/16 pulgadas, aprieta la tuerca en incrementos de un cuarto de vuelta. Si necesitas apretar más de dos vueltas completas para que la rueda deje de tocar, estás aplastando los cushions y necesitas gomas más duras.",
+        "Los cushions (también llamados bushings o gomas de suspensión) determinan cuánta fuerza hace falta para inclinar el eje. Un juego de dureza 78A es cómodo para patinadores ligeros de menos de 55 kg, pero para adultos de 65 a 85 kg conviene subir a 85A o 93A en el cushion superior (el más cercano a la bota). También puedes combinar un cushion tipo barril arriba y uno cónico abajo para limitar el recorrido máximo sin perder agilidad inicial."
+      ]
+    },
+    {
+      "id": "tornillos-sobrantes-y-arandelas",
+      "heading": "Paso 2: Tornillos de montaje, speed rings y elevadores (risers)",
+      "level": 2,
+      "paragraphs": [
+        "En muchas botas montadas a mano o de fábrica, los tornillos que sujetan la plancha a la suela sobran entre 4 y 8 milímetros por debajo de la tuerca. Cuando montas una rueda de 65 mm, ese tornillo actúa como una cuchilla justo encima de la banda de rodadura. Cortar el sobrante con una sierra para metal o una Dremel —dejando solo dos hilos de rosca por fuera de la tuerca— elimina este punto de contacto de raíz.",
+        "Otra comprobación sencilla es revisar el eje (axle). Algunas ruedas de 65 mm tienen el núcleo desplazado (offset) hacia el interior. Colocar dos arandelas espaciadoras (speed rings) entre la cara interna del rodamiento y el hanger del truck desplaza la rueda 1,5 mm hacia fuera, lo justo para librar el borde de la suela sin comprometer la rosca de la tuerca del eje."
+      ],
+      "bullets": [
+        "Usa siempre tuercas autoblocantes de nailon nuevas si desmontas los pernos de la plancha.",
+        "No añadas más de 2 speed rings por lado: la tuerca del eje debe enroscar por completo su anillo de nailon.",
+        "Si el problema persiste en planchas de aluminio planas, instala un riser de goma de 3 mm entre bota y plancha."
+      ]
+    },
+    {
+      "id": "cuando-bajar-a-62mm",
+      "heading": "Cuándo conviene bajar a ruedas de 62 mm en lugar de forzar 65 mm",
+      "level": 2,
+      "paragraphs": [
+        "Si tras apretar el kingpin al límite cómodo, cambiar a cushions 93A y recortar los tornillos la rueda de 65 mm sigue rozando en giros fuertes, la limitación es puramente geométrica. Algunas botas con tacón alto y planchas cortas simplemente no admiten 65 mm de diámetro con seguridad.",
+        "En ese escenario, pasar a una rueda de 62 mm con perfil estrecho (como las Atom Pulse Lite o las Radar Energy 62) es la decisión más inteligente. En asfalto urbano seguirás filtrando grietas, adoquines y rugosidad gracias al uretano 78A, pero recuperarás la libertad total de giro y evitarás llevar los ejes bloqueados como un bloque rígido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso patinar con un poco de wheel bite si solo roza al girar muy cerrado?",
+      "answer": "Sí, es peligroso. Aunque en línea recta no notes nada, en una esquiva de emergencia o al bajar una rampa tendrás que inclinar el patín al máximo. Si la rueda muerde la bota en ese instante, el patín se clava en seco mientras tu cuerpo sigue avanzando por inercia, provocando caídas frontales muy bruscas."
+    },
+    {
+      "question": "¿Puedo poner arandelas entre la bota y la plancha para ganar altura?",
+      "answer": "No uses arandelas metálicas sueltas entre la suela y la plancha, porque concentran la presión en cuatro puntos y pueden rajar la suela o doblar el chasis. Si necesitas ganar altura, utiliza una placa elevadora completa (riser pad) de caucho o plástico rígido de 3 mm que reparta el apoyo por toda la base."
+    },
+    {
+      "question": "¿Las ruedas de 65 mm rozan más en planchas de nailon o de aluminio?",
+      "answer": "Depende más de la altura de los trucks y del ángulo del kingpin que del material, aunque las planchas de nailon económicas suelen flexar más bajo peso elevado, acercando la suela a las ruedas en giros agresivos. Además, muchos modelos de iniciación traen tornillos estándar largos que agravan el roce."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior",
+    "radar-energy-57-62-65-ruedas-quad-exterior-analisis",
+    "radar-energy-vs-atom-pulse-ruedas-quad-exterior",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

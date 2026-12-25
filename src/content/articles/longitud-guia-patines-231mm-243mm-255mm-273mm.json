@@ -1,0 +1,221 @@
+{
+  "id": 136,
+  "slug": "longitud-guia-patines-231mm-243mm-255mm-273mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Longitud de Guía (231, 243, 255 y 273mm): Estabilidad vs Giro",
+  "metaDescription": "Cómo elegir el largo de chasis según el número de tu pie: por qué una guía de 243 mm resulta corta en talla 45 y larga en talla 37.",
+  "primaryKeyword": "longitud guia patines 231mm 243mm 255mm",
+  "secondaryKeywords": [
+    "longitud guia patines 231mm 243mm 255mm amazon",
+    "longitud guia patines 231mm 243mm 255mm espana",
+    "longitud guia patines 231mm 243mm 255mm opiniones",
+    "rollerblade twister xt"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre longitud guia patines 231mm 243mm 255mm.",
+  "amazonBrandsModels": [
+    "Rollerblade Twister XT",
+    "Powerslide Next Core 80"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "231 / 243 / 255 / 273 mm (distancia eje 1–4)",
+    "durometer": "N/A (geometría de chasis)",
+    "skateType": "Patines en línea freeskate, slalom y rutas",
+    "bearingStandard": "Anclaje 165 mm / Trinity / UFS",
+    "idealSurface": "Slalom, ciudad y rutas de velocidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1526,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La longitud de la guía (medida entre el centro del primer y el último eje) determina el equilibrio entre agilidad de giro y estabilidad en recta. Como regla general: 231 mm (4×76 mm) es ideal para slalom o tallas EU 35–39; 243 mm (4×80 mm) es el estándar universal en tallas EU 40–43; 255 mm (4×84 mm) aporta estabilidad extra en tallas 44+ o rutas rápidas; y 273 mm (4×90 mm) prioriza la velocidad sostenida sobre el giro cerrado.",
+  "comparisonTable": {
+    "caption": "Relación entre longitud de guía, configuración de ruedas, talla de pie y comportamiento",
+    "headers": [
+      "Longitud de guía",
+      "Configuración típica",
+      "Talla de pie ideal (EU)",
+      "Estabilidad longitudinal",
+      "Agilidad de giro"
+    ],
+    "rows": [
+      [
+        "231 mm",
+        "4×76 mm (o 3×100 mm corto)",
+        "EU 35 – 39",
+        "Media-baja (nerviosa en velocidad)",
+        "Máxima (slalom y conos)"
+      ],
+      [
+        "243 mm",
+        "4×80 mm (o 3×110 mm compacto)",
+        "EU 40 – 43",
+        "Equilibrada",
+        "Alta (freeskate urbano)"
+      ],
+      [
+        "255 mm",
+        "4×84 mm (o 3×110 mm estable)",
+        "EU 44 – 47 (o rutas)",
+        "Alta (absorbe baches y velocidad)",
+        "Media (curvas más amplias)"
+      ],
+      [
+        "273–276 mm",
+        "4×90 mm",
+        "Cualquier talla adulta para ruta",
+        "Muy alta (efecto raíl)",
+        "Baja-media (requiere técnica)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Twister XT",
+      "badge": "Referencia Freeskate 243 / 255 mm",
+      "bestFor": "Patinadores urbanos que buscan un chasis de aluminio extruido perfectamente dimensionado según la talla de bota.",
+      "diameterOrSize": "Guía 243 mm (EU 36.5–44) / 255 mm (EU 44.5+)",
+      "durometerOrSpec": "4×80 mm Hydrogen 85A · Anclaje 165 mm",
+      "discipline": "Freeskate urbano / Slalom recreativo",
+      "priceRange": "240–280 €/$",
+      "keySpecs": [
+        "Guía de aluminio extruido 243 mm o 255 mm según talla",
+        "Ruedas Rollerblade Hydrogen 80mm 85A de serie",
+        "Anclaje estándar 165 mm con ajuste lateral",
+        "Botín Skate Liner Plus anatómico de alta sujeción"
+      ],
+      "pros": [
+        "Rollerblade adapta la guía a 255 mm en tallas grandes para evitar inestabilidad",
+        "Rigidez sobresaliente que transmite cada empuje al asfalto",
+        "Incluye ruedas y rodamientos Twincam ILQ-9 de gama alta"
+      ],
+      "cons": [
+        "Horma relativamente estrecha en empeine para pies muy anchos",
+        "Precio de gama media-alta"
+      ],
+      "analysis": "El Rollerblade Twister XT ejemplifica por qué importa la longitud del chasis. Mientras muchas marcas montan la misma guía de 243 mm desde la talla 36 hasta la 47 para ahorrar costes, Rollerblade equipa chasis de 243 mm hasta la talla 44 y salta a 255 mm en tallas 44.5 en adelante. Así evita que un patinador de pie grande sienta que la rueda trasera queda demasiado adelantada bajo el talón y pierda estabilidad al caer de un salto o frenar fuerte.",
+      "queryES": "Rollerblade Twister XT patines",
+      "queryUS": "Rollerblade Twister XT inline skates"
+    },
+    {
+      "name": "Powerslide Next Core 80",
+      "badge": "Chasis Trinity 243 / 275 mm Ajustable",
+      "bestFor": "Patinadores que quieren probar distintas longitudes de guía sobre una misma bota rígida con centro de gravedad bajo.",
+      "diameterOrSize": "Guía Elite 243 mm (EU 36–43) / 275 mm (EU 44+)",
+      "durometerOrSpec": "4×80 mm Spinner 88A · Anclaje Trinity 3 puntos",
+      "discipline": "Freeskate / Urbano polivalente",
+      "priceRange": "210–250 €/$",
+      "keySpecs": [
+        "Sistema de anclaje Trinity de 3 puntos con menor altura",
+        "Guía de aluminio fundido de alta rigidez",
+        "Ruedas Powerslide Spinner 80mm 88A de larga duración",
+        "Botín termomoldeable MYFIT Recall"
+      ],
+      "pros": [
+        "Posibilidad de cambiar fácilmente a guías Trinity de 231, 255 o 273 mm",
+        "Centro de gravedad más bajo que mejora el control en giros",
+        "Excelente ajuste lateral de la guía respecto a la bota"
+      ],
+      "cons": [
+        "Solo compatible con guías del ecosistema Trinity (no 165 mm)",
+        "Las ruedas 88A de serie son algo secas en asfalto muy roto"
+      ],
+      "analysis": "El Powerslide Next Core 80 destaca por su sistema Trinity de tres tornillos, que baja la bota unos milímetros hacia las ruedas y permite intercambiar chasis de distintas longitudes con rapidez. En tallas grandes equipa de serie una guía más larga para mantener una base de apoyo proporcionada a la longitud de la bota, evitando que el patinador pierda equilibrio hacia atrás.",
+      "queryES": "Powerslide Next Core 80 patines",
+      "queryUS": "Powerslide Next Core 80 inline skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-mide-la-longitud-de-una-guia",
+      "heading": "Qué Significa Realmente 231, 243, 255 o 273 mm en una Guía",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves una cifra en milímetros grabada en el lateral del chasis, no indica la longitud total de la pieza de aluminio de punta a punta, sino la distancia exacta entre el centro del primer eje (rueda delantera) y el centro del último eje (rueda trasera), conocida como wheelbase o batalla.",
+        "Esta distancia marca el tamaño de tu base de apoyo longitudinal sobre el suelo. Una batalla corta concentra las cuatro ruedas justo debajo del arco del pie, permitiendo pivotar y girar con el mínimo esfuerzo. Una batalla larga extiende los puntos de contacto por delante de los dedos y por detrás del talón, actuando como unos esquís que estabilizan el patín a alta velocidad."
+      ],
+      "bullets": [
+        "231 mm equivale prácticamente siempre a 4×76 mm (76×3 + márgenes).",
+        "243 mm es el estándar universal de 4×80 mm.",
+        "255 mm corresponde a 4×84 mm (o triskates largos 3×110 mm).",
+        "273–276 mm corresponde a 4×90 mm."
+      ]
+    },
+    {
+      "id": "por-que-importa-tu-numero-de-pie",
+      "heading": "Por Qué el Mismo Chasis de 243 mm Se Siente Distinto Según tu Talla",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar patines o cambiar de guía es ignorar la proporción entre el largo de la bota y el largo del chasis. Una bota en talla EU 37 mide alrededor de 235 mm de suela; si le montas una guía de 243 mm, las ruedas delantera y trasera sobresalen claramente por delante y por detrás, haciendo que el patín se sienta torpe al cruzar los pies o hacer conos.",
+        "Al revés, en una talla EU 45 o 46 (suela de unos 295–305 mm), una guía de 243 mm queda muy metida hacia el centro. El talón y la puntera quedan sin apoyo debajo, lo que provoca que el patinador pierda el equilibrio hacia atrás con facilidad al caer de un salto o al frenar de golpe. Para pies grandes, pasar a 255 mm (4×84) o 273 mm (4×90) restaura la proporción natural del cuerpo."
+      ],
+      "bullets": [
+        "Tallas EU 35–38: 231 mm ofrece la misma proporción ágil que 243 mm en un pie medio.",
+        "Tallas EU 39–43: 243 mm es el punto dulce para ciudad y freeskate.",
+        "Tallas EU 44–47: 255 mm o 273 mm aportan la estabilidad que una 243 mm no llega a cubrir."
+      ],
+      "callout": {
+        "label": "Prueba Visual Rápida",
+        "text": "Mira tus patines de perfil: en una configuración equilibrada para uso urbano, aproximadamente la mitad de la primera rueda debe asomar por delante de la puntera y la mitad de la cuarta rueda por detrás del talón."
+      }
+    },
+    {
+      "id": "estabilidad-vs-maniobrabilidad-en-practica",
+      "heading": "Estabilidad en Recta vs Agilidad en Giro: Cómo Cambia el Patinaje",
+      "level": 2,
+      "paragraphs": [
+        "Acortar la guía de 255 mm a 243 mm o 231 mm transforma la agilidad del patín de inmediato. Los giros cerrados, las transiciones de frente a espaldas y los trucos de slalom requieren menos fuerza de tobillo porque el radio de giro se reduce. Sin embargo, al bajar una cuesta rápida o pasar sobre adoquines, notarás que el patín tiende a vibrar o serpentear si no mantienes los tobillos firmes.",
+        "Alargar la guía a 255 mm o 273 mm produce el efecto contrario: el patín corre sobre raíles. Te permite empujar con más potencia en zancadas largas, absorber mejor las grietas transversales del asfalto y mantener velocidades por encima de 25 km/h con total confianza, a cambio de exigir curvas algo más amplias y mayor técnica para frenar en powerslide."
+      ],
+      "bullets": [
+        "Para slalom puro en talla 41–42, muchos patinadores bajan deliberadamente de 243 mm a 231 mm.",
+        "Para rutas de 15–30 km en carril bici, 255 mm o 273 mm reducen la fatiga y mejoran la inercia."
+      ]
+    },
+    {
+      "id": "triskates-de-243-vs-255mm",
+      "heading": "El Caso de los Triskates: 3×110 mm en 243 mm vs 255 mm",
+      "level": 2,
+      "paragraphs": [
+        "En patines de 3 ruedas (3×110 mm), la longitud de la guía también juega un papel decisivo aunque el diámetro de rueda sea el mismo. Un chasis de 3×110 mm en 243 mm junta muchísimo las tres ruedas (dejando apenas 2–3 mm entre ellas) para conservar una agilidad casi idéntica a la de un 4×80 mm, ideal para ciudad y giros entre peatones.",
+        "Por el contrario, un chasis de 3×110 mm en 255 mm o 260 mm separa un poco más los ejes delantero y trasero, ganando aplomo en bajadas rápidas y rutas de resistencia. La altura extra de la rueda de 110 mm siempre exige un poco más de control de tobillo que una guía de 4×80 mm de idéntica longitud."
+      ],
+      "bullets": [
+        "3×110 mm en 243 mm: máxima agilidad urbana con ruedas grandes.",
+        "3×110 mm en 255 mm+: mayor estabilidad en velocidad y mejor para tallas 43+."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner una guía de 255 mm en unos patines que traían 243 mm?",
+      "answer": "Sí, siempre que respetes el sistema de anclaje de tu bota. Si tus patines usan montaje estándar de 165 mm (como Rollerblade Twister, FR1 o Oxelo MF500), puedes instalar cualquier guía de 165 mm en 231, 243, 255 o 273 mm sin problema."
+    },
+    {
+      "question": "¿Qué longitud de guía es mejor para un principiante adulto?",
+      "answer": "Para un adulto de talla media (39–43), 243 mm (4×80 mm) es la medida más equilibrada para aprender: ni tan corta como para ir inseguro hacia atrás, ni tan larga como para tropezar al girar. Si calzas un 45 o más, una 255 mm (4×84 mm) te dará mejor base."
+    },
+    {
+      "question": "¿Una guía más larga pesa mucho más?",
+      "answer": "La diferencia de aluminio entre una guía de 243 mm y una de 255 mm es mínima (unos 20–30 gramos por patín). Lo que realmente aumenta el peso total del conjunto es el tamaño de las cuatro ruedas que montes encima (84 mm o 90 mm pesan más que 80 mm)."
+    },
+    {
+      "question": "¿Puedo simular una guía más corta sin cambiar el chasis?",
+      "answer": "Sí, mediante configuración rockering (poner ruedas ligeramente más pequeñas en puntera y talón, por ejemplo 76-80-80-76 mm en una guía de 243 mm). Así reduces la superficie de apoyo en el suelo a solo las dos ruedas centrales, ganando la agilidad de una guía corta sin comprar otro chasis."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

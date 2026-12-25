@@ -1,0 +1,204 @@
+{
+  "id": 216,
+  "slug": "ruedas-doble-densidad-dual-durometer-como-funcionan",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-linea",
+  "title": "Ruedas de Doble Densidad: Cómo Funcionan y Cuándo Valen",
+  "metaDescription": "Explicación del anillo interior blando con banda exterior dura en velocidad y hockey: agarre en curvas cerradas sin sacrificar rodadura en recta.",
+  "primaryKeyword": "ruedas doble densidad patines como funcionan",
+  "secondaryKeywords": [
+    "ruedas doble densidad patines como funcionan amazon",
+    "ruedas doble densidad patines como funcionan espana",
+    "ruedas doble densidad patines como funcionan opiniones",
+    "labeda gripper"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre ruedas doble densidad patines como funcionan.",
+  "amazonBrandsModels": [
+    "Labeda Gripper",
+    "Rollerblade Hydrogen 110mm 85A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "76 mm – 125 mm (hockey y velocidad)",
+    "durometer": "Núcleo 74A–78A + Banda 84A–88A",
+    "skateType": "Patinaje de velocidad, maratón y hockey línea",
+    "bearingStandard": "608 o 688 micro (según núcleo)",
+    "idealSurface": "Pista pulida, pista cubierta y asfalto rápido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1376,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las ruedas de doble densidad (dual durometer) combinan dos compuestos de poliuretano distintos en una misma rueda: un anillo interior blando (entre 72A y 78A) que se comprime en curvas y empujes fuertes para aumentar la huella de contacto, y una banda exterior dura (84A a 88A) que mantiene la velocidad en recta y resiste el desgaste abrasivo.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre ruedas de densidad simple y ruedas de doble densidad",
+    "headers": [
+      "Parámetro técnico",
+      "Rueda Monodensidad (Single)",
+      "Rueda Doble Densidad (Dual Durometer)",
+      "Impacto real al patinar"
+    ],
+    "rows": [
+      [
+        "Construcción del uretano",
+        "Un solo vertido uniforme de poliuretano",
+        "Anillo interno blando + banda externa dura",
+        "Respuesta progresiva según el ángulo de inclinación"
+      ],
+      [
+        "Rodadura en recta",
+        "Depende de la dureza elegida (si es blanda, frena)",
+        "Alta gracias a la capa exterior firme (85A–88A)",
+        "Menor resistencia al avance a igual nivel de agarre"
+      ],
+      [
+        "Agarre en curva / empuje",
+        "Limitado en ruedas duras sobre pista lisa",
+        "Se deforma el anillo interno ampliando el agarre",
+        "Permite inclinar más el patín sin que patine"
+      ],
+      [
+        "Peso y complejidad",
+        "Más sencilla y económica",
+        "Ligero incremento de coste y fabricación",
+        "Inversión justificada en competición o exigencia alta"
+      ],
+      [
+        "Riesgo de fallo",
+        "Desgaste uniforme hasta el núcleo",
+        "Posible delaminación si el pegado sufre calor extremo",
+        "Requiere evitar frenadas largas arrastrando en T"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Labeda Gripper Dual Durometer",
+      "badge": "Referencia en Hockey Línea",
+      "bestFor": "Jugadores de hockey línea en pista cubierta y cemento pulido",
+      "diameterOrSize": "76 mm / 80 mm",
+      "durometerOrSpec": "Núcleo blando + Banda exterior 76A/80A",
+      "discipline": "Hockey línea / Indoor",
+      "priceRange": "45–65 €/$ (pack 4)",
+      "keySpecs": [
+        "Tecnología Flex-Tech con cámara de uretano interna más elástica",
+        "Perfil afilado pensado para cambios de dirección instantáneos",
+        "Excelente tracción en arrancadas y frenadas de hockey stop",
+        "Compatible con rodamientos estándar 608"
+      ],
+      "pros": [
+        "Agarre sobresaliente incluso en pistas con algo de polvo",
+        "Permite acelerar con máxima potencia sin perder mordiente",
+        "Mantiene mejor la forma del perfil que una rueda blanda convencional"
+      ],
+      "cons": [
+        "No está pensada para asfalto abrasivo de calle",
+        "Precio por rueda superior a los modelos monodensidad básicos"
+      ],
+      "analysis": "En hockey línea el dilema siempre ha sido el mismo: si montas una rueda muy blanda (74A) para agarrar en pista pulida, se aplasta bajo tu peso y pierdes velocidad punta; si montas una rueda dura, derrapas al arrancar. La Labeda Gripper resuelve esa ecuación mediante un anillo interior más elástico que actúa como suspensión cuando cargas el canto en un giro cerrado, mientras la capa exterior mantiene la estabilidad del perfil. Para jugadores en pistas de cemento liso o Sport Court, la diferencia en arrancadas y frenadas secas respecto a una rueda simple es inmediata.",
+      "queryES": "Labeda Gripper ruedas hockey",
+      "queryUS": "Labeda Gripper hockey wheels"
+    },
+    {
+      "name": "Rollerblade Hydrogen 110mm 85A",
+      "badge": "Alternativa Monodensidad Top",
+      "bestFor": "Patinadores de rutas rápidas y maratón que buscan durabilidad en calle",
+      "diameterOrSize": "110 mm",
+      "durometerOrSpec": "85A Premium Uretano",
+      "discipline": "Freeskate 3×110 / Velocidad urbana",
+      "priceRange": "75–95 €/$ (pack 6)",
+      "keySpecs": [
+        "Fórmula exclusiva de uretano fabricada en EE. UU.",
+        "Núcleo rígido con nervios interiores de alta transferencia",
+        "Excelente equilibrio entre rebote, agarre en asfalto y longevidad",
+        "Sin riesgo de separación de capas en frenadas urbanas"
+      ],
+      "pros": [
+        "Resiste derrapes y asfalto grueso mucho mejor que una rueda dual de pista",
+        "Rebote muy vivo que ayuda a mantener la velocidad de crucero",
+        "Desgaste predecible y uniforme hasta consumir el perfil"
+      ],
+      "cons": [
+        "En pistas cubiertas muy pulidas agarra menos que una doble densidad específica",
+        "Precio elevado frente a gamas de entrada"
+      ],
+      "analysis": "Aunque la Rollerblade Hydrogen es una rueda de densidad simple (monodensidad 85A), es el punto de comparación imprescindible para entender cuándo no necesitas doble densidad. En asfalto urbano, donde abundan las frenadas en T, los derrapes y las juntas rugosas, un uretano premium de una sola pieza como el de Hydrogen ofrece más resistencia a la delaminación y un desgaste mucho más homogéneo que una rueda bicapa, manteniendo un nivel de agarre sobresaliente gracias a su rebote elástico.",
+      "queryES": "Rollerblade Hydrogen 110mm 85A ruedas",
+      "queryUS": "Rollerblade Hydrogen 110mm 85A wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-anillo-interior",
+      "heading": "La física detrás del anillo interior blando y la banda exterior dura",
+      "level": 2,
+      "paragraphs": [
+        "Una rueda de patín tradicional se fabrica vertiendo un único compuesto de poliuretano alrededor del núcleo plástico (hub). Esa decisión obliga a aceptar un compromiso constante: cuanto más blanda es la rueda, mayor es su superficie de contacto con el suelo y mejor agarra, pero también se deforma más en cada apoyo y disipa parte de tu energía en forma de calor y rozamiento.",
+        "Las ruedas de doble densidad rompen ese límite físico separando funciones. La banda externa —la que toca el suelo cuando vas recto— utiliza un poliuretano duro (84A a 88A en velocidad, o un compuesto firme en hockey) que apenas se aplasta bajo tu peso y rueda con mínima resistencia. Justo debajo, rodeando el núcleo, se inyecta un anillo de uretano mucho más blando (entre 72A y 78A). Cuando inclinas el patín para trazar una curva cerrada o aplicas el empuje lateral del doble push, ese anillo interno se comprime, permite que la capa exterior se adapte al suelo y amplía la huella de agarre justo en el instante en que la necesitas."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "En patinaje de velocidad profesional, una rueda dual durometer de 110 mm o 125 mm suele combinar un núcleo de 74A/76A con una banda externa 86A/88A (a menudo denominada X-Firm o XX-Firm)."
+      }
+    },
+    {
+      "id": "uso-en-velocidad-y-hockey",
+      "heading": "Por qué dominan en patinaje de velocidad y hockey línea",
+      "level": 2,
+      "paragraphs": [
+        "En competiciones de velocidad en circuito o pista peraltada, los patinadores alcanzan velocidades superiores a los 40 km/h y ejecutan cruces en curva con una inclinación extrema. Una rueda monodensidad muy dura (87A) deslizaría en el ápice de la curva obligando a levantar el pie, mientras que una rueda blanda lastraría en la recta. La doble densidad permite mantener ritmos altos en recta y morder el asfalto al cruzar piernas.",
+        "En hockey línea ocurre algo equivalente en distancias cortas. El jugador necesita arrancadas explosivas, frenadas en seco y giros sobre un palmo de pista sintética o cemento pulido. El anillo interior elástico absorbe el impacto de la zancada y maximiza la tracción lateral, evitando que la rueda pierda adherencia cuando la pista acumula algo de polvo."
+      ]
+    },
+    {
+      "id": "cuando-no-valen-la-pena",
+      "heading": "Cuándo NO vale la pena pagar por ruedas de doble densidad",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de sus ventajas en competición, las ruedas dual durometer tienen puntos débiles claros fuera de su entorno natural. Si haces freeskate urbano, saltos, slalom o rutas recreativas con frenadas frecuentes en T o derrapes (powerslide, magic slide), el calor por fricción y el cizallamiento lateral castigan la unión entre las dos capas de uretano.",
+        "Además, en patinaje recreativo a ritmos medios (12–18 km/h), la ganancia de velocidad en recta respecto a un buen uretano monodensidad de 85A es prácticamente imperceptible, mientras que el coste por juego de 6 u 8 ruedas puede duplicarse."
+      ],
+      "bullets": [
+        "No las compres si frenas habitualmente derrapando sobre asfalto rugoso.",
+        "Evítalas en patines de fitness básicos donde los rodamientos y la guía son el verdadero cuello de botella.",
+        "Son prescindibles para niños o principiantes que aún no cargan el canto con fuerza en las curvas."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-rotacion",
+      "heading": "Cuidados específicos para evitar la delaminación",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo de una rueda de doble densidad es el sobrecalentamiento combinado con el desgaste desigual. Si notas que el perfil se afila demasiado hacia un lado, rótala antes de que la banda exterior pierda grosor en ese canto; si llegas a exponer el anillo blando interior al asfalto, la rueda perderá estabilidad de inmediato y empezará a deshacerse.",
+        "También conviene no dejar los patines en el maletero del coche bajo el sol directo en verano: los cambios bruscos de temperatura aceleran el envejecimiento del uretano y debilitan la interfaz entre los dos compuestos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede ver a simple vista si una rueda es de doble densidad?",
+      "answer": "En muchos modelos sí, especialmente si el uretano exterior es translúcido o si el fabricante utiliza dos colores distintos para diferenciar el anillo interior del exterior. En otros modelos opacos, la única forma de saberlo es consultando la especificación técnica (suele indicarse como Dual Durometer o con dos cifras, por ejemplo 74A/86A)."
+    },
+    {
+      "question": "¿Duran más o menos que unas ruedas normales?",
+      "answer": "Si se usan en su terreno (velocidad en circuito limpio o hockey en pista cubierta) y sin abusar de frenadas de derrape, la banda exterior dura resiste muy bien el desgaste. Sin embargo, si se utilizan en calle abrasiva haciendo derrapes, pueden sufrir desprendimiento de la banda externa antes de agotarse."
+    },
+    {
+      "question": "¿Sirven las ruedas de doble densidad para patines de 4 ruedas (quad)?",
+      "answer": "Sí existen ruedas de doble densidad en quad, sobre todo en patinaje artístico de alto nivel y roller derby, donde se busca combinar deslizamiento en recta con agarre lateral en giros. No obstante, su uso más extendido y popular sigue estando en el patinaje en línea de velocidad y hockey."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-en-linea-calidad-precio",
+    "rollerblade-hydrogen-80mm-85a-analisis-opiniones",
+    "mejores-ruedas-80mm-85a-freeskate-urbano",
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior"
+  ]
+}

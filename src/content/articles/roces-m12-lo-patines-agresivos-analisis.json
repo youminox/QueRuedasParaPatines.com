@@ -1,0 +1,260 @@
+{
+  "id": 189,
+  "slug": "roces-m12-lo-patines-agresivos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "patines-en-linea",
+  "title": "Roces M12 Lo: Análisis de Patines Agresivos UFS",
+  "metaDescription": "Reseña del icónico Roces M12 Lo para street y skatepark: bota de poliuretano bio-based, configuración anti-rocker 58mm, soulplate y tallaje estrecho.",
+  "primaryKeyword": "roces m12 lo patines agresivos",
+  "secondaryKeywords": [
+    "roces m12 lo patines agresivos amazon",
+    "roces m12 lo patines agresivos espana",
+    "roces m12 lo patines agresivos opiniones",
+    "roces m12 lo"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para comparar y comprar roces m12 lo patines agresivos en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Roces M12 Lo",
+    "Rollerblade Blank SK",
+    "USD Sway"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "58 mm (anti-rocker 2×58 + 2 grind)",
+    "durometer": "88A",
+    "skateType": "Patines en línea agresivos UFS",
+    "bearingStandard": "608 ABEC-5",
+    "idealSurface": "Skatepark, bordillos, barandillas y street"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1664,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Roces M12 Lo es el patín agresivo UFS más longevo y respetado para street y skatepark, fabricado con bota de poliuretano bio-based de alta resistencia, soulplate integrado de perfil rápido y configuración anti-rocker con ruedas de 58 mm 88A. Destaca por su ligereza y control directo en grinds, aunque su horma es notablemente estrecha y exige acertar con la talla.",
+  "comparisonTable": {
+    "caption": "Comparativa del Roces M12 Lo frente a los referentes agresivos UFS actuales",
+    "headers": [
+      "Modelo",
+      "Anclaje",
+      "Configuración de ruedas",
+      "Anchura de soulplate",
+      "Horma de la bota",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Roces M12 Lo",
+        "UFS estándar",
+        "Anti-rocker (2×58 mm 88A + 2 centrales)",
+        "Estrecha-media (muy rápida)",
+        "Estrecha (ceñida)",
+        "170–210 €/$"
+      ],
+      [
+        "USD Sway 60",
+        "UFS estándar",
+        "Flat (4×60 mm 88A)",
+        "Ancha y plana",
+        "Media-ancha",
+        "180–220 €/$"
+      ],
+      [
+        "Rollerblade Blank SK",
+        "UFS estándar",
+        "Flat / Anti-rocker (4×60 mm 92A)",
+        "Ancha y muy sólida",
+        "Media con botín grueso",
+        "280–340 €/$"
+      ],
+      [
+        "Roces Fifth Element",
+        "UFS estándar",
+        "Anti-rocker (2×60 mm 92A)",
+        "Muy ancha",
+        "Ancha (para pies anchos)",
+        "220–260 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roces M12 Lo",
+      "badge": "Icono Atemporal",
+      "bestFor": "Patinadores de pie estrecho o medio que buscan ligereza y tacto clásico en street",
+      "diameterOrSize": "58 mm (anti-rocker)",
+      "durometerOrSpec": "88A",
+      "discipline": "Agresivo / Street / Skatepark",
+      "priceRange": "170–210 €/$",
+      "keySpecs": [
+        "Bota de poliuretano de origen bio-based muy resistente a impactos",
+        "Sistema UFS (Universal Frame System) compatible con cualquier guía agresiva",
+        "Caña baja (Lo) para mayor flexión lateral en trucos como royale",
+        "Hebilla de aluminio con memoria y cordones hasta arriba"
+      ],
+      "pros": [
+        "Ligero y con respuesta muy directa sobre el pie",
+        "El poliuretano desliza rapidísimo en bordillos encerados y copings",
+        "Precio muy competitivo para un patín profesional probado"
+      ],
+      "cons": [
+        "Horma estrecha que puede apretar en pies anchos",
+        "Soulplate más estrecho que el de modelos modernos como USD Sway o Blank"
+      ],
+      "analysis": "El Roces M12 Lo (evolución del mítico Majestic 12 de los años noventa) sigue siendo uno de los patines agresivos más vendidos del mundo por su sencillez mecánica y fiabilidad. Al estar moldeado en poliuretano de alta calidad (actualmente en compuesto bio-based), la bota tiene una mezcla ideal de soporte en el tobillo y flexión progresiva para doblar en trucos como el royale o el farv. Viene montado con guía UFS de poliamida reforzada con fibra de vidrio y configuración anti-rocker: dos ruedas exteriores de 58 mm 88A y dos ruedas centrales pequeñas y duras que dejan un hueco enorme en el H-block para clavar grinds en barandillas sin miedo a enganchar. Su única advertencia importante es la horma estrecha: si tienes el pie ancho, conviene subir una talla o mirar modelos más anchos como el USD Sway.",
+      "queryES": "Roces M12 Lo patines agresivos",
+      "queryUS": "Roces M12 Lo aggressive inline skates"
+    },
+    {
+      "name": "USD Sway 60",
+      "badge": "Soulplate Ancho",
+      "bestFor": "Principiantes en agresivo y pies medios-anchos que quieren estabilidad al grindar",
+      "diameterOrSize": "60 mm (flat 4×60)",
+      "durometerOrSpec": "88A",
+      "discipline": "Agresivo / Skatepark",
+      "priceRange": "180–220 €/$",
+      "keySpecs": [
+        "Soulplate ancho y plano de una pieza fácil de clavar en bordillos",
+        "Guía Kizer Fluid V en configuración flat 4×60 mm",
+        "Horma media-ancha con botín cómodo",
+        "Anclaje UFS reemplazable"
+      ],
+      "pros": [
+        "Aprender grinds básicos (soul, makio) resulta más fácil gracias a su base ancha",
+        "Configuración flat de 60 mm rueda más rápido en el skatepark"
+      ],
+      "cons": [
+        "Algo más voluminoso en el pie que el estilizado M12",
+        "En configuración flat hay que ser más preciso al grindar barandillas"
+      ],
+      "analysis": "El USD Sway 60 es la alternativa más lógica si te preocupa la estrechez del Roces M12 Lo. Su soulplate ancho perdona mucho más cuando estás aprendiendo a clavar el pie sobre un cajón o bordillo, y la guía Kizer Fluid V con cuatro ruedas de 60 mm ofrece mayor velocidad en transiciones y desplazamientos por la ciudad.",
+      "queryES": "USD Sway 60 patines agresivos",
+      "queryUS": "USD Sway 60 aggressive inline skates"
+    },
+    {
+      "name": "Rollerblade Blank SK",
+      "badge": "Gama Alta / Máximo Confort",
+      "bestFor": "Patinadores exigentes que buscan amortiguación superior en saltos grandes",
+      "diameterOrSize": "60 mm (flat)",
+      "durometerOrSpec": "92A Hydrogen",
+      "discipline": "Agresivo / Street Pro",
+      "priceRange": "280–340 €/$",
+      "keySpecs": [
+        "Botín Blank con amortiguador de talón de gran absorción",
+        "Guía Blank UFS con posibilidad de flat o anti-rocker",
+        "Ruedas Hydrogen 60 mm 92A fabricadas en EE. UU.",
+        "Soulplate de cavidad abierta muy silencioso"
+      ],
+      "pros": [
+        "Absorción de impactos sobresaliente en saltos desde altura",
+        "Ruedas Hydrogen de serie muy superiores a la media"
+      ],
+      "cons": [
+        "Precio bastante más elevado que el Roces M12 Lo",
+        "Sensación algo más pesada"
+      ],
+      "analysis": "Si tienes presupuesto de gama alta y quieres un patín agresivo que absorba aterrizajes duros sin castigar los talones, el Rollerblade Blank SK juega en otra liga. Incluye ruedas Hydrogen 92A y un botín acolchado de nivel profesional, aunque para empezar o para quienes buscan el tacto ligero clásico, el M12 Lo sigue siendo más ágil.",
+      "queryES": "Rollerblade Blank SK patines agresivos",
+      "queryUS": "Rollerblade Blank SK aggressive skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-poliuretano-y-caña-lo",
+      "heading": "Bota de poliuretano bio-based y caña Lo: por qué sigue vigente",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de muchos patines modernos con múltiples piezas atornilladas, el Roces M12 Lo mantiene una carcasa limpia y estilizada con soulplate integrado en la propia base. El uso de poliuretano (ahora en versión bio-based reciclable) aporta una ventaja clave en street: el material es ligeramente más elástico que el polipropileno rígido, absorbiendo vibraciones sin agrietarse en frío.",
+        "La denominación 'Lo' hace referencia a una caña ligeramente recortada en altura respecto a los primeros modelos de los 90. Esa rebaja en el tobillo permite doblar la pierna hacia el lateral con mucha más naturalidad para bajar la bota en un royale o farv, sin sacrificar la sujeción necesaria al caer de un salto."
+      ],
+      "bullets": [
+        "Hebilla superior de aluminio con sistema de memoria para ajustar siempre en el mismo punto.",
+        "Cordones completos desde la puntera hasta la caña para ceñir el botín anatómico.",
+        "Peso contenido que se agradece en trucos aéreos y sesiones largas."
+      ]
+    },
+    {
+      "id": "configuracion-anti-rocker-58mm-y-ufs",
+      "heading": "Configuración anti-rocker de 58 mm y compatibilidad UFS total",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, el M12 Lo monta una guía UFS de fibra de vidrio y poliamida con configuración anti-rocker: solo las ruedas primera y cuarta (58 mm 88A) tocan el suelo, mientras que las dos centrales son ruedas de grind pequeñas y ultraduras. Este montaje facilita enormemente aprender grinds en barandillas y copings porque las ruedas centrales nunca muerden el metal ni te frenan en seco.",
+        "Al usar el estándar UFS (Universal Frame System), la base es completamente plana y admite cualquier guía agresiva del mercado (Kizer, Ground Control, Create Originals) o incluso guías Big Wheel UFS de 4×80 mm o 3×110 mm si algún día quieres transformar la bota en un patín urbano rápido."
+      ],
+      "bullets": [
+        "Ruedas exteriores 58 mm 88A con rodamientos ABEC-5 y separadores de aluminio.",
+        "El H-block central amplio facilita los grinds de placa frontal (frontside, royale).",
+        "Soulplate reemplazable aunque viene bien integrado con la línea estética de la bota."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si notas que las ruedas centrales anti-rocker hacen ruido al rodar por la calle, es normal porque suelen llevar rodamientos básicos o bujes plásticos; solo actúan al deslizar sobre obstáculos."
+      }
+    },
+    {
+      "id": "guia-de-tallaje-estrecho-roces-m12",
+      "heading": "El tallaje estrecho del Roces M12 Lo: cómo no equivocarte al pedirlo",
+      "level": 2,
+      "paragraphs": [
+        "Este es el punto más importante antes de comprar un Roces M12 Lo por internet: su horma es estrecha, especialmente en la zona del puente y los dedos. Las carcasas de Roces comparten molde por pares de tallas (por ejemplo, 41–42 EU o 43–44 EU) y el botín incluido es grueso en la zona del tobillo.",
+        "Si tienes el pie delgado o estándar, pide tu talla habitual comprobando tus milímetros reales (Mondopoint). Sin embargo, si tienes el pie ancho, empeine alto o estás justo en el límite superior de una carcasa (por ejemplo, un 42 justo en una bota 41–42), es muy recomendable subir a la talla siguiente o considerar el Roces Fifth Element o el USD Sway."
+      ],
+      "bullets": [
+        "Mide ambos pies en centímetros antes de mirar las equivalencias EU/US.",
+        "El botín cede unos milímetros a lo ancho tras 4–5 sesiones, pero la carcasa de plástico no estira en longitud.",
+        "Muchos riders montan botines finos tipo Second Skin cuando están en el límite de talla de carcasa."
+      ]
+    },
+    {
+      "id": "rendimiento-en-street-y-skatepark",
+      "heading": "Rendimiento real en street y skatepark frente a sus rivales",
+      "level": 2,
+      "paragraphs": [
+        "En bordillos encerados y copings metálicos, el M12 Lo desliza con una suavidad impresionante y hace un sonido seco muy característico. Su soulplate es más estrecho que el de un USD Sway o un Them 909, lo que exige algo más de precisión al colocar el pie en un soul grind, pero a cambio evita que el patín roce contra el suelo cuando inclinas mucho en giros rápidos.",
+        "Para desplazarse de un spot a otro por asfalto rugoso, la configuración anti-rocker con dos ruedas de 58 mm se siente lenta y transmite las irregularidades del suelo. Es un patín puro de skatepark y street puntual, no un modelo para recorrer kilómetros por la ciudad."
+      ],
+      "bullets": [
+        "Ideal para grindar barandillas, cajones y copings de mini-ramp.",
+        "Menos rápido en desplazamiento urbano que un montaje flat de 60 mm.",
+        "Posibilidad de mejorar el confort añadiendo una plantilla extra de gel bajo el talón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir el Roces M12 Lo",
+    "paragraphs": [
+      "El Roces M12 Lo es una compra sobresaliente si buscas un patín agresivo ligero, duradero, de estética limpia y a un precio contenido por debajo de los 210 euros. Su capacidad de respuesta para trucos técnicos y la facilidad para cambiar a cualquier guía UFS del mercado lo convierten en un valor seguro tanto para iniciarse en el agresivo como para patinadores veteranos.",
+      "Solo debes pensártelo dos veces si tienes el pie claramente ancho o si buscas una plataforma enorme de soulplate para aprender tus primeros grinds con margen de error; en ese perfil encajan mejor el USD Sway 60 o el Roces Fifth Element."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Roces M12 Lo sirve para patinar por la ciudad en rutas?",
+      "answer": "No con su guía de serie. Las dos ruedas de 58 mm en configuración anti-rocker son muy pequeñas para asfalto rugoso y se frenan rápido. Sin embargo, al ser UFS puedes montar una guía de 4×80 mm para uso urbano."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Roces M12 y el Roces M12 Lo?",
+      "answer": "El M12 Lo incorpora una caña ligeramente más baja y recortada en la parte trasera y lateral para facilitar la flexión del tobillo en trucos de grind como el royale, manteniendo la misma carcasa y base UFS."
+    },
+    {
+      "question": "¿Cómo talla el Roces M12 Lo?",
+      "answer": "Talla estrecho y ligeramente justo. Si tienes el pie ancho o estás entre dos tallas, suele ser mejor elegir la talla superior y ajustar con cordones o una plantilla fina."
+    },
+    {
+      "question": "¿Incluye freno trasero el Roces M12 Lo?",
+      "answer": "No. Ningún patín agresivo UFS incluye taco de freno trasero, ya que interferiría con los trucos en rampas y barandillas. Se frena en T o mediante giros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patines-en-linea-adultos-amazon",
+    "mejores-patines-infantiles-extensibles-ninos",
+    "mejores-patines-en-linea-principiantes",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

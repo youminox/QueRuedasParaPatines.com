@@ -1,0 +1,275 @@
+{
+  "id": 197,
+  "slug": "mejores-patines-agresivos-street-skatepark",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "patines-en-linea",
+  "title": "Mejores Patines Agresivos para Street y Skatepark",
+  "metaDescription": "Comparativa de patines agresivos UFS con soulplate ancho y ruedas 58–60 mm: Roces M12 Lo, Rollerblade Blank SK, USD Sway y Them 909.",
+  "primaryKeyword": "mejores patines agresivos street skatepark",
+  "secondaryKeywords": [
+    "mejores patines agresivos street skatepark amazon",
+    "mejores patines agresivos street skatepark espana",
+    "mejores patines agresivos street skatepark opiniones",
+    "roces m12 lo"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para comparar y comprar mejores patines agresivos street skatepark en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Roces M12 Lo",
+    "Rollerblade Blank SK",
+    "USD Sway 60",
+    "Powerslide Zoom UFS"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "58–60 mm (flat o anti-rocker)",
+    "durometer": "88A–92A",
+    "skateType": "Patines agresivos UFS",
+    "bearingStandard": "608 ABEC-5 / Wicked ABEC-7",
+    "idealSurface": "Skatepark, rampas, bordillos y barandillas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1589,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores patines agresivos UFS para street y skatepark combinan una carcasa rígida resistente a impactos, un soulplate ancho y plano para clavar grinds y ruedas pequeñas de 58–60 mm (88A–92A). Destacan el USD Sway 60 como mejor opción todo-terreno calidad-precio, el Roces M12 Lo como clásico ligero para pies estrechos, el Rollerblade Blank SK en gama alta por su absorción de impactos y el Powerslide Zoom UFS como puerta de entrada accesible.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los mejores patines agresivos UFS para street y skatepark",
+    "headers": [
+      "Modelo",
+      "Configuración",
+      "Anchura soulplate",
+      "Horma de bota",
+      "Ruedas de serie",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "USD Sway 60",
+        "Flat 4×60 mm (Kizer Fluid V)",
+        "Ancha y plana",
+        "Media-ancha",
+        "60 mm 88A",
+        "180–220 €/$"
+      ],
+      [
+        "Roces M12 Lo",
+        "Anti-rocker 2×58 mm",
+        "Estrecha-media",
+        "Estrecha",
+        "58 mm 88A",
+        "170–210 €/$"
+      ],
+      [
+        "Rollerblade Blank SK",
+        "Flat 4×60 mm (UFS Blank)",
+        "Ancha y sólida",
+        "Media (botín grueso)",
+        "60 mm 92A Hydrogen",
+        "280–340 €/$"
+      ],
+      [
+        "Powerslide Zoom UFS",
+        "Anti-rocker / Flat 60 mm",
+        "Media",
+        "Media-ancha",
+        "60 mm 88A",
+        "160–195 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "USD Sway 60",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Iniciación y nivel intermedio en skatepark y bordillos con soulplate generoso",
+      "diameterOrSize": "60 mm (flat 4×60)",
+      "durometerOrSpec": "88A",
+      "discipline": "Agresivo / Skatepark / Street",
+      "priceRange": "180–220 €/$",
+      "keySpecs": [
+        "Soulplate ancho y plano de una pieza con excelente deslizamiento",
+        "Guía Kizer Fluid V en configuración flat 4×60 mm",
+        "Carcasa rígida duradera con caña articulada",
+        "Botín USD Basic/MYFIT cómodo desde las primeras sesiones"
+      ],
+      "pros": [
+        "Plataforma de soulplate muy ancha que facilita aprender trucos como soul o makio",
+        "Configuración flat 4×60 mm más rápida y fluida en rampas de skatepark",
+        "Precio muy equilibrado con hardware de primera línea (guía Kizer)"
+      ],
+      "cons": [
+        "En configuración flat hay que apuntar con más precisión en barandillas finas",
+        "Estética algo más voluminosa que el M12"
+      ],
+      "analysis": "El USD Sway 60 se ha ganado el puesto como el patín agresivo más recomendable para la mayoría de patinadores que empiezan o vuelven al street y skatepark. Su soulplate ancho, plano y con surco bien definido perdona errores de colocación al saltar sobre cajones y bordillos, dando una confianza enorme desde el primer día. De serie monta la guía Kizer Fluid V con cuatro ruedas de 60 mm 88A (flat), lo que hace que ruede mucho más rápido y suave en el skatepark que un montaje anti-rocker, manteniendo un H-block amplio para grindar sin enganches.",
+      "queryES": "USD Sway 60 patines agresivos",
+      "queryUS": "USD Sway 60 aggressive inline skates"
+    },
+    {
+      "name": "Roces M12 Lo",
+      "badge": "Clásico Ligero",
+      "bestFor": "Pies estrechos-medios que prefieren anti-rocker de serie y ligereza en trucos",
+      "diameterOrSize": "58 mm (anti-rocker)",
+      "durometerOrSpec": "88A",
+      "discipline": "Agresivo / Street",
+      "priceRange": "170–210 €/$",
+      "keySpecs": [
+        "Carcasa de poliuretano bio-based flexible y muy resistente",
+        "Guía UFS con configuración anti-rocker de 58 mm",
+        "Caña recortada (Lo) para flexión lateral profunda en royale",
+        "Hebilla de aluminio con memoria"
+      ],
+      "pros": [
+        "Muy ligero y ágil en trucos aéreos y rotaciones",
+        "Deslizamiento rapidísimo sobre bordillos y copings encerados",
+        "Fácil de clavar barandillas gracias al hueco anti-rocker"
+      ],
+      "cons": [
+        "Horma estrecha; no recomendado para pies muy anchos",
+        "Soulplate más estrecho que el del USD Sway o Blank"
+      ],
+      "analysis": "El Roces M12 Lo es historia viva del patinaje agresivo. Su perfil estilizado y ligero unido a la flexibilidad controlada del poliuretano permite doblar el tobillo con naturalidad en grinds técnicos como el royale o el torque. Al venir con configuración anti-rocker de fábrica, las barandillas y los copings dejan de ser un problema para las ruedas centrales. Solo asegúrate de medir bien tu pie por su horma ceñida.",
+      "queryES": "Roces M12 Lo patines agresivos",
+      "queryUS": "Roces M12 Lo aggressive inline skates"
+    },
+    {
+      "name": "Rollerblade Blank SK",
+      "badge": "Gama Alta Pro",
+      "bestFor": "Patinadores exigentes que hacen saltos grandes y buscan máxima amortiguación",
+      "diameterOrSize": "60 mm (flat)",
+      "durometerOrSpec": "92A Hydrogen",
+      "discipline": "Agresivo Pro / Street",
+      "priceRange": "280–340 €/$",
+      "keySpecs": [
+        "Botín Blank con amortiguador de talón de gran absorción",
+        "Guía Blank UFS compatible con flat o anti-rocker (incluye ruedas grind)",
+        "Ruedas Hydrogen 60 mm 92A fabricadas en EE. UU.",
+        "Soulplate de cavidad abierta silencioso"
+      ],
+      "pros": [
+        "Amortiguación incomparable al aterrizar escaleras o gaps altos",
+        "Ruedas Hydrogen 92A de serie muy superiores a la media",
+        "Incluye las opciones para configurar flat o anti-rocker"
+      ],
+      "cons": [
+        "Precio notablemente más alto",
+        "Sensación más robusta y algo más pesada que el M12"
+      ],
+      "analysis": "Diseñado junto a patinadores profesionales de street como Sean Keane, el Rollerblade Blank SK es una máquina de precisión para quien castiga el material. Su botín grueso con amortiguador integrado protege los talones en recepciones duras, y el soulplate se siente sólido y silencioso al deslizar sobre hormigón. Además, equipa ruedas Hydrogen de 60 mm 92A que resisten el desgaste muchísimo mejor que las ruedas estándar.",
+      "queryES": "Rollerblade Blank SK patines agresivos",
+      "queryUS": "Rollerblade Blank SK aggressive skates"
+    },
+    {
+      "name": "Powerslide Zoom UFS",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos ajustados que buscan compatibilidad UFS y bota amplia",
+      "diameterOrSize": "60 mm (flat / anti-rocker)",
+      "durometerOrSpec": "88A",
+      "discipline": "Agresivo / Iniciación",
+      "priceRange": "160–195 €/$",
+      "keySpecs": [
+        "Carcasa Zoom de horma media-ancha resistente",
+        "Sistema UFS estándar compatible con cualquier guía",
+        "Botín MYFIT Basic confortable",
+        "Ruedas 60 mm 88A con rodamientos Wicked"
+      ],
+      "pros": [
+        "Precio accesible para entrar al patinaje agresivo UFS",
+        "Horma más agradecida que modelos estrechos"
+      ],
+      "cons": [
+        "Plásticos y cierres algo más básicos que el USD Sway",
+        "Soulplate de anchura media"
+      ],
+      "analysis": "El Powerslide Zoom UFS adapta la conocida carcasa Zoom al estándar plano UFS con soulplate, ofreciendo una puerta de entrada económica y cómoda para pies medios o anchos. Es una alternativa práctica cuando encuentras una buena oferta en Amazon y quieres un patín UFS actualizable en el futuro.",
+      "queryES": "Powerslide Zoom UFS patines agresivos",
+      "queryUS": "Powerslide Zoom UFS aggressive skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-estandar-ufs-y-por-que-importa",
+      "heading": "Qué es el estándar UFS y por qué es obligatorio en patinaje agresivo",
+      "level": 2,
+      "paragraphs": [
+        "Todos los patines agresivos modernos utilizan el sistema UFS (Universal Frame System). A diferencia de los patines urbanos o de fitness —donde la base tiene un talón elevado de 165 mm—, una bota UFS es completamente plana por debajo y fija la guía con dos tornillos estándar separados exactamente a 167 mm.",
+        "Esta compatibilidad universal significa que puedes comprar hoy un USD Sway o un Roces M12 Lo y, dentro de un año, cambiar únicamente la guía por cualquier modelo de Kizer, Ground Control, Create Originals o incluso una guía de 4×80 mm UFS para pasear por la ciudad."
+      ],
+      "bullets": [
+        "Base plana sin tacón elevado para mayor estabilidad en recepciones y grinds.",
+        "Soulplates intercambiables cuando se desgastan tras meses de bordillos y barandillas.",
+        "H-block central en la guía diseñado específicamente para encajar en tubos y esquinas."
+      ]
+    },
+    {
+      "id": "flat-vs-anti-rocker-cual-elegir",
+      "heading": "Configuración Flat (4×60 mm) vs. Anti-Rocker: cuál te conviene",
+      "level": 2,
+      "paragraphs": [
+        "Al elegir patines agresivos encontrarás dos montajes principales en las guías. La configuración Flat monta cuatro ruedas iguales (habitualmente de 58 o 60 mm) en contacto con el suelo. Ofrece mayor velocidad en rampas, mejor agarre en giros dentro del bowl y una rodadura mucho más suave al desplazarte por el skatepark.",
+        "La configuración Anti-Rocker sustituye las dos ruedas centrales por ruedas muy pequeñas y duras (sin rodamientos o de plástico rígido) para que solo toquen el suelo la primera y la cuarta rueda. Esto abre un hueco enorme en el centro de la guía para clavar grinds en barandillas y copings sin miedo a que una rueda muerda el metal y te tire."
+      ],
+      "bullets": [
+        "Elige Flat (USD Sway 60, Blank SK) si patinas mucho en skatepark, rampas y bowls y quieres velocidad.",
+        "Elige Anti-Rocker (Roces M12 Lo) si priorizas aprender grinds de H-block en barandillas y cajones de street.",
+        "Siempre puedes convertir una guía flat en anti-rocker cambiando las dos ruedas centrales por 15 euros."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si montas configuración Flat y quieres evitar que las ruedas centrales rocen en un bordillo (wheelbite), busca guías modernas con buena separación central como la Kizer Fluid V o ruedas de perfil algo más duro (90A–92A)."
+      }
+    },
+    {
+      "id": "como-elegir-talla-y-protecciones-agresivo",
+      "heading": "Tallaje de patines agresivos y protecciones obligatorias",
+      "level": 2,
+      "paragraphs": [
+        "En patinaje agresivo la precisión del ajuste es crítica: si el pie baila dentro de la bota al aterrizar un salto o al hacer un truco de 180°, aumenta el riesgo de esguinces y rozaduras. Mide siempre ambos pies en centímetros y consulta la tabla específica de cada marca, prestando especial atención a la horma (estrecha en Roces M12, media-ancha en USD Sway).",
+        "No salgas a un skatepark o spot de street sin casco homologado y muñequeras con férula rígida. Las rodilleras (ideales bajo el pantalón o de perfil grueso en rampa) y unas espinilleras ligeras te ahorrarán golpes dolorosos al aprender tus primeros grinds en cajones."
+      ],
+      "bullets": [
+        "Casco certificado ASTM F1492 obligatorio en transiciones y street.",
+        "Muñequeras rígidas y rodilleras para deslizar en caídas.",
+        "Cera de skate (skate wax) en la mochila para lubricar bordillos secos de hormigón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué patín agresivo elegir según tu perfil",
+    "paragraphs": [
+      "Si buscas tu primer patín agresivo o quieres un modelo versátil que funcione igual de bien en rampas de skatepark que en bordillos de calle, el USD Sway 60 es la apuesta más equilibrada: su soulplate ancho perdona fallos y la guía flat de 60 mm rueda con fluidez.",
+      "Si tienes el pie estrecho y te atrae la sensación ligera y directa de un clásico anti-rocker, el Roces M12 Lo sigue siendo imbatible en precio-rendimiento. Por último, si ya saltas alturas considerables y quieres la mejor amortiguación y ruedas de serie del mercado, da el salto al Rollerblade Blank SK."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre un patín agresivo y un patín freeskate urbano?",
+      "answer": "El patín agresivo usa anclaje plano UFS, lleva soulplate ancho alrededor de la base, guía con H-block para grindar y ruedas pequeñas de 58–60 mm. El freeskate usa ruedas de 80–110 mm para velocidad y rutas urbanas sin soulplate."
+    },
+    {
+      "question": "¿Se puede patinar por la ciudad con patines agresivos?",
+      "answer": "Para trayectos cortos sí, especialmente en configuración flat de 60 mm, pero son mucho más lentos y transmiten más las irregularidades del asfalto que unos patines de 80 mm. Si quieres usarlos en ruta, puedes montar una guía UFS de 4×80 mm."
+    },
+    {
+      "question": "¿Qué modelo es mejor para empezar a grindar desde cero?",
+      "answer": "El USD Sway 60 es ideal para empezar por su soulplate ancho y plano, que facilita apoyar el pie de forma estable en cajones y bordillos desde los primeros intentos."
+    },
+    {
+      "question": "¿Qué dureza de ruedas llevan los patines agresivos?",
+      "answer": "Lo habitual está entre 88A y 92A en las ruedas exteriores (y 100A+ o plástico en las ruedas centrales si llevan configuración anti-rocker). Esa dureza evita que la rueda se clave en bordillos y cemento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patines-en-linea-adultos-amazon",
+    "mejores-patines-infantiles-extensibles-ninos",
+    "mejores-patines-en-linea-principiantes",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

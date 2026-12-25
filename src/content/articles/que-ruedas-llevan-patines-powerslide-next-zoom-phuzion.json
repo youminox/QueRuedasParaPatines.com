@@ -1,0 +1,204 @@
+{
+  "id": 41,
+  "slug": "que-ruedas-llevan-patines-powerslide-next-zoom-phuzion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Qué Ruedas Llevan los Patines Powerslide (Next, Zoom, Phuzion)",
+  "metaDescription": "Diámetro máximo según longitud de guía Trinity Elite (231, 243, 255 y 275 mm) y mejores recambios en 80, 90, 100 y 110 mm.",
+  "primaryKeyword": "que ruedas llevan patines powerslide",
+  "secondaryKeywords": [
+    "que ruedas llevan patines powerslide amazon",
+    "que ruedas llevan patines powerslide espana",
+    "que ruedas llevan patines powerslide opiniones",
+    "powerslide spinner 80mm 88a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre que ruedas llevan patines powerslide.",
+  "amazonBrandsModels": [
+    "Powerslide Spinner 80mm 88A",
+    "Undercover Team 80mm 86A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "80 / 90 / 100 / 110 / 125 mm",
+    "durometer": "85A–88A SHR",
+    "skateType": "Powerslide (Next, Zoom, Imperial, Phuzion)",
+    "bearingStandard": "608 (eje roscado Torx T25 / Allen 4 mm)",
+    "idealSurface": "Urbano, carril bici y triskate"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los patines Powerslide (Next, Zoom, Imperial y Phuzion) varían su rueda según la guía Trinity o 165 mm que monten: las versiones 80 usan 4×80 mm (guía 243 mm), las versiones 90 montan 4×90 mm (guía 275 mm), los triskates 100 llevan 3×100 mm (guía 231 mm) y los 110 equipan 3×110 mm (guía 243 mm). Todos utilizan rodamientos estándar 608 y ejes de 8 mm.",
+  "comparisonTable": {
+    "caption": "Guía de compatibilidad de ruedas y chasis Trinity en Powerslide",
+    "headers": [
+      "Modelo / Versión Powerslide",
+      "Longitud de guía",
+      "Configuración de serie",
+      "Dureza habitual",
+      "Llave de eje"
+    ],
+    "rows": [
+      [
+        "Next / Zoom / Imperial 80",
+        "243 mm (Elite Trinity)",
+        "4×80 mm",
+        "85A–88A (Spinner)",
+        "Torx T25 o Allen 4 mm"
+      ],
+      [
+        "Next / Phuzion 90",
+        "275 mm",
+        "4×90 mm",
+        "85A–88A",
+        "Torx T25 / Allen 4 mm"
+      ],
+      [
+        "Next / Zoom / Phuzion 100",
+        "231 mm (3WD Trinity)",
+        "3×100 mm",
+        "85A–88A",
+        "Torx T25"
+      ],
+      [
+        "Next / Swell / Phuzion 110",
+        "243 mm (3WD Trinity)",
+        "3×110 mm",
+        "85A–88A",
+        "Torx T25"
+      ],
+      [
+        "Next Outback / SUV",
+        "270–290 mm",
+        "3×125 mm / 150 mm aire",
+        "Neumático / 86A",
+        "Torx T25"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Powerslide Spinner 80mm 88A (Pack 4 uds)",
+      "badge": "Original Freeskate",
+      "bestFor": "Next, Zoom e Imperial que buscan dureza alta y resistencia al desgaste",
+      "diameterOrSize": "80 mm (disponible en 84, 90, 100, 110 mm)",
+      "durometerOrSpec": "88A · Uretano SHR",
+      "discipline": "Freeskate / Urbano",
+      "priceRange": "28–36 €/$ (pack 4 uds)",
+      "keySpecs": [
+        "Rueda de serie en los modelos Powerslide Next e Imperial",
+        "Dureza 88A muy resistente al desgaste en asfalto abrasivo",
+        "Núcleo reforzado compatible con rodamientos Wicked y estándar 608"
+      ],
+      "pros": [
+        "Duran muchos kilómetros sin perder perfil ni cuadrarse",
+        "Facilitan los derrapes controlados sobre pavimento seco"
+      ],
+      "cons": [
+        "La dureza 88A transmite algo más de vibración en suelo muy rugoso",
+        "Se venden habitualmente en packs de 4 unidades"
+      ],
+      "analysis": "Las Powerslide Spinner 88A son el estándar de batalla de la marca alemana para sus gamas urbanas Next y Zoom. Su compuesto 88A está pensado para patinadores que ruedan sobre asfalto duro, frenan en T con frecuencia o practican derrapes. Aunque no tienen el tacto tan elástico de unas Undercover o Hydrogen, ofrecen una relación duración-precio difícil de batir.",
+      "queryES": "Powerslide Spinner 80mm 88A ruedas",
+      "queryUS": "Powerslide Spinner 80mm 88A wheels"
+    },
+    {
+      "name": "Undercover Team 80mm 86A (Pack 4 uds)",
+      "badge": "Mejora de Alto Rendimiento",
+      "bestFor": "Patinadores de Next y Zoom que quieren el mejor uretano del grupo Powerslide",
+      "diameterOrSize": "80 mm (también 90, 100, 110 mm)",
+      "durometerOrSpec": "86A · Uretano Matter/UC",
+      "discipline": "Freeskate / Urbano / Slalom",
+      "priceRange": "38–48 €/$ (pack 4 uds)",
+      "keySpecs": [
+        "Fabricadas con el prestigioso uretano Matter/Undercover",
+        "Agarre superior en curvas cerradas pese a su dureza 86A",
+        "Perfil Bullet (elíptico) para cambios de canto veloces"
+      ],
+      "pros": [
+        "Excelente combinación de velocidad, rebote y agarre",
+        "Resistencia altísima a cortes y grietas en calle"
+      ],
+      "cons": [
+        "Precio elevado al necesitar dos packs de 4 para un patín de 4 ruedas"
+      ],
+      "analysis": "Undercover pertenece al mismo grupo que Powerslide y representa su gama alta en ruedas urbanas. Pasar de las Spinner o Infinity de serie en un Zoom o Phuzion a unas Undercover Team 86A aporta más velocidad y un agarre mucho más seguro en giros rápidos.",
+      "queryES": "Undercover Team 80mm 86A ruedas",
+      "queryUS": "Undercover Team 80mm 86A wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-trinity-y-alturas-de-rueda",
+      "heading": "El sistema Trinity: por qué Powerslide admite ruedas grandes con menos altura",
+      "level": 2,
+      "paragraphs": [
+        "Powerslide revolucionó el diseño de sus chasis con el anclaje Trinity de tres puntos (dos tornillos delanteros a los lados y uno trasero), presente en toda la gama Next, Swell, Phuzion recientes y algunos Zoom Pro. Al eliminar el tornillo central debajo de la puntera, la rueda delantera puede acercarse más a la suela de la bota.",
+        "Esto permite que una guía Trinity 3×110 mm de 243 mm mantenga un centro de gravedad casi tan bajo como una configuración clásica 4×80 mm de 165 mm. Al comprar recambios, ten presente que la medida máxima viene grabada en el lateral de la guía Elite de aluminio fundido."
+      ],
+      "bullets": [
+        "Guía Trinity 231 mm: máximo 3×100 mm.",
+        "Guía Trinity 243 mm (3WD): máximo 3×110 mm.",
+        "Guía Trinity 243 mm (4WD): máximo 4×80 mm.",
+        "Guía Trinity 275 mm (4WD): máximo 4×90 mm."
+      ],
+      "callout": {
+        "label": "Atención con la Llave Torx T25",
+        "text": "Muchos modelos recientes de Powerslide utilizan ejes roscados con cabeza Torx T25 (estrella de 6 puntas) en lugar de Allen de 4 mm. Usar una llave Allen en un tornillo Torx redondea la cabeza; utiliza siempre la llave T25 incluida en la caja."
+      }
+    },
+    {
+      "id": "zoom-80-vs-zoom-pro-y-phuzion",
+      "heading": "Diferencias en Powerslide Zoom, Imperial y Phuzion",
+      "level": 2,
+      "paragraphs": [
+        "El Powerslide Zoom básico suele venir con guía remachada de 165 mm (no desmontable) en su versión de entrada y ruedas Powerslide Hurricane de 80 mm 85A, mientras que el Zoom Pro ya equipa adaptador Trinity y guías intercambiables. En ambos casos, las ruedas de 80 mm son el límite del chasis 4WD.",
+        "La gama fitness Phuzion monta ruedas Powerslide Infinity en 80A–85A según el modelo (Phuzion Argon, Radon o Orbit). Si tienes unos Phuzion con ruedas de 80A–82A y notas que se desgastan rápido, actualizar a unas Spinner 88A o Undercover 86A alargará muchísimo su vida útil."
+      ]
+    },
+    {
+      "id": "rodamientos-wicked-y-separadores",
+      "heading": "Rodamientos Wicked y separadores en ruedas Powerslide",
+      "level": 2,
+      "paragraphs": [
+        "Powerslide equipa casi todos sus patines con rodamientos Wicked (ABEC 5, 7, 9 o Freespin), que cumplen el estándar dimensional 608. Puedes reutilizarlos sin problema en cualquier rueda nueva de 80, 90, 100 o 110 mm.",
+        "Cuando cambies tus ruedas, asegúrate de recuperar los separadores de aluminio de 8 mm que quedan dentro del núcleo. En guías de aluminio fundido Trinity, apretar el eje sin separador frena la rueda en seco y puede dañar las pistas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al renovar las ruedas de tu Powerslide",
+    "paragraphs": [
+      "Mira siempre el número grabado en tu guía (231, 243, 255 o 275 mm) y confirma si llevas 3 o 4 ruedas por pie. Recuerda que para un patín triskate solo necesitas 6 ruedas en total, mientras que muchas tiendas venden packs de 4 unidades: en ese caso, si compras dos packs de 4 tendrás 2 ruedas de repuesto listas para rotación.",
+      "Si patinas por asfalto urbano muy liso o haces derrapes, las Powerslide Spinner 88A ofrecen durabilidad extrema; si buscas agarre superior y velocidad, invierte en Undercover Team 86A o Matter Image."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner ruedas de 110 mm en unos Powerslide Next 100 (guía 231 mm)?",
+      "answer": "No. La guía Trinity de 231 mm tiene el espacio justo para 3 ruedas de 100 mm; una rueda de 110 mm rozaría con los puentes y con la rueda contigua. Para usar 110 mm necesitarías cambiar a una guía de 243 mm."
+    },
+    {
+      "question": "¿Las ruedas Powerslide Hurricane, Infinity y Spinner son intercambiables?",
+      "answer": "Sí, todas comparten el mismo ancho estándar de 24 mm y alojamiento para rodamientos 608. Solo cambia el diámetro exterior y la dureza/calidad del uretano."
+    },
+    {
+      "question": "¿Dónde consigo una llave Torx T25 si perdí la de mis Powerslide?",
+      "answer": "La herramienta Wicked Tool o cualquier llave Torx T25 estándar de ferretería o ciclismo (es la misma medida que usan los discos de freno de bicicleta) sirve perfectamente."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

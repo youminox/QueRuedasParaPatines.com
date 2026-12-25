@@ -1,0 +1,202 @@
+{
+  "id": 128,
+  "slug": "aceite-vs-grasa-lubricar-rodamientos-patines",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodamientos-frenos-herramientas",
+  "title": "Aceite vs Grasa para Rodamientos de Patines: Cuál Elegir",
+  "metaDescription": "Giro ultrasilencioso y máxima velocidad punta (aceite sintético) frente a intervalos largos sin mantenimiento y resistencia al agua (grasa ligera).",
+  "primaryKeyword": "aceite vs grasa rodamientos patines",
+  "secondaryKeywords": [
+    "aceite vs grasa rodamientos patines amazon",
+    "aceite vs grasa rodamientos patines espana",
+    "aceite vs grasa rodamientos patines opiniones",
+    "bones speed cream"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre aceite vs grasa rodamientos patines.",
+  "amazonBrandsModels": [
+    "Bones Speed Cream",
+    "Wicked SUS Rustproof"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "Rodamientos 608 / 627",
+    "durometer": "Aceite sintético baja viscosidad vs Grasa NLGI 1–2",
+    "skateType": "Patines en línea, quad y skatepark",
+    "bearingStandard": "608RS / 608ZZ / 627",
+    "idealSurface": "Asfalto seco, pista cubierta y rutas húmedas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El aceite sintético específico (como Bones Speed Cream) ofrece la mínima resistencia al giro y máxima aceleración, ideal para pista cubierta, slalom, velocidad y freeskate en seco si limpias tus rodamientos cada pocos meses. La grasa ligera de litio o sintética es mejor si patinas en asfalto sucio, humedad o prefieres olvidarte del mantenimiento durante toda la temporada.",
+  "comparisonTable": {
+    "caption": "Aceite sintético frente a grasa ligera en rodamientos de patines",
+    "headers": [
+      "Criterio técnico",
+      "Aceite sintético (ej. Speed Cream)",
+      "Grasa ligera / sintética",
+      "Ganador práctico"
+    ],
+    "rows": [
+      [
+        "Velocidad de giro en vacío",
+        "Máxima (muy baja fricción)",
+        "Media (retiene ligeramente sin peso)",
+        "Aceite sintético"
+      ],
+      [
+        "Intervalo entre mantenimientos",
+        "Corto–Medio (cada 2–4 meses)",
+        "Largo (6–12 meses)",
+        "Grasa ligera"
+      ],
+      [
+        "Protección frente a agua y polvo",
+        "Baja–Media (se lava antes)",
+        "Alta (sella el hueco interno)",
+        "Grasa ligera"
+      ],
+      [
+        "Facilidad de aplicación y limpieza",
+        "Muy Rápida (2 gotas tras limpiar)",
+        "Más laboriosa al limpiar restos",
+        "Aceite sintético"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bones Speed Cream",
+      "badge": "Estándar en Aceite Sintético",
+      "bestFor": "Patinadores que buscan giro fluido inmediato tras limpiar sus rodamientos",
+      "diameterOrSize": "Bote cuentagotas 15 ml (rinde para decenas de limpiezas)",
+      "durometerOrSpec": "Lubricante sintético de baja viscosidad alta temperatura",
+      "discipline": "Freeskate / Slalom / Artístico / Park",
+      "priceRange": "9–14 €/$",
+      "keySpecs": [
+        "Fórmula sintética de baja viscosidad que no se espesa con el frío",
+        "Punta aplicadora fina para dosificar exactamente 2 gotas por rodamiento",
+        "Crea una película protectora anti-corrosión sobre bolas y pistas",
+        "Compatible con rodamientos de acero y cerámicos"
+      ],
+      "pros": [
+        "Deja los rodamientos girando rapidísimo y casi en silencio",
+        "Un solo bote de 15 ml dura varios años de mantenimiento",
+        "Muy fácil de limpiar en el siguiente lavado con alcohol o cítrico"
+      ],
+      "cons": [
+        "Se lava más rápido si pisas charcos o lluvia",
+        "Aplicar demasiadas gotas atrae polvo exterior"
+      ],
+      "analysis": "El Bones Speed Cream es desde hace años el lubricante favorito en talleres de patinaje porque resuelve el problema de los aceites domésticos: no se vuelve pegajoso con el polvo ni se degrada con la temperatura de rodadura. Con solo dos gotas por rodamiento después de limpiarlos con alcohol isopropílico o desengrasante cítrico, recuperas la suavidad de fábrica sin exceso de residuo.",
+      "queryES": "Bones Speed Cream aceite rodamientos patines",
+      "queryUS": "Bones Speed Cream skate bearing lubricant"
+    },
+    {
+      "name": "Wicked SUS Rustproof",
+      "badge": "Mejor Ejemplo con Grasa Protectora",
+      "bestFor": "Rutas urbanas largas, suelos húmedos y patinadores que no quieren abrir rodamientos",
+      "diameterOrSize": "Estándar 608 (pack de 16)",
+      "durometerOrSpec": "Acero inoxidable + grasa sintética impermeable",
+      "discipline": "Urbano / Lluvia / Fitness",
+      "priceRange": "35–50 €/$",
+      "keySpecs": [
+        "Engrasados de fábrica con grasa ligera resistente al lavado por agua",
+        "Escudos de goma que retienen la grasa en el interior",
+        "Acero inoxidable SUS frente a óxido urbano",
+        "Listos para rodar meses sin mantenimiento"
+      ],
+      "pros": [
+        "Olvídate de limpiar rodamientos tras cada ruta por parque polvoriento",
+        "Protección real frente a humedad matinal",
+        "Desgaste muy lento de bolas y pistas"
+      ],
+      "cons": [
+        "Al girar la rueda con la mano en el aire frena antes que un rodamiento aceitado",
+        "Limpiar la grasa vieja cuando toca hacerlo lleva más tiempo"
+      ],
+      "analysis": "Muchos rodamientos de serie (como los Wicked SUS Rustproof o los ILQ de fitness) vienen lubricados con grasa sintética ligera por una razón práctica: la grasa permanece adherida a las pistas incluso bajo presión y humedad, actuando como una barrera física contra el polvo fino. Para quien hace rutas de fin de semana y no quiere pasar la tarde limpiando 16 rodamientos cada dos meses, la grasa es la opción más cómoda y longeva.",
+      "queryES": "Wicked SUS Rustproof rodamientos grasa",
+      "queryUS": "Wicked SUS Rustproof skate bearings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-real-en-rendimiento",
+      "heading": "Cuánta diferencia hay realmente en velocidad entre aceite y grasa",
+      "level": 2,
+      "paragraphs": [
+        "Si haces girar una rueda en el aire con la mano, un rodamiento lubricado con dos gotas de aceite girará durante treinta segundos mientras que uno con grasa se detendrá en cinco. Eso lleva a muchos patinadores a creer que la grasa frena muchísimo sus patines. Sin embargo, cuando estás de pie sobre los patines, tus 60 u 80 kilos de peso vencen al instante la mínima resistencia viscosa de una grasa ligera tras los primeros metros.",
+        "Donde sí se nota diferencia real es en la aceleración pura en pista cubierta, el slalom técnico o el patinaje de velocidad de competición, donde cada vatio cuenta y los rodamientos se limpian con frecuencia. En rutas urbanas tranquilas, la diferencia de velocidad media entre un buen aceite y una grasa sintética ligera es prácticamente imperceptible."
+      ],
+      "bullets": [
+        "Aceite sintético: ideal para velocidad, hockey en pabellón, artístico y freeskate seco.",
+        "Grasa ligera: ideal para fitness diario, commuting urbano, lluvia y patinadores que odian limpiar.",
+        "Nunca uses aceite multiusos tipo WD-40 tradicional como lubricante final: es un disolvente que seca y destruye el rodamiento."
+      ]
+    },
+    {
+      "id": "como-lubricar-sin-pasarse",
+      "heading": "La regla de las dos gotas: por qué menos es más al lubricar",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al lubricar rodamientos limpios es llenar todo el interior de aceite o grasa. Un exceso de lubricante no protege mejor: al empezar a rodar, la fuerza centrífuga lo expulsa por los bordes del escudo, manchando el cubo de la rueda y formando una pasta negra pegajosa al mezclarse con el polvo del asfalto.",
+        "Con aceite sintético basta aplicar exactamente 2 gotas repartidas sobre las bolas, girar el rodamiento con los dedos diez segundos para distribuirlo y colocar de nuevo el escudo de goma. Si utilizas grasa sintética, aplica una cantidad del tamaño de un grano de arroz en dos puntos opuestos de la jaula antes de cerrar."
+      ],
+      "callout": {
+        "label": "Advertencia de Taller",
+        "text": "No mezcles nunca aceite y grasa dentro del mismo rodamiento sin limpiarlo antes por completo: el aceite diluye la grasa convirtiéndola en un residuo espeso que atrapa suciedad."
+      }
+    },
+    {
+      "id": "frecuencia-limpieza-y-clima",
+      "heading": "Cada cuánto limpiar y relubricar según el clima y el entorno",
+      "level": 2,
+      "paragraphs": [
+        "El intervalo entre limpiezas depende mucho más del suelo que pisas que de los kilómetros acumulados. Si patinas sobre asfalto seco y limpio con aceite ligero como Bones Speed Cream, conviene revisar y relubricar cada 6 a 8 semanas, o en cuanto notes un zumbido metálico agudo al girar la rueda en vacío. En cambio, si usas grasa densa o rodamientos sellados como los Wicked SUS Rustproof en rutas con humedad ocasional, puedes espaciar el mantenimiento a 3 o 4 meses sin pérdida de protección.",
+        "El error más destructivo es añadir aceite nuevo sobre grasa vieja o sucia sin limpiar antes el interior con disolvente (alcohol isopropílico o limpiador cítrico). La mezcla de aceite fino con grasa espesada y polvo de freno genera una pasta abrasiva que acelera el desgaste de las pistas de acero y frena la rueda en pocos días."
+      ],
+      "bullets": [
+        "Asfalto seco y carril bici: limpia y aplica 2 gotas de aceite cada 150–250 km o cuando aparezca ruido seco.",
+        "Zonas húmedas o tras pisar un charco: desmonta, seca con papel y limpia el mismo día para evitar óxido en las bolas.",
+        "Nunca mezcles grasa y aceite en el mismo rodamiento sin desengrasar por completo y secar la jaula antes de lubricar."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Después de limpiar con disolvente, espera al menos 15 minutos a que se evapore por completo antes de aplicar Bones Speed Cream; cualquier resto de limpiador diluirá el lubricante nuevo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar aceite de máquina de coser o aceite de cadena de bici en mis patines?",
+      "answer": "El aceite de máquina de coser es muy fino y funciona temporalmente, aunque se evapora o escupe antes que un aceite sintético de patinaje. Evita los aceites espesos o con cera para cadenas de bici, ya que dejan residuos pegajosos."
+    },
+    {
+      "question": "¿Por qué no debo usar WD-40 para lubricar los rodamientos?",
+      "answer": "El WD-40 clásico es un desplazador de humedad y limpiador ligero, no un lubricante duradero para rodamientos de bolas. Disuelve la grasa original y deja las bolas secas en pocas horas, acelerando el desgaste."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que volver a echar aceite?",
+      "answer": "Si patinas 2 o 3 veces por semana en asfalto seco, conviene limpiar y lubricar con aceite cada 2 o 3 meses, o en cuanto notes que los rodamientos suenan metálicos o ásperos al girar."
+    },
+    {
+      "question": "¿Qué grasa sirve si quiero engrasar mis rodamientos en casa?",
+      "answer": "Busca grasa sintética ligera de consistencia NLGI 1 o NLGI 2 (o grasa marina / teflonada específica para rodamientos de ciclismo o patinaje), evitando grasas industriales muy densas de maquinaria pesada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodamientos-patines-abec-ilq-bones",
+    "mejores-herramientas-kits-limpieza-patines",
+    "bones-reds-rodamientos-patines-analisis-opiniones",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

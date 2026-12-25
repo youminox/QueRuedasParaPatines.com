@@ -1,0 +1,203 @@
+{
+  "id": 116,
+  "slug": "como-quitar-tornillo-eje-pasado-barrido-patines",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodamientos-frenos-herramientas",
+  "title": "Cómo Sacar un Tornillo de Eje Pasado (Barrido) en Patines",
+  "metaDescription": "Soluciones paso a paso cuando la llave Allen de 4 mm patina en el eje: truco de goma/Torx T25, extractor inverso y cómo aplicar fijador de roscas azul.",
+  "primaryKeyword": "como quitar tornillo pasado eje patines",
+  "secondaryKeywords": [
+    "como quitar tornillo pasado eje patines amazon",
+    "como quitar tornillo pasado eje patines espana",
+    "como quitar tornillo pasado eje patines opiniones",
+    "sonic pro skate tool"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como quitar tornillo pasado eje patines.",
+  "amazonBrandsModels": [
+    "Sonic Pro Skate Tool",
+    "Powerslide Wicked Y-Tool"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "Ejes roscados 8 mm / 6 mm",
+    "durometer": "Llave Allen 4 mm o Torx T25",
+    "skateType": "Guías de aluminio y composite en línea",
+    "bearingStandard": "608 (eje 8 mm)",
+    "idealSurface": "Mantenimiento en banco de trabajo o taller casero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1355,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un tornillo de eje de patines tiene la cabeza hexagonal pasada o barrida, prueba primero el truco de la goma elástica con una llave Allen nueva de calidad. Si sigue patinando, clava con cuidado una punta Torx T25 en el hueco; como último recurso sin dañar la guía, utiliza un extractor de tornillos de rosca inversa o realiza una muesca recta con Dremel para usar un destornillador plano.",
+  "comparisonTable": {
+    "caption": "Métodos ordenados de menor a mayor invasividad para extraer un eje barrido",
+    "headers": [
+      "Método",
+      "Nivel de desgaste en la cabeza",
+      "Herramienta necesaria",
+      "Riesgo para la guía"
+    ],
+    "rows": [
+      [
+        "Banda de goma + Allen nueva",
+        "Leve (esquinas algo redondeadas)",
+        "Goma elástica ancha + llave Allen 4 mm acero S2",
+        "Nulo"
+      ],
+      [
+        "Punta Torx T25 a presión",
+        "Moderado (la Allen de 4 mm gira loca)",
+        "Punta Torx T25 + martillo ligero",
+        "Muy bajo si se apoya bien la guía"
+      ],
+      [
+        "Extractor de tornillos inverso",
+        "Grave (hueco completamente redondo)",
+        "Taladro + kit extractor paso izquierdo",
+        "Bajo (requiere centrar bien la broca)"
+      ],
+      [
+        "Ranura con Dremel + destornillador",
+        "Cabeza destruida o bloqueada por fijador",
+        "Miniherramienta rotativa + destornillador plano ancho",
+        "Medio (cuidado con no rozar la guía)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sonic Pro Skate Tool",
+      "badge": "Herramienta Anti-Desgaste",
+      "bestFor": "Evitar barrer cabezas de eje gracias a su acero endurecido de precisión",
+      "diameterOrSize": "Punta Allen 4 mm + Torx T25 + extractor de rodamientos",
+      "durometerOrSpec": "Acero tratado térmicamente + mango ergonómico",
+      "discipline": "Mantenimiento Patines en Línea",
+      "priceRange": "18–26 €/$",
+      "keySpecs": [
+        "Punta hexagonal de 4 mm con ajuste exacto sin holguras",
+        "Incluye punta Torx T25 integrada para tornillos modernos",
+        "Extractor metálico de rodamientos 608 en el lateral",
+        "Empuñadura con buen brazo de palanca"
+      ],
+      "pros": [
+        "Minimiza el redondeo de ejes frente a llaves en L baratas",
+        "Integra T25 y Allen 4 mm en una sola pieza compacta",
+        "Permite hacer fuerza controlada sin doblar la punta"
+      ],
+      "cons": [
+        "No sirve para tuercas grandes de patines quad (9/16 o 1/2 pulgada)",
+        "Más voluminosa para llevar en el bolsillo que una llave simple"
+      ],
+      "analysis": "El 80 % de los tornillos de eje barridos en patines en línea se producen por usar la llave Allen fina que viene de regalo en la caja del patín. Esas llaves suelen fabricarse en acero blando con tolerancias imprecisas que muerden mal las paredes del hexágono. La Sonic Pro Skate Tool soluciona el problema de raíz gracias a su punta de 4 mm mecanizada con tolerancia ajustada y su mango ancho, que permite aplicar par axial limpio sin ladear la herramienta. Además, incorpora punta Torx T25, el estándar que cada vez más marcas como Powerslide y Rollerblade adoptan precisamente para evitar que los ejes se pasen.",
+      "queryES": "Sonic Pro Skate Tool llave patines",
+      "queryUS": "Sonic Pro Skate Tool inline"
+    },
+    {
+      "name": "Powerslide Wicked Y-Tool",
+      "badge": "Opción Compacta en Ruta",
+      "bestFor": "Llevar en la mochila con llaves 4 mm, T25 y destornillador Phillips",
+      "diameterOrSize": "4 mm Allen / T25 Torx / PH2",
+      "durometerOrSpec": "Acero cromo-vanadio con cuerpo en Y",
+      "discipline": "Freeskate / Urbano / Velocidad",
+      "priceRange": "14–20 €/$",
+      "keySpecs": [
+        "Formato en Y de tres brazos para aplicar buen torque",
+        "Puntas intercambiables de cromo-vanadio",
+        "Incluye llave hexagonal 4 mm y estrella Torx T25",
+        "Peso ligero para transportar en sesiones urbanas"
+      ],
+      "pros": [
+        "Cubre los dos estándares principales de ejes modernos",
+        "El diseño en Y ofrece mucho mejor agarre que una llave en L",
+        "Precio muy contenido"
+      ],
+      "cons": [
+        "No incorpora extractor de rodamientos integrado",
+        "Las puntas cortas pueden quedar justas en guías muy profundas"
+      ],
+      "analysis": "Tener una llave en Y fiable en la mochila evita forzar un tornillo duro cuando estás fuera de casa. La Powerslide Wicked Y-Tool combina las puntas de 4 mm y T25 en acero cromo-vanadio de alta dureza. Su forma triangular permite presionar hacia dentro con la palma de la mano mientras giras, un gesto clave para que la punta no salte fuera del alojamiento del eje.",
+      "queryES": "Powerslide Wicked Y-Tool patines",
+      "queryUS": "Powerslide Wicked Y-Tool skate tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-barren-los-ejes",
+      "heading": "Por qué se pasan los tornillos de los ejes en los patines",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los ejes de aluminio en guías de freeskate y fitness son relativamente blandos para ahorrar peso. Si introduces una llave Allen desgastada, no la empujas hasta el fondo del hueco o aplicas fuerza en ángulo inclinado, las aristas del hexágono se redondean en cuestión de segundos.",
+        "Otro culpable habitual es el exceso de fijador de roscas aplicado de fábrica o el polvo fino acumulado dentro de la cabeza del tornillo. Antes de intentar girar cualquier eje, limpia siempre el interior del hueco hexagonal con un palillo o alfiler para asegurarte de que la llave asienta hasta el último milímetro."
+      ],
+      "bullets": [
+        "Limpia la suciedad del hueco antes de meter la llave.",
+        "Presiona firmemente hacia dentro mientras giras en sentido antihorario.",
+        "Evita las llaves de punta esférica (ball-end) para aflojar ejes apretados: tienen menos superficie de contacto."
+      ]
+    },
+    {
+      "id": "paso-a-paso-sacar-tornillo-barrido",
+      "heading": "Paso a paso: del truco de la goma elástica al extractor inverso",
+      "level": 2,
+      "paragraphs": [
+        "Empieza siempre por el método menos agresivo. Coloca una goma elástica plana y ancha sobre la cabeza del tornillo y presiona una llave Allen de 4 mm nueva (o una punta plana ligeramente más ancha) a través de la goma. El caucho rellena las holguras y suele bastar si el desgaste es leve.",
+        "Si la goma se rompe y la llave sigue girando en vacío, el recurso más efectivo en el 90 % de los casos es utilizar una punta Torx T25. Las seis puntas estrelladas del T25 tienen un diámetro ligeramente mayor que el hexágono de 4 mm. Apoya la guía sobre un taco de madera para no doblarla, da dos golpes suaves con un martillo pequeño sobre la punta T25 para clavarla en el aluminio del tornillo y gira con una carraca aplicando presión constante hacia abajo."
+      ],
+      "bullets": [
+        "Calienta la zona de la rosca (en el lado opuesto de la guía) con un secador de pelo durante 45 segundos si notas que hay fijador de roscas duro.",
+        "Si el T25 tampoco muerde, utiliza un extractor de tornillos de paso izquierdo (screw extractor) con taladro a bajas revoluciones.",
+        "En casos extremos donde el extractor no agarre, corta con cuidado la cabeza del tornillo o hazle una ranura recta con miniherramienta rotativa para sacarlo con destornillador plano."
+      ],
+      "callout": {
+        "label": "Precaución de Taller",
+        "text": "Si usas taladro o martillo, saca antes la bota de la guía o apoya exactamente la cara contraria de la guía sobre madera maciza para no doblar las paredes de aluminio."
+      }
+    },
+    {
+      "id": "como-evitar-que-vuelva-a-pasar",
+      "heading": "Cómo prevenir ejes bloqueados y uso del fijador de roscas azul",
+      "level": 2,
+      "paragraphs": [
+        "Una vez extraído el tornillo dañado, deséchalo de inmediato y monta un eje nuevo. Reutilizar un eje con la cabeza tocada garantiza volver a quedarte tirado en la próxima rotación de ruedas. Aprovecha también para revisar la rosca hembra de la guía y limpiar restos de viruta o sellador viejo.",
+        "Para evitar que los ejes se aflojen solos por las vibraciones del asfalto sin llegar a soldarse, aplica una sola gota pequeña de fijador de roscas de resistencia media (Loctite 243 azul o similar) en las dos últimas vueltas de rosca del eje nuevo. Nunca uses fijador rojo de alta resistencia en patines: requeriría temperaturas muy altas para volver a soltarse."
+      ],
+      "bullets": [
+        "Aprieta los ejes con firmeza, pero sin colgarte de la llave: en aluminio basta un par moderado.",
+        "Rota tus ruedas cada 3 o 4 salidas largas para que los ejes no acumulen meses de óxido o suciedad sin moverse.",
+        "Siempre que compres repuestos, valora ejes con cabeza Torx T25 si son compatibles con tu guía."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar aceite aflojatodo tipo WD-40 en un eje pasado de patines?",
+      "answer": "Sí, aplicar una gota en el extremo roscado (el lado contrario a la cabeza donde gira el eje) y esperar 15 minutos ayuda si hay óxido o suciedad. Eso sí, limpia muy bien los rodamientos cercanos después para no contaminar su grasa o aceite."
+    },
+    {
+      "question": "¿Qué tamaño de llave Torx sirve para sacar un Allen de 4 mm barrido?",
+      "answer": "La medida exacta que mejor encaja por interferencia en un hueco hexagonal de 4 mm pasado es la Torx T25. Si el hueco está muy agrandado, a veces puede requerir una T27 clavada con suavidad."
+    },
+    {
+      "question": "¿Qué pasa si el eje es de dos piezas (tornillo macho y hembra) y giran los dos juntos?",
+      "answer": "En ejes de dos piezas, necesitas sujetar el lado contrario con una segunda llave Allen de 4 mm mientras aflojas. Si uno de los lados patina por dentro, aplica presión lateral sobre la rueda para generar fricción en el tubo central mientras giras."
+    },
+    {
+      "question": "¿Se puede salvar la guía si se parte el tornillo dentro?",
+      "answer": "Sí, siempre que la rosca de la guía no haya sido taladrada en exceso. Un extractor de tornillos izquierdo centrado sobre el vástago partido suele sacarlo sin dañar los hilos de aluminio de la guía."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodamientos-patines-abec-ilq-bones",
+    "mejores-herramientas-kits-limpieza-patines",
+    "bones-reds-rodamientos-patines-analisis-opiniones",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

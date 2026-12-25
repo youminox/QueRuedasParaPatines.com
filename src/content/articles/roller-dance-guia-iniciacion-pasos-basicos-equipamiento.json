@@ -1,0 +1,213 @@
+{
+  "id": 184,
+  "slug": "roller-dance-guia-iniciacion-pasos-basicos-equipamiento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-aprendizaje-patinaje",
+  "title": "Roller Dance: Guía de Iniciación, Pasos y Ruedas Ideales",
+  "metaDescription": "Cómo empezar en el baile sobre patines quad o línea: pasos base (Downtown, Crazy Legs, Zero), elección de ruedas 57 mm y ajuste suelto de trucks.",
+  "primaryKeyword": "roller dance iniciacion pasos basicos",
+  "secondaryKeywords": [
+    "roller dance iniciacion pasos basicos amazon",
+    "roller dance iniciacion pasos basicos espana",
+    "roller dance iniciacion pasos basicos opiniones",
+    "radar energy 57mm 78a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre roller dance iniciacion pasos basicos.",
+  "amazonBrandsModels": [
+    "Radar Energy 57mm 78A",
+    "Rio Roller Script"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "57 mm × 31 mm (quad) / 76-80 mm (línea)",
+    "durometer": "78A (exterior) / 92A–98A (pista interior)",
+    "skateType": "Patines de 4 ruedas (quad) bota alta o línea",
+    "bearingStandard": "608 ABEC-7",
+    "idealSurface": "Cancha deportiva, cemento liso o madera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1498,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para empezar en el roller dance necesitas dominar tres pasos base rítmicos —Downtown, Crazy Legs y Zero— que desarrollan la disociación de caderas y el trabajo de puntas y talones. En patines quad de bota alta, la clave mecánica está en aflojar ligeramente los trucks para ganar giro y montar ruedas compactas de 57 mm (78A en calle o 92A+ en pista cubierta), sustituyendo el taco frontal por un jam plug si haces giros sobre punteras.",
+  "comparisonTable": {
+    "caption": "Configuración recomendada de ruedas y ajuste para roller dance según superficie",
+    "headers": [
+      "Superficie",
+      "Diámetro ideal (Quad)",
+      "Dureza recomendada",
+      "Ajuste de trucks",
+      "Freno / Toe Stop"
+    ],
+    "rows": [
+      [
+        "Asfalto liso / cancha exterior",
+        "57 mm × 31 mm",
+        "78A – 82A",
+        "Medio-suelto (1/2 vuelta menos)",
+        "Taco corto o Jam Plug"
+      ],
+      [
+        "Cemento pulido / skatepark liso",
+        "57 mm × 32 mm",
+        "85A – 92A",
+        "Suelto para transiciones rápidas",
+        "Jam Plug"
+      ],
+      [
+        "Pista de madera o parquet (Rink)",
+        "57 mm × 30 mm",
+        "95A – 101A",
+        "Muy suelto con cushions blandos",
+        "Jam Plug obligatorio en estilo Jam"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Radar Energy 57mm 78A (Pack 4 unidades)",
+      "badge": "Favorita de Calle",
+      "bestFor": "Bailar sobre asfalto, baldosas lisas o canchas de baloncesto exteriores",
+      "diameterOrSize": "57 mm × 31 mm",
+      "durometerOrSpec": "78A uretano de alto rebote",
+      "discipline": "Roller Dance / Quad Urbano",
+      "priceRange": "30–38 €/$ (pack de 4)",
+      "keySpecs": [
+        "Diámetro compacto de 57 mm para no chocar en cruces cerrados",
+        "Ancho estrecho de 31 mm que facilita giros y transiciones",
+        "Compuesto 78A blando que absorbe grietas y suciedad del suelo",
+        "Núcleo Micro-Hub rígido para respuesta directa"
+      ],
+      "pros": [
+        "Giran muchísimo más ágilmente que las ruedas de 62 o 65 mm",
+        "Permiten bailar en exteriores sin vibraciones ni tropiezos"
+      ],
+      "cons": [
+        "Se venden en packs de 4 unidades (necesitas dos packs para un par de patines)",
+        "Demasiado adherentes para hacer giros deslizantes en pista de madera"
+      ],
+      "analysis": "Las Radar Energy de 57 mm y dureza 78A son probablemente las ruedas más recomendadas del mundo para practicar roller dance al aire libre. Mientras que una rueda urbana estándar de 62–65 mm resulta voluminosa y tiende a chocar cuando cruzas los pies en pasos como el Downtown, los 57 × 31 mm de esta versión liberan espacio bajo la bota. Su uretano 78A pasa sin trabarse sobre pequeñas piedritas o juntas de cemento, manteniendo una fluidez constante al ritmo de la música.",
+      "queryES": "Radar Energy 57mm 78A ruedas quad",
+      "queryUS": "Radar Energy 57mm 78A roller skate wheels"
+    },
+    {
+      "name": "Rio Roller Script",
+      "badge": "Bota Alta Clásica",
+      "bestFor": "Principiantes que buscan un patín quad estético y cómodo para bailar",
+      "diameterOrSize": "58 mm × 33 mm / 62 mm",
+      "durometerOrSpec": "82A Coaster",
+      "discipline": "Roller Dance / Recreativo",
+      "priceRange": "105–130 €/$",
+      "keySpecs": [
+        "Bota artística de caña alta en cuero vegano acolchado",
+        "Plancha de polipropileno reforzado con ejes de aluminio",
+        "Ruedas 82A versátiles para interior y exterior liso",
+        "Taco de freno ajustable/reemplazable"
+      ],
+      "pros": [
+        "Tacón elevado que posiciona el peso hacia las punteras de forma natural",
+        "Muy cómodos desde las primeras sesiones de baile"
+      ],
+      "cons": [
+        "La plancha de nylon tiene un límite para saltos pesados o patinadores de +90 kg",
+        "Conviene sustituir las gomas (cushions) si buscas giros muy sueltos"
+      ],
+      "analysis": "El Rio Roller Script reúne las características que buscan quienes empiezan en roller dance con patines de 4 ruedas: una bota alta con soporte medio en el tobillo que permite flexionarlo con libertad y un pequeño tacón que facilita subir a las ruedas delanteras. Sus ruedas 82A funcionan correctamente en pistas de cemento liso, aunque cambiar las gomas de los ejes por unas más blandas mejora al instante la respuesta al inclinarse.",
+      "queryES": "Rio Roller Script patines quad",
+      "queryUS": "Rio Roller Script roller skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equipamiento-patines-quad-vs-linea",
+      "heading": "Quad de bota alta vs. patines en línea: con cuál empezar a bailar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque existe una vibrante escena de baile sobre patines en línea (especialmente con configuración rockering), el 90 % de quienes se inician en el roller dance eligen patines de cuatro ruedas en paralelo (quad) con bota artística de tacón. La base ancha de cuatro puntos de apoyo permite quedarse quieto marcando el ritmo con los hombros o balanceándose sin tener que corregir el equilibrio lateral constantemente.",
+        "Además, el tacón de la bota quad desplaza ligeramente el centro de gravedad hacia los metatarsos, haciendo mucho más natural pivotar sobre las dos ruedas delanteras o hacer transiciones de frente a espaldas. Si ya tienes patines en línea, también puedes bailar con ellos montando ruedas ligeramente más pequeñas en los extremos."
+      ],
+      "bullets": [
+        "Bota alta con cordones: átala firme hasta el tobillo y deja el último gancho más suelto para ganar flexibilidad.",
+        "Jam Plug: pequeño tapón de goma que sustituye al taco de freno para que no roce al inclinarte sobre las punteras.",
+        "Protecciones de muñeca obligatorias al principio: las caídas hacia atrás en giros de talón son habituales."
+      ]
+    },
+    {
+      "id": "ruedas-57mm-y-ajuste-de-trucks",
+      "heading": "Por qué las ruedas de 57 mm y los trucks sueltos marcan la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "Si vienes del patinaje de paseo con ruedas anchas de 62 o 65 mm, notarás al intentar bailar que tus ruedas golpean entre sí en cuanto cruzas una pierna por detrás de la otra. Reducir el diámetro a 57 mm y el ancho a unos 30–32 mm aporta agilidad instantánea y te acerca al suelo para tener mayor control de los cantos.",
+        "El segundo ajuste gratuito que transforma tus patines quad es soltar ligeramente las tuercas de los trucks (ejes). De fábrica suelen venir apretados en exceso para dar sensación de rigidez en línea recta. Aflojando media vuelta o una vuelta completa cada tuerca kingpin —comprobando siempre que los bushings no bailen sueltos— conseguirás dibujar círculos y ondas con solo inclinar los tobillos."
+      ],
+      "bullets": [
+        "Dureza 78A–82A para asfalto o cemento exterior; 92A–98A si bailas en pista cubierta de madera.",
+        "Cushions (gomas de los ejes) blandos (78A–82A) multiplican la fluidez sin tener que dejar el eje peligroso.",
+        "Nunca aflojes la tuerca hasta que el nylon de seguridad deje de morder la rosca."
+      ],
+      "callout": {
+        "label": "Consejo de Pista",
+        "text": "Antes de cambiar de ruedas o plancha, prueba a aflojar un cuarto de vuelta las cuatro tuercas de tus trucks y da una vuelta en círculos: notarás al instante cuánto más fácil es iniciar un giro."
+      }
+    },
+    {
+      "id": "tres-pasos-basicos-roller-dance",
+      "heading": "Tres pasos básicos de roller dance para tu primera coreografía",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas trucos acrobáticos para disfrutar bailando sobre ruedas. La base del estilo urbano y del rhythm skating se apoya en tres movimientos sencillos que puedes practicar incluso en un espacio de tres metros cuadrados al ritmo de música funk, disco o R&B de tempo medio (95–110 BPM).",
+        "El Downtown consiste en deslizar un pie hacia delante y atrás mientras el otro se mueve lateralmente dibujando una cruz constante al compás de 4 tiempos. Los Crazy Legs son ondas continuas abriendo y cerrando las rodillas hacia dentro y hacia fuera mientras avanzas o retrocedes suavemente. Por último, el Zero (o Dribbles) alterna el peso de punta a talón avanzando con pasos cortos y rítmicos que dan la ilusión de caminar flotando sobre la pista."
+      ],
+      "bullets": [
+        "Downtown: marca primero el ritmo sin moverte del sitio y luego añade el desplazamiento lateral.",
+        "Crazy Legs: mantén las rodillas flexionadas; el movimiento nace de las caderas, no de la cintura.",
+        "Zero / Dribbles: practica subir a las dos ruedas delanteras de un pie mientras el otro desliza plano."
+      ]
+    },
+    {
+      "id": "como-progresar-con-musica-y-equilibrio",
+      "heading": "Cómo entrenar el ritmo, los giros y el equilibrio sobre puntas y talones",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al empezar en roller dance es centrarse solo en los pies y dejar los brazos rígidos o pegados al cuerpo. Los brazos actúan como contrapeso en cada giro y ayudan a mantener el pulso musical. Practica frente a una ventana o grábate con el móvil para comprobar si tus hombros acompañan el movimiento con naturalidad.",
+        "Dedica los primeros diez minutos de cada sesión a calentar haciendo equilibrios sobre dos ruedas: un pie en punta y el otro en talón (shoot the duck básico o manual). Ese control milimétrico de los ejes es el que luego te permitirá hacer transiciones de 180 grados limpias sin tropezar con el suelo."
+      ],
+      "bullets": [
+        "Empieza con canciones de ritmo constante entre 95 y 105 pulsaciones por minuto.",
+        "Practica el giro de 180 grados abriendo la cadera ('open book') antes de intentar giros de 360.",
+        "Mantén siempre una ligera flexión de rodillas para absorber cualquier irregularidad de la pista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito quitar el freno delantero (toe stop) para hacer roller dance?",
+      "answer": "Al principio puedes mantenerlo para frenar con seguridad mientras aprendes a patinar. Cuando empieces a hacer giros sobre las dos ruedas delanteras o pasos como el Crazy Legs, conviene subir el freno ajustable al máximo o cambiarlo por un jam plug para que no choque contra el suelo."
+    },
+    {
+      "question": "¿Qué dureza de ruedas necesito si bailo en la calle y en pista cubierta?",
+      "answer": "No existe una rueda perfecta para ambos extremos: una 78A va genial en asfalto pero se frena demasiado en madera; una 95A resbala en calle rugosa. Una rueda híbrida 85A como compromiso funciona aceptablemente en cemento liso y pistas cubiertas, aunque lo ideal es tener dos juegos."
+    },
+    {
+      "question": "¿Puedo hacer roller dance con patines de 4 ruedas baratos?",
+      "answer": "Para probar tus primeros pasos sí, pero evita los patines de juguete con ruedas de plástico PVC duro y ejes sin gomas regulables. Busca al menos una bota cómoda con plancha de nylon reforzado o aluminio, rodamientos 608 estándar y ruedas de uretano."
+    },
+    {
+      "question": "¿Cómo se frena en roller dance si llevo jam plugs en lugar de taco?",
+      "answer": "Se frena principalmente mediante el giro cerrado (turnaround) seguido de freno en T arrastrando las ruedas interiores de un patín, o mediante la cuña (plow stop) abriendo y cerrando los cantos internos."
+    }
+  ],
+  "relatedSlugs": [
+    "como-aprender-a-patinar-desde-cero-adultos",
+    "como-frenar-en-patines-en-linea-tecnicas-taco-t-cuna",
+    "como-frenar-en-patines-de-4-ruedas-quad",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

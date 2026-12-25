@@ -1,0 +1,192 @@
+{
+  "id": 37,
+  "slug": "casco-bici-vs-casco-skate-patinaje-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cascos-rodilleras-protecciones",
+  "title": "Casco de Bicicleta vs Casco de Patinaje: Diferencias Clave",
+  "metaDescription": "Por qué los patinadores caen frecuentemente hacia atrás y necesitan cobertura occipital profunda y carcasa ABS resistente a golpes múltiples.",
+  "primaryKeyword": "casco bici vs casco skate patinaje diferencias",
+  "secondaryKeywords": [
+    "casco bici vs casco skate patinaje diferencias amazon",
+    "casco bici vs casco skate patinaje diferencias espana",
+    "casco bici vs casco skate patinaje diferencias opiniones",
+    "triple eight gotham mips"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre casco bici vs casco skate patinaje diferencias.",
+  "amazonBrandsModels": [
+    "Triple Eight Gotham MIPS",
+    "Pro-Tec Classic Certified"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "Cobertura occipital profunda",
+    "durometer": "Carcasa ABS vs Policarbonato In-Mold",
+    "skateType": "Patines en línea, quad y skate",
+    "bearingStandard": "EN 1078 / ASTM F1492",
+    "idealSurface": "Asfalto urbano, skatepark y carril bici"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1093,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque ambos comparten la norma europea EN 1078, un casco de patinaje (tipo skate) cubre mucho más abajo la parte trasera del cráneo (hueso occipital) y utiliza una carcasa rígida de ABS capaz de soportar golpes múltiples y rozaduras sin agrietarse al primer toque. Los cascos de bicicleta dejan la nuca más expuesta porque los ciclistas suelen caer hacia delante, mientras que los patinadores caen con frecuencia hacia atrás.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre un casco de bicicleta y un casco de patinaje (skate)",
+    "headers": [
+      "Característica",
+      "Casco de Bicicleta (Carretera / MTB)",
+      "Casco de Patinaje / Skate",
+      "Impacto real al patinar"
+    ],
+    "rows": [
+      [
+        "Cobertura occipital (nuca)",
+        "Alta / media, nuca más descubierta",
+        "Profunda, envuelve la parte trasera del cráneo",
+        "Protege en caídas de espaldas al perder el equilibrio"
+      ],
+      [
+        "Carcasa exterior",
+        "Policarbonato fino In-Mold",
+        "Plástico ABS grueso y rígido",
+        "Resiste rozaduras, caídas leves y golpes en mochila"
+      ],
+      [
+        "Diseño ante múltiples golpes",
+        "Pensado para un único impacto fuerte",
+        "Muchos cumplen ASTM F1492 (multi-impacto moderado)",
+        "Mayor vida útil ante pequeños golpes cotidianos"
+      ],
+      [
+        "Ventilación y peso",
+        "20+ aberturas, muy ligero (230–280 g)",
+        "8–12 aberturas, algo más pesado (380–480 g)",
+        "Más calor en verano, pero superior protección lateral"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Triple Eight Gotham MIPS",
+      "badge": "Máxima Protección Urbana",
+      "bestFor": "Patinadores urbanos que quieren cobertura skate con ventilación y sistema MIPS",
+      "diameterOrSize": "XS/S, S/M, L/XL (48–62 cm)",
+      "durometerOrSpec": "ABS + EPS + Sistema MIPS · EN 1078 / CPSC",
+      "discipline": "Freeskate / Urbano / Triskate",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Sistema MIPS que reduce fuerzas rotacionales en impactos angulares",
+        "Visera discreta integrada y perfil urbano estilizado",
+        "Ruleta trasera ajustable y forros Sweatsaver incluidos",
+        "Certificación triple: EN 1078, CPSC y ASTM F1492"
+      ],
+      "pros": [
+        "Combina cobertura occipital profunda con ajuste micrométrico por ruleta",
+        "Mejor ventilación que un casco de bowl cerrado",
+        "Seguridad añadida gracias al plano de deslizamiento MIPS"
+      ],
+      "cons": [
+        "Precio superior al de un casco clásico sin MIPS",
+        "Más pesado que un casco de ciclismo de carretera"
+      ],
+      "analysis": "El Triple Eight Gotham MIPS representa el punto de encuentro ideal para quien patina por ciudad y duda entre la ligereza de un casco de bici y la robustez de uno de skate. Mantiene la carcasa ABS resistente y la cobertura baja en la nuca exigida por la norma ASTM F1492, pero añade una ruleta trasera de ajuste rápido, canales de ventilación discretos y tecnología MIPS contra impactos rotacionales.",
+      "queryES": "Triple Eight Gotham MIPS casco patinaje",
+      "queryUS": "Triple Eight Gotham MIPS helmet"
+    },
+    {
+      "name": "Pro-Tec Classic Certified",
+      "badge": "Mejor Relación Protección-Precio",
+      "bestFor": "Aprendizaje, skatepark, quad y patinaje recreativo diario",
+      "diameterOrSize": "XS a XXL (52–64 cm)",
+      "durometerOrSpec": "ABS + EPS · EN 1078 / CPSC / ASTM",
+      "discipline": "Skatepark / Quad / Urbano",
+      "priceRange": "50–65 €/$",
+      "keySpecs": [
+        "Cobertura trasera completa estilo bowl",
+        "11 aberturas de ventilación distribuidas en la carcasa",
+        "Carcasa ABS de alto impacto resistente a rozaduras"
+      ],
+      "pros": [
+        "Protege perfectamente nuca y sienes en caídas hacia atrás",
+        "Muy duradero frente al trato diario"
+      ],
+      "cons": [
+        "Sin ruleta trasera; el ajuste depende de elegir bien la talla"
+      ],
+      "analysis": "Si buscas un casco específico de patinaje fiable sin disparar el presupuesto, el Pro-Tec Classic Certified ofrece exactamente lo que un casco de bici no tiene: cobertura occipital profunda y una carcasa exterior gruesa que no se abolla al caerse de la mochila o rozar un muro.",
+      "queryES": "Pro-Tec Classic Certified casco patinaje",
+      "queryUS": "Pro-Tec Classic Certified helmet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biomecanica-de-la-caida-en-patines",
+      "heading": "Por qué los patinadores caen distinto a los ciclistas",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de forma entre ambos cascos responde directamente a la física de las caídas en cada deporte. Sobre una bicicleta, el centro de gravedad está elevado y desplazado hacia delante; cuando la rueda delantera frena en seco o golpea un obstáculo, el ciclista sale proyectado por encima del manillar y tiende a impactar con la zona frontal o lateral.",
+        "En patines en línea o quad ocurre lo contrario. Cuando una rueda se traba con una piedra, una rama o una junta de dilatación, los pies se disparan hacia delante y el cuerpo cae de golpe hacia atrás. Sin una cobertura occipital baja que envuelva la base del cráneo, un casco de ciclismo deja precisamente la nuca expuesta al golpe contra el asfalto."
+      ],
+      "bullets": [
+        "En bicicleta predominan las caídas frontales y laterales.",
+        "En patinaje son frecuentes las caídas de espaldas por pérdida de apoyo o piedra en las ruedas."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Comprueba la parte trasera de un casco de bici puesto: suele quedar varios centímetros por encima de la base del cráneo, justo donde golpearía tu cabeza al resbalar sobre patines."
+      }
+    },
+    {
+      "id": "carcasa-abs-vs-policarbonato-in-mold",
+      "heading": "Carcasa rígida ABS vs policarbonato fino In-Mold",
+      "level": 2,
+      "paragraphs": [
+        "Los cascos de bicicleta modernos utilizan construcción In-Mold: una lámina muy delgada de policarbonato fusionada directamente sobre la espuma EPS. Esto ahorra mucho peso y permite abrir enormes ventanas de ventilación, pero hace que la superficie exterior sea vulnerable a abolladuras y grietas con pequeños golpes cotidianos.",
+        "Los cascos de patinaje apuestan por una carcasa independiente de plástico ABS grueso. Esta capa externa reparte la fuerza de impactos puntuales —como el canto de un bordillo o un módulo de skatepark— sobre una mayor superficie de EPS y resiste sin daños los roces inevitables del aprendizaje."
+      ]
+    },
+    {
+      "id": "cuando-si-puede-servir-un-casco-de-bici",
+      "heading": "Cuándo puede servir un casco de bicicleta (y qué tipo elegir)",
+      "level": 2,
+      "paragraphs": [
+        "¿Es ilegal o inútil usar un casco de bicicleta para patinar? No. Si ya tienes un casco de bici homologado EN 1078 en buen estado, es infinitamente mejor llevarlo puesto que patinar con la cabeza descubierta. De hecho, en patinaje de velocidad en circuito cerrado se usan cascos aerodinámicos tipo ciclismo por peso y ventilación.",
+        "Ahora bien, dentro de los cascos de ciclismo existen diferencias enormes. Un casco de montaña (MTB enduro) o urbano moderno baja bastante más por la nuca que un casco de carretera puro, por lo que ofrece un compromiso más seguro si ya dispones de uno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué casco elegir si patinas con frecuencia",
+    "paragraphs": [
+      "Si estás comprando un casco nuevo específicamente para patines en línea, quad o skate, elige siempre un modelo de perfil skate certificado bajo EN 1078 y, a ser posible, ASTM F1492. Tendrás mayor cobertura en la nuca, mejor protección en las sienes y una carcasa preparada para el trato duro de la calle.",
+      "Si vives en una zona muy calurosa y haces rutas largas de fitness sin saltos ni rampas, busca un casco urbano híbrido como el Triple Eight Gotham o modelos de MTB/urbano con buena ventilación y cobertura trasera extendida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un casco de patinaje para ir en bicicleta o patinete eléctrico?",
+      "answer": "Sí. Siempre que el casco cuente con la certificación EN 1078 (o CPSC en América), está legalmente homologado y probado para ciclismo, patines, monopatín y patinete."
+    },
+    {
+      "question": "¿Los cascos de skate dan mucho más calor que los de bici?",
+      "answer": "Ventilan menos a baja velocidad porque tienen menos aberturas para mantener la rigidez de la carcasa ABS. En verano conviene elegir modelos con al menos 10–12 canales de ventilación y forros absorbentes lavables."
+    },
+    {
+      "question": "¿Por qué los patinadores de velocidad usan cascos parecidos a los de bici?",
+      "answer": "Porque ruedan en pelotón sobre pistas limpias a 35–45 km/h donde el peso mínimo, la aerodinámica y la evacuación de calor son críticos y el riesgo de caída hacia atrás contra obstáculos es menor que en freeskate."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cascos-patinaje-homologados-adultos-ninos",
+    "mejores-sets-protecciones-patinaje-rodilleras-munequeras",
+    "mejores-mochilas-bolsas-porta-patines",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

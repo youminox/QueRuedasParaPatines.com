@@ -1,0 +1,209 @@
+{
+  "id": 201,
+  "slug": "fr-skates-fr1-80-vs-rollerblade-twister-xt",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "patines-en-linea",
+  "title": "FR Skates FR1 80 vs Rollerblade Twister XT: Gama Alta",
+  "metaDescription": "Comparativa de los dos reyes del freeskate urbano: horma ancha vs estrecha, ruedas Hydrogen 85A vs Street Invaders 84A, botín interior y placa de aluminio.",
+  "primaryKeyword": "fr1 80 vs rollerblade twister xt",
+  "secondaryKeywords": [
+    "fr1 80 vs rollerblade twister xt amazon",
+    "fr1 80 vs rollerblade twister xt espana",
+    "fr1 80 vs rollerblade twister xt opiniones",
+    "fr skates fr1 80"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para comparar y comprar fr1 80 vs rollerblade twister xt en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "FR Skates FR1 80",
+    "Rollerblade Twister XT"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "80 mm (4×80)",
+    "durometer": "84A / 85A SHR",
+    "skateType": "Patines en línea freeskate gama alta",
+    "bearingStandard": "608 (Twincam MW9)",
+    "idealSurface": "Asfalto urbano, slalom, saltos y rutas rápidas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1575,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El FR Skates FR1 80 destaca por su horma más ancha y cómoda, sus placas metálicas de 7 agujeros para ajustar la guía al milímetro y su enorme modularidad. El Rollerblade Twister XT es superior si tienes el pie estrecho o medio, buscas un ajuste más deportivo tipo guante y quieres de serie las excelentes ruedas Rollerblade Hydrogen 80 mm 85A.",
+  "comparisonTable": {
+    "caption": "Comparativa de gama alta: FR Skates FR1 80 vs Rollerblade Twister XT",
+    "headers": [
+      "Especificación",
+      "FR Skates FR1 80",
+      "Rollerblade Twister XT"
+    ],
+    "rows": [
+      [
+        "Horma de la carcasa",
+        "Media-ancha (muy permisiva en antepié)",
+        "Estrecha-media (ajuste anatómico ceñido)"
+      ],
+      [
+        "Placas de montaje en base",
+        "Aluminio integradas con 7 posiciones (165 mm)",
+        "Placas metálicas integradas (165 mm)"
+      ],
+      [
+        "Guía / Chasis",
+        "FR 4D aluminio CNC 243 mm (plana)",
+        "Aluminio extruido 243 mm (255 mm en tallas grandes)"
+      ],
+      [
+        "Ruedas incluidas",
+        "FR Street Invaders II 80 mm 84A",
+        "Rollerblade Hydrogen 80 mm 85A (Made in USA)"
+      ],
+      [
+        "Rodamientos / Baleros",
+        "FR Twincam MW9 Titalium Freeride",
+        "Twincam ILQ-9 Classic Plus"
+      ],
+      [
+        "Botín interior",
+        "FR Liner acolchado extraíble con plantilla ortopédica",
+        "Skate Liner Plus con Footboard Sizer (ajuste media talla)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FR Skates FR1 80",
+      "badge": "Referencia en Modularidad y Pie Ancho",
+      "bestFor": "Patinadores urbanos de nivel intermedio-avanzado con pie medio/ancho que buscan rigidez total y ajuste de guía.",
+      "diameterOrSize": "80 mm (4×80)",
+      "durometerOrSpec": "84A",
+      "discipline": "Freeskate / Slalom / Urbano",
+      "priceRange": "275–320 €/$",
+      "keySpecs": [
+        "Placas metálicas de 7 agujeros en talón y punta para descentrar la guía",
+        "Guía FR 4D CNC de aluminio 243 mm de alta rigidez torsional",
+        "Caña ajustable en 4 posiciones mediante tornillos excéntricos",
+        "Ruedas Street Invaders 80 mm 84A + rodamientos Twincam MW9"
+      ],
+      "pros": [
+        "Transmisión de fuerza directa gracias a las placas de aluminio",
+        "Permite corregir pronación o supinación desplazando lateralmente la guía",
+        "Recambios universales disponibles en todo el mundo"
+      ],
+      "cons": [
+        "Las ruedas Street Invaders 84A son buenas, pero inferiores a las Hydrogen 85A",
+        "Algo más pesado y voluminoso en el tobillo que el Twister XT"
+      ],
+      "analysis": "El FR Skates FR1 80 lleva más de una década siendo la referencia del freeskate urbano por una razón clara: todo en este patín está pensado para durar y ajustarse al cuerpo del patinador. A diferencia del FRX o el FR3, el FR1 integra placas de aluminio con 7 orificios roscados bajo el talón y el metatarso, lo que aporta una respuesta seca e inmediata al empujar y permite mover la guía hacia dentro o hacia fuera si tiendes a pisar sobre un canto. Su caña (cuff) regulable en 4 posiciones y sus dos hebillas metálicas de carraca fijan el pie con autoridad para bajar escaleras o hacer saltos altos. Las ruedas Street Invaders 80 mm 84A ofrecen mucho agarre en curvas urbanas, aunque se desgastan algo más rápido que un compuesto 85A SHR.",
+      "queryES": "FR Skates FR1 80 patines",
+      "queryUS": "FR Skates FR1 80 inline skates"
+    },
+    {
+      "name": "Rollerblade Twister XT",
+      "badge": "Mejor Juego de Ruedas de Serie",
+      "bestFor": "Patinadores de pie estrecho o medio que buscan precisión quirúrgica, ligereza y ruedas Hydrogen de serie.",
+      "diameterOrSize": "80 mm (4×80)",
+      "durometerOrSpec": "85A SHR",
+      "discipline": "Freeskate / Urbano rápido",
+      "priceRange": "280–330 €/$",
+      "keySpecs": [
+        "Ruedas Rollerblade Hydrogen 80 mm 85A fabricadas en EE. UU.",
+        "Botín Skate Liner Plus con sistema Footboard Sizer incluido",
+        "Carcasa moldeada ligera con ventilación superior y amortiguador en talón",
+        "Rodamientos Twincam ILQ-9 Classic Plus de baja fricción"
+      ],
+      "pros": [
+        "Ruedas Hydrogen 85A de serie: ahorro directo de 70–80 € frente a otros patines",
+        "Ajuste tipo guante muy reactivo en cambios rápidos de dirección",
+        "Plantilla Footboard Sizer permite afinar media talla en segundos"
+      ],
+      "cons": [
+        "Horma estrecha en el arco/empeine que puede presionar pies anchos",
+        "Menor variedad de personalización de colores que FR Skates"
+      ],
+      "analysis": "El Rollerblade Twister XT es la evolución moderna de una saga mítica, puliendo los puntos de presión que tenía el antiguo Twister Edge gracias a un botín más anatómico y una carcasa ligeramente más permisiva en la puntera. Aun así, sigue siendo un patín de perfil estilizado pensado para pies estrechos o medios que desean sentir cero holguras internas. Su mayor golpe sobre la mesa frente al FR1 80 está debajo de la bota: viene equipado de fábrica con ruedas Rollerblade Hydrogen 80 mm 85A y rodamientos Twincam ILQ-9 Classic Plus. Eso significa que desde el primer día disfrutas de velocidad, rebote SHR y durabilidad sin tener que invertir en otro juego de ruedas a los tres meses. Además, la plantilla Footboard Sizer incluida bajo el botín permite reducir o ampliar medio número el espacio interior.",
+      "queryES": "Rollerblade Twister XT patines",
+      "queryUS": "Rollerblade Twister XT inline skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-real-horma-y-ajuste",
+      "heading": "Horma y ajuste del botín: el factor que decide el 80 % de tu compra",
+      "level": 2,
+      "paragraphs": [
+        "En esta gama de precios cercana a los 300 euros/dólares, la calidad constructiva de ambos modelos es sobresaliente, por lo que la forma de tu pie debería mandar por encima de la estética. El FR Skates FR1 80 tiene una carcasa más redondeada y generosa en el antepié; si tienes pies anchos, juanetes leves o empeine alto, el FR1 te permitirá patinar dos horas seguidas sin adormecimiento.",
+        "El Rollerblade Twister XT ofrece un perfil más afilado y anatómico alrededor del puente y el talón. Cuando tu pie encaja en esa horma estrecha-media, la sensación de control es adictiva: el patín responde al mínimo movimiento de dedos y tobillo. Para afinar aún más, Rollerblade incluye el Footboard Sizer, una plantilla rígida adicional que se coloca bajo el botín para ceñir el ajuste o se retira para ganar unos milímetros extra."
+      ],
+      "bullets": [
+        "Pie ancho o empeine alto: elige FR Skates FR1 80.",
+        "Pie estrecho o medio con tobillo fino: elige Rollerblade Twister XT."
+      ]
+    },
+    {
+      "id": "ruedas-hydrogen-vs-street-invaders",
+      "heading": "Ruedas de serie: Hydrogen 85A vs Street Invaders 84A",
+      "level": 2,
+      "paragraphs": [
+        "Si comparamos el tren de rodaje tal como sale de la caja, el Rollerblade Twister XT lleva una ventaja objetiva. Las Rollerblade Hydrogen 80 mm 85A son consideradas por muchos patinadores urbanos como unas de las mejores ruedas de 80 mm del mercado por su rebote SHR, su velocidad sostenida y su resistencia al desgaste.",
+        "El FR1 80 monta las FR Street Invaders II de 80 mm y 84A. Son ruedas muy nobles para ciudad, con un agarre excelente en asfalto frío o ligeramente húmedo y buena absorción en aceras irregulares, pero su compuesto 84A se gasta antes si haces muchos derrapes o frenadas en T. Comprar el Twister XT te ahorra tener que actualizar ruedas a corto plazo."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "En tallas grandes (a partir de la 44/45 EU según versión), el Twister XT pasa a montar guía de 255 mm para mantener la proporción con la bota larga, mientras que el FR1 80 conserva los 243 mm más ágiles salvo que elijas versiones 310 o 90."
+      }
+    },
+    {
+      "id": "placas-aluminio-y-personalizacion",
+      "heading": "Placas de montaje, cierres y capacidad de ajuste mecánico",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el FR1 80 como el Twister XT integran placas metálicas en la base de la bota para eliminar la flexión del plástico al atornillar la guía de aluminio de 165 mm. Sin embargo, FR Skates va un paso más allá con sus bloques de aluminio de 7 agujeros, que permiten desplazar la guía lateralmente (hacia dentro o hacia fuera) y longitudinalmente. Si tienes una pisada algo pronadora, poder centrar la guía justo debajo de tu eje de gravedad cambia por completo la estabilidad sobre un pie.",
+        "En cierres, ambos cumplen con nota alta: hebilla superior metálica o reforzada y carraca micrométrica a 45 grados en el empeine para bloquear el talón. La caña del FR1 permite además rotar 4 posiciones excéntricas para variar el soporte lateral del tobillo, mientras que el Twister XT apuesta por una articulación más natural y estilizada que facilita la flexión hacia delante."
+      ]
+    },
+    {
+      "id": "para-quien-vale-la-pena-cada-uno",
+      "heading": "Para quién merece la pena cada modelo en uso real",
+      "level": 2,
+      "paragraphs": [
+        "Elige el FR Skates FR1 80 si buscas un tanque urbano con horma cómoda, quieres ajustar la posición lateral de la guía, planeas cambiar piezas de color o botines en el futuro, o practicas saltos y escaleras donde la robustez de la carcasa FR brilla especialmente.",
+        "Elige el Rollerblade Twister XT si buscas velocidad urbana nada más sacarlos de la caja gracias a las ruedas Hydrogen, prefieres un patín más estilizado y ligero en el pie, y tu pie es estrecho o de anchura estándar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra y tallaje antes de pedir tu gama alta",
+    "paragraphs": [
+      "Al invertir en un patín de gama alta como el FR1 80 o el Twister XT, acertar la talla exacta en centímetros es obligatorio para aprovechar su precisión. Mide tu pie largo con calcetín fino de patinaje al final del día (cuando el pie está ligeramente más dilatado) y consulta la tabla oficial en centímetros (CM / Mondo Point) de cada marca.",
+      "Ten en cuenta que ambos modelos incorporan botines de espuma densa pensados para amoldarse con el calor corporal. Si te pruebas el Twister XT y sientes presión lateral fuerte en el hueso del empeine o el dedo meñique estando simplemente sentado, es probable que necesites el molde más ancho del FR1 80 en lugar de subir dos tallas en el Twister."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es más ligero, el FR1 80 o el Twister XT?",
+      "answer": "El Rollerblade Twister XT suele sentirse ligeramente más ligero y pegado al pie gracias a su carcasa más estilizada y ventilada. En báscula la diferencia es moderada (alrededor de 100–150 gramos por patín según talla), pero en el pie el Twister da sensación de mayor agilidad."
+    },
+    {
+      "question": "¿Puedo montar una guía de 3 ruedas (3×110 mm) en ambos modelos?",
+      "answer": "Sí. Tanto el FR1 80 como el Twister XT utilizan el estándar de montaje de 165 mm con placas metálicas reforzadas, por lo que son 100 % compatibles con casi cualquier guía freeskate de 3×100, 3×110 o 4×90 mm del mercado (excepto guías Trinity de Powerslide)."
+    },
+    {
+      "question": "¿Traen freno de taco incluido?",
+      "answer": "Ninguno de los dos incluye freno de taco montado de serie porque están orientados a patinadores que frenan en T, en cuña o mediante derrapes. Si necesitas freno trasero, tanto FR Skates como Rollerblade venden kits compatibles aparte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patines-en-linea-adultos-amazon",
+    "mejores-patines-infantiles-extensibles-ninos",
+    "mejores-patines-en-linea-principiantes",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

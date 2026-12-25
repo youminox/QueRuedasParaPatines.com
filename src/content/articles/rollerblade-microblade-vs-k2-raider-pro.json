@@ -1,0 +1,209 @@
+{
+  "id": 207,
+  "slug": "rollerblade-microblade-vs-k2-raider-pro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "patines-en-linea",
+  "title": "Rollerblade Microblade vs K2 Raider Pro: Patines Niños",
+  "metaDescription": "Comparamos los dos patines infantiles líderes en Amazon: ajuste 4 vs 5 tallas, guía híbrida 3WD de Rollerblade frente a comodidad Softboot y lazada rápida de K2.",
+  "primaryKeyword": "rollerblade microblade vs k2 raider pro",
+  "secondaryKeywords": [
+    "rollerblade microblade vs k2 raider pro amazon",
+    "rollerblade microblade vs k2 raider pro espana",
+    "rollerblade microblade vs k2 raider pro opiniones",
+    "rollerblade microblade"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para comparar y comprar rollerblade microblade vs k2 raider pro en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Rollerblade Microblade",
+    "K2 Raider Pro"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "72 mm (4×72) o 3×80 mm en Microblade",
+    "durometer": "80A",
+    "skateType": "Patines en línea infantiles extensibles",
+    "bearingStandard": "608 (SG3 vs ABEC 3)",
+    "idealSurface": "Parques, aceras lisas, colegios y pistas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1521,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Rollerblade Microblade destaca por su soporte lateral superior para tobillos en crecimiento, su centro de gravedad más bajo y su guía híbrida 3WD que permite pasar de 4×72 mm a 3×80 mm. El K2 Raider Pro gana en rango de crecimiento (5 tallas completas frente a 4 de Rollerblade), rapidez para calzarse gracias al sistema Speed Lacing y comodidad tipo zapatilla de su bota Softboot.",
+  "comparisonTable": {
+    "caption": "Comparativa de patines infantiles extensibles: Rollerblade Microblade vs K2 Raider Pro",
+    "headers": [
+      "Característica",
+      "Rollerblade Microblade",
+      "K2 Raider Pro"
+    ],
+    "rows": [
+      [
+        "Rango de ajuste de tallas",
+        "4 tallas completas mediante botón",
+        "5 tallas completas mediante botón"
+      ],
+      [
+        "Guía / Chasis",
+        "Monobloque integrada híbrida (admite 4×72 mm o 3×80 mm)",
+        "FBI (Frame Base Interlocking) compuesta (4×72 mm, máx. 76 mm)"
+      ],
+      [
+        "Ruedas de serie",
+        "4 × 72 mm / 80A",
+        "4 × 72 mm / 80A"
+      ],
+      [
+        "Rodamientos / Baleros",
+        "Rollerblade SG3",
+        "ABEC 3"
+      ],
+      [
+        "Sistema de atado",
+        "Carraca superior, velcro 45° y cordones tradicionales",
+        "Carraca superior, velcro y Speed Lacing (tirador rápido)"
+      ],
+      [
+        "Freno de taco incluido",
+        "Sí (montado de serie)",
+        "Sí (montado de serie)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Microblade",
+      "badge": "Mejor Soporte de Tobillo y Guía Híbrida",
+      "bestFor": "Niños que empiezan desde cero y necesitan máxima estabilidad lateral en el tobillo o evolución futura a 3 ruedas.",
+      "diameterOrSize": "72 mm (4×72 / 3×80)",
+      "durometerOrSpec": "80A",
+      "discipline": "Infantil / Iniciación y progresión",
+      "priceRange": "85–110 €/$",
+      "keySpecs": [
+        "Extensible en 4 tallas reales con mecanismo de botón lateral",
+        "Guía híbrida integrada: viene con 4×72 mm y admite 3×80 mm",
+        "Ruedas 72 mm 80A con rodamientos SG3 suaves y controlables",
+        "Bota ventilada con estructura lateral firme para evitar que el tobillo venza"
+      ],
+      "pros": [
+        "Mantiene los tobillos de los niños más rectos y seguros al aprender",
+        "Posibilidad real de montar 3 ruedas de 80 mm cuando ganen nivel",
+        "Centro de gravedad muy bajo integrado en la base"
+      ],
+      "cons": [
+        "Se extiende 4 tallas (una menos que el K2 Raider Pro)",
+        "Los cordones tradicionales requieren ayuda de un adulto en niños pequeños"
+      ],
+      "analysis": "El Rollerblade Microblade es el estándar de referencia en escuelas de patinaje infantil por un motivo técnico muy claro: su estructura envuelve el tobillo con la firmeza justa para que el niño no vaya con los pies vencidos hacia dentro, un problema habitual en patines demasiado blandos o de juguetería. Al integrar la guía directamente en el chasis inferior, el patín queda muy pegado al suelo, facilitando el equilibrio desde la primera tarde. Como detalle inteligente, incluye orificios adicionales en la guía para transformar el patín de 4×72 mm a 3×80 mm cuando el niño ya patine rápido y quiera mejorar en rutas. También existen versiones Microblade Free (sin cordones) y Microblade G (colores niña), todas con la misma base mecánica fiable.",
+      "queryES": "Rollerblade Microblade patines ninos",
+      "queryUS": "Rollerblade Microblade kids inline skates"
+    },
+    {
+      "name": "K2 Raider Pro",
+      "badge": "Mejor Duración por Tallas y Lazada Rápida",
+      "bestFor": "Niños en pleno estirón que agradecen 5 tallas de ajuste y un sistema rápido para ponerse los patines solos.",
+      "diameterOrSize": "72 mm (4×72)",
+      "durometerOrSpec": "80A",
+      "discipline": "Infantil / Paseo y parque",
+      "priceRange": "80–115 €/$",
+      "keySpecs": [
+        "Extensible en 5 tallas completas para alargar varios años de uso",
+        "Sistema K2 Speed Lacing: un solo tirador aprieta los cordones en segundos",
+        "Bota K2 Original Softboot súper acolchada y ligera",
+        "Guía FBI absorbente de vibraciones con ruedas 72 mm 80A y ABEC 3"
+      ],
+      "pros": [
+        "Dura más temporadas gracias al rango de 5 tallas",
+        "Los niños pueden abrocharse solos con facilidad usando el Speed Lacing",
+        "Comodidad tipo zapatilla sin puntos duros"
+      ],
+      "cons": [
+        "Soporte lateral algo más blando que el Microblade en niños con tobillos muy laxos",
+        "La guía no admite configuración 3×80 mm"
+      ],
+      "analysis": "K2 inventó el concepto Softboot y el Raider Pro aplica esa comodidad al patinaje infantil con dos bazas muy prácticas para padres e hijos. La primera es el rango de extensión de 5 tallas completas (frente a las 4 habituales), lo que en pleno crecimiento puede suponer un año extra de uso antes de cambiar de patín. La segunda es el tirador Speed Lacing en la versión Pro: en lugar de pelearse con cordones largos que se desatan, el niño tira del cordón rápido, bloquea la pinza y cierra el velcro y la carraca en menos de un minuto. Sus ruedas de 72 mm 80A y rodamientos ABEC 3 ofrecen una rodadura progresiva y segura que no se dispara en exceso en pendientes suaves.",
+      "queryES": "K2 Raider Pro patines ninos",
+      "queryUS": "K2 Raider Pro kids inline skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "soporte-tobillo-vs-comodidad-softboot",
+      "heading": "Soporte del tobillo frente a comodidad tipo zapatilla",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un niño empieza a patinar entre los 4 y los 10 años, la musculatura de sus tobillos aún se está desarrollando. Si la bota es demasiado blanda, los patines tienden a inclinarse hacia dentro (pronación), haciendo que las ruedas raspen por el canto interno y el niño se canse o se frustre rápido. En este punto, el Rollerblade Microblade ofrece una caña ligeramente más rígida y envolvente que mantiene el pie mejor alineado.",
+        "El K2 Raider Pro apuesta por una bota Softboot muy mullida que resulta comodísima nada más probarla en casa. Para la mayoría de niños de peso estándar cumple de sobra, especialmente si se aprieta bien el velcro de 45 grados y la carraca superior; solo en niños que tuerzan mucho los tobillos hacia dentro resulta preferible la sujeción extra del Rollerblade."
+      ]
+    },
+    {
+      "id": "cuatro-tallas-vs-cinco-tallas",
+      "heading": "4 tallas vs 5 tallas: cuánto tiempo le durarán realmente",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos utilizan un botón pulsador que desliza la puntera hacia delante sin cambiar la posición del talón ni del chasis. El Rollerblade Microblade cubre 4 tallas europeas (por ejemplo 28–32, 33–36.5 o 36.5–40.5), mientras que el K2 Raider Pro alcanza 5 tallas completas (como 29–34, 32–37 o 35–40).",
+        "En la práctica, 4 tallas suelen cubrir entre 2 y 3 años de crecimiento normal, mientras que las 5 tallas de K2 pueden estirarse hasta 3 o 4 años. Eso sí, ten en cuenta que en un patín de 5 tallas, cuando está en la talla mínima, la guía sobresale un poco menos proporcionada que en el último número, aunque K2 lo resuelve bastante bien con su chasis compuesto FBI."
+      ],
+      "callout": {
+        "label": "Consejo de Compra",
+        "text": "Nunca compres el rango superior pensando en que le dure más si el niño está por debajo de la talla mínima. Un patín grande aunque esté recogido al mínimo provocará rozaduras en el talón y falta de control."
+      }
+    },
+    {
+      "id": "lazada-rapida-y-guia-3wd",
+      "heading": "Facilidad para calzarse (Speed Lacing) vs evolución a 3 ruedas",
+      "level": 2,
+      "paragraphs": [
+        "Si tu hijo va a clases extraescolares en el colegio o se cambia en el parque, la autonomía importa. El sistema Speed Lacing del K2 Raider Pro permite que incluso niños de 6 años se ajusten el patín solos en treinta segundos. En el Rollerblade Microblade estándar tendrás que atar cordones clásicos (a menos que elijas la variante Microblade Free sin cordones).",
+        "Por otro lado, si tu hijo ya patina con soltura y quiere correr más en rutas familiares por carril bici, la guía híbrida 3WD del Microblade es un extra único: quitando las 4 ruedas de 72 mm y comprando 6 ruedas de 80 mm, el patín se transforma en un triskate infantil ágil y veloz."
+      ],
+      "bullets": [
+        "Ambos modelos montan ruedas de 72 mm y dureza 80A con rodamientos estándar 608 (muy fáciles de sustituir cuando se gasten).",
+        "Las versiones equivalentes para niña suelen venderse bajo los nombres Rollerblade Microblade G y K2 Marlee Pro."
+      ]
+    },
+    {
+      "id": "veredicto-para-padres",
+      "heading": "Cuál elegir según la edad y nivel de tu hijo",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Rollerblade Microblade si es su primer patín, si notas que tiende a meter los tobillos hacia dentro al caminar o patinar, o si te atrae la idea de poder actualizarlo a 3 ruedas de 80 mm más adelante.",
+        "Elige el K2 Raider Pro si buscas exprimir al máximo la inversión con 5 tallas de crecimiento, si tu hijo prioriza un calzado muy suave y ligero, o si valoras muchísimo la rapidez del tirador Speed Lacing para que se los ponga sin ayuda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir talla y protecciones infantiles en Amazon",
+    "paragraphs": [
+      "Para acertar a la primera con la talla de un patín extensible, mide el pie del niño apoyado en el suelo sobre un papel y compáralo con la tabla en centímetros de Rollerblade o K2. Lo ideal es que su pie actual coincida con la primera o segunda talla del rango extensible: así le quedará sujeto hoy y tendrá margen real de crecimiento durante varias temporadas.",
+      "No olvides añadir un pack básico de protecciones (muñequeras, coderas y rodilleras) y un casco homologado. En niños que aprenden a patinar, las muñequeras con férula rígida son el elemento que evita el 90 % de las lesiones al apoyar las manos en caídas hacia delante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las ruedas de 72 mm 80A sirven para patinar en la calle o solo en pista?",
+      "answer": "Sirven perfectamente para aceras lisas, parques asfaltados, patios de colegio y carriles bici. Su dureza 80A es blanda para que los niños tengan buen agarre y no resbalen al aprender, absorbiendo bien las pequeñas rugosidades del suelo."
+    },
+    {
+      "question": "¿En qué se diferencia el K2 Raider normal del K2 Raider Pro?",
+      "answer": "La diferencia principal está en el sistema de atado y la velocidad de rodadura: el K2 Raider estándar usa cordones tradicionales, mientras que el K2 Raider Pro incorpora el sistema de lazada rápida Speed Lacing (tirador con bloqueo) que facilita mucho ponérselos."
+    },
+    {
+      "question": "¿Cuánto peso soportan el Rollerblade Microblade y el K2 Raider Pro?",
+      "answer": "Aunque están diseñados para niños y preadolescentes con guías compuestas, ambos modelos soportan sin problema pesos de hasta 50–60 kg en uso normal de paseo y aprendizaje. Si el joven supera ese peso o quiere hacer saltos, conviene pasar ya a un patín de adulto de bota rígida en su talla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patines-en-linea-adultos-amazon",
+    "mejores-patines-infantiles-extensibles-ninos",
+    "mejores-patines-en-linea-principiantes",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

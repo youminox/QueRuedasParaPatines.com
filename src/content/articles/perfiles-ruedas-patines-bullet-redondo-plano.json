@@ -1,0 +1,208 @@
+{
+  "id": 198,
+  "slug": "perfiles-ruedas-patines-bullet-redondo-plano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-linea",
+  "title": "Perfiles de Ruedas de Patines: Bullet, Redondo y Plano",
+  "metaDescription": "Cómo cambia la huella de contacto entre una rueda afilada (bullet/elíptica), redonda (full radius) y plana en velocidad, giros y saltos.",
+  "primaryKeyword": "perfiles ruedas patines bullet redondo plano",
+  "secondaryKeywords": [
+    "perfiles ruedas patines bullet redondo plano amazon",
+    "perfiles ruedas patines bullet redondo plano espana",
+    "perfiles ruedas patines bullet redondo plano opiniones",
+    "hyper concrete +g 80mm 84a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre perfiles ruedas patines bullet redondo plano.",
+  "amazonBrandsModels": [
+    "Hyper Concrete +G 80mm 84A",
+    "Rollerblade Hydrogen 110mm 85A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "72–125 mm (según disciplina)",
+    "durometer": "82A–90A SHR",
+    "skateType": "Patines en línea (fitness, freeskate, velocidad, agresivo)",
+    "bearingStandard": "608 (eje 8 mm)",
+    "idealSurface": "Asfalto, carril bici, pista pulida y skatepark"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1567,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El perfil de una rueda de patines define la forma de su banda de rodadura y el tamaño de la huella en contacto con el suelo. El perfil afilado (bullet o elíptico) minimiza la fricción para ganar velocidad y agilidad en giros; el redondo (full radius) equilibra agarre y maniobrabilidad para freeskate urbano; y el plano (square/flat) maximiza la estabilidad en recepciones de saltos y grinds de agresivo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de perfiles de ruedas en patines en línea",
+    "headers": [
+      "Perfil de rueda",
+      "Huella de contacto",
+      "Velocidad punta",
+      "Estabilidad lateral",
+      "Disciplina recomendada"
+    ],
+    "rows": [
+      [
+        "Bullet / Elíptico (afilado)",
+        "Estrecha (2–4 mm en línea recta)",
+        "Muy alta (menor resistencia al rodamiento)",
+        "Media (exige buen control de tobillo)",
+        "Velocidad, maratón, triskate y slalom técnico"
+      ],
+      [
+        "Redondo / Full Radius",
+        "Media (5–8 mm progresiva al inclinar)",
+        "Alta (equilibrio entre empuje y giro)",
+        "Alta (transición predecible en cantos)",
+        "Freeskate urbano, rutas fitness y derrapes"
+      ],
+      [
+        "Plano / Cuadrado (Flat)",
+        "Ancha (10–14 mm continua)",
+        "Moderada (mayor rozamiento)",
+        "Máxima (aterrizajes firmes y bloqueo en grinds)",
+        "Patinaje agresivo, skatepark y principiantes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hyper Concrete +G 80mm 84A",
+      "badge": "Referencia Perfil Redondo",
+      "bestFor": "Patinadores urbanos y de freeskate que buscan agarre progresivo y resistencia en saltos.",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "84A",
+      "discipline": "Freeskate / Urbano",
+      "priceRange": "55–70 €/$ (pack 4 u 8)",
+      "keySpecs": [
+        "Perfil redondo completo (full radius) de contacto progresivo",
+        "Fórmula +G de uretano de alto agarre en asfalto rugoso",
+        "Núcleo reforzado compacto para soportar impactos de escaleras",
+        "Compatible con chasis/guías estándar de 4×80 mm y ejes de 8 mm"
+      ],
+      "pros": [
+        "Transición muy noble al cantear en giros cerrados",
+        "Absorbe vibraciones mejor que compuestos 86A–88A",
+        "Desgaste uniforme si se mantiene una rotación periódica"
+      ],
+      "cons": [
+        "Menos velocidad punta en recta que un perfil bullet de 85A+",
+        "Algo más pesada que ruedas con núcleo hueco de radios abiertos"
+      ],
+      "analysis": "La Hyper Concrete +G 80mm 84A es el ejemplo clásico de cómo un perfil redondo bien diseñado transforma la sensación sobre asfalto imperfecto. A diferencia de las ruedas afiladas que obligan a corregir constantemente la pisada sobre grietas o baldosas, su corona semicircular reparte la presión de forma progresiva desde el centro hacia los flancos. En frenadas en T y derrapes controlados como el powerslide, el uretano muerde el suelo con predictibilidad antes de soltar, evitando sustos en pasos de cebra o aceras pulidas. Su núcleo cerrado y rígido soporta recepciones de saltos sin flexar lateralmente, convirtiéndola en una opción muy fiable para quienes priorizan control urbano sobre velocidad pura.",
+      "queryES": "Hyper Concrete +G 80mm 84A ruedas patines",
+      "queryUS": "Hyper Concrete +G 80mm 84A inline skate wheels"
+    },
+    {
+      "name": "Rollerblade Hydrogen 110mm 85A",
+      "badge": "Referencia Perfil Bullet",
+      "bestFor": "Patinadores de triskate, rutas largas y fitness rápido que buscan máxima inercia.",
+      "diameterOrSize": "110 mm",
+      "durometerOrSpec": "85A SHR",
+      "discipline": "Triskate / Maratón / Urbano rápido",
+      "priceRange": "75–95 €/$ (pack 6 u 8)",
+      "keySpecs": [
+        "Perfil elíptico/bullet optimizado para reducir fricción frontal",
+        "Uretano estadounidense SHR (Super High Rebound) de alta respuesta",
+        "Núcleo con diseño Scooped para aligerar peso sin perder rigidez",
+        "Estándar de rodamientos 608 (baleros/rulemanes de 8 mm)"
+      ],
+      "pros": [
+        "Mantiene la velocidad de crucero con menos esfuerzo muscular",
+        "Cambio de canto rapidísimo en curvas amplias y slalom rápido",
+        "Excelente retorno de energía en cada empuje lateral"
+      ],
+      "cons": [
+        "Menor estabilidad inicial si vienes de ruedas anchas o planas",
+        "Precio superior al de gamas básicas de 82A"
+      ],
+      "analysis": "En diámetros grandes como 110 mm, el perfil bullet de la Rollerblade Hydrogen 85A marca una diferencia inmediata frente a una rueda más chata. Al estrechar la línea de contacto central, la rueda corta el aire y reduce la deformación por aplastamiento bajo el peso del patinador, lo que se traduce en más metros recorridos por cada zancada. Cuando inclinas el tobillo en el empuje doble (double push) o en curvas enlazadas, el flanco elíptico apoya de golpe con gran precisión. Es el perfil idóneo para chasis de 3 ruedas y rutas de 15 a 40 kilómetros donde cada vatio ahorrado cuenta.",
+      "queryES": "Rollerblade Hydrogen 110mm 85A ruedas",
+      "queryUS": "Rollerblade Hydrogen 110mm 85A inline wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-perfil-de-una-rueda",
+      "heading": "Qué es exactamente el perfil y por qué importa tanto como la dureza",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miramos una rueda de patines en línea de frente —como si la cortáramos transversalmente por la mitad—, la silueta que dibuja el uretano desde un borde lateral hasta el opuesto es su perfil. Aunque dos ruedas compartan diámetro (por ejemplo, 80 mm) y durómetro (85A), una con punta afilada y otra con corona ancha se comportarán como dos vehículos distintos bajo tus botas.",
+        "La razón física está en la huella de contacto: la pequeña porción de poliuretano que se deforma contra el pavimento en cada instante. Cuanto más estrecha es esa huella, menor es la resistencia a la rodadura y más fácil resulta iniciar un giro. Cuanto más ancha, mayor es el agarre mecánico en línea recta y la sensación de aplomo al caer de un salto."
+      ],
+      "bullets": [
+        "Ancho estándar de rueda en línea: casi todas miden 24 mm de ancho en la zona de los rodamientos/baleros, pero la forma en que el uretano se estrecha hacia el exterior cambia por completo.",
+        "Interacción con el durómetro: un perfil afilado con dureza blanda (80A–82A) se aplasta demasiado rápido; por eso los perfiles bullet suelen fabricarse en 84A–88A SHR."
+      ]
+    },
+    {
+      "id": "perfil-bullet-o-eliptico",
+      "heading": "Perfil Bullet (afilado o elíptico): velocidad pura y cambio de canto rápido",
+      "level": 2,
+      "paragraphs": [
+        "El perfil bullet recibe su nombre por su parecido con la punta de una bala o una ojiva. Es el estándar indiscutible en patinaje de velocidad, maratón, ruedas grandes de 100 mm a 125 mm y buena parte del slalom moderno. Al tener una cresta central muy estrecha, el rozamiento en línea recta es mínimo y el patín acelera con una ligereza notable.",
+        "Sin embargo, esa misma agilidad exige técnica. Si tus tobillos tienden a vencerse hacia dentro (pronación) o todavía estás consolidando el equilibrio sobre un solo pie, una rueda demasiado afilada puede sentirse nerviosa al principio. Además, al concentrar el desgaste en una franja tan fina, conviene rotar las ruedas con frecuencia para no aplanar el vértice prematuramente."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si montas ruedas bullet nuevas en un chasis de freeskate, dales 2 o 3 sesiones antes de hacer derrapes agresivos. Así asientas el uretano y te acostumbras a la velocidad de entrada en curva."
+      }
+    },
+    {
+      "id": "perfil-redondo-full-radius",
+      "heading": "Perfil Redondo (Full Radius): el todoterreno del freeskate y la ciudad",
+      "level": 2,
+      "paragraphs": [
+        "El perfil redondo o semicircular mantiene una curvatura suave y constante de lado a lado. Es el perfil favorito para patinaje urbano de 76 mm, 80 mm y 84 mm porque ofrece una respuesta muy progresiva: al patinar recto tienes suficiente goma en el suelo para filtrar adoquines o asfalto roto, y al inclinar el patín la transición hacia el canto interior o exterior ocurre sin escalones bruscos.",
+        "En trucos de freeskate, bajadas de escaleras y derrapes como el magic slide o el soul slide, el perfil redondo aporta un extra de uretano en los hombros de la rueda. Eso significa más material disponible para desgastar antes de llegar al núcleo y un agarre más constante cuando la rueda ya lleva varias semanas de uso."
+      ]
+    },
+    {
+      "id": "perfil-plano-square",
+      "heading": "Perfil Plano (Square / Flat): estabilidad máxima en agresivo y skatepark",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas de perfil plano —habituales en diámetros de 55 mm a 65 mm para patinaje agresivo, aunque también presentes en algunos modelos infantiles o de fitness muy básico— presentan una banda de rodadura casi horizontal con bordes marcados. Su objetivo no es la velocidad en ruta, sino ofrecer una plataforma ancha y predecible.",
+        "Al aterrizar un gap o un salto desde un módulo en el skatepark, esa huella ancha evita que el patín se tuerza en el primer milisegundo de impacto. En configuraciones flat (4 ruedas iguales) o anti-rocker, también ayuda a que los bordes no muerdan el coping de metal o la barandilla cuando no toca."
+      ],
+      "bullets": [
+        "Ventaja clave: máxima confianza para principiantes y aterrizajes de saltos.",
+        "Desventaja clave: mayor resistencia al avance y giros más torpes en curvas cerradas sobre asfalto."
+      ]
+    },
+    {
+      "id": "como-evoluciona-el-perfil-con-el-desgaste",
+      "heading": "Cómo cambia el perfil con el uso y cómo elegir según tu nivel",
+      "level": 2,
+      "paragraphs": [
+        "Ningún perfil permanece intacto para siempre. Debido al empuje lateral del patinaje en línea, la mayoría de patinadores desgasta primero la cara interna de las ruedas, convirtiendo poco a poco un perfil redondo o bullet en un perfil asimétrico o biselado. Si no rotas las ruedas cada 3 o 4 salidas, acabarás perdiendo el perfil original y notarás vibraciones o falta de agarre en un lado.",
+        "Para elegir bien al comprar recambios en Amazon o tiendas especializadas, parte siempre de tu terreno habitual: elige perfil redondo si patinas por ciudad con cambios de pavimento, saltos pequeños y frenadas frecuentes; pasa a perfil bullet si buscas hacer kilómetros a buen ritmo, llevar triskate de 100–110 mm o practicar slalom; y reserva el perfil plano exclusivamente para patinaje agresivo o skatepark puro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner ruedas de perfil bullet en unos patines de freeskate de 4×80 mm?",
+      "answer": "Sí, siempre que respetes el diámetro máximo que admite tu guía o chasis (por ejemplo, 80 mm) y el estándar de rodamientos 608. Pasar de un perfil redondo a uno bullet en 80 mm hará que el patín gire más rápido y mantenga mejor la inercia en recta, aunque notarás algo menos de amortiguación en adoquines."
+    },
+    {
+      "question": "¿Qué perfil dura más kilómetros si freno mucho en T?",
+      "answer": "El perfil redondo suele ofrecer una vida útil más equilibrada para quienes frenan en T con frecuencia, porque reparte mejor el volumen de uretano hacia los hombros laterales. Un perfil muy afilado pierde su vértice en pocas frenadas si no alternas el pie de freno y rotas las ruedas."
+    },
+    {
+      "question": "¿Las ruedas de patines de 4 ruedas (quad) usan los mismos perfiles?",
+      "answer": "No exactamente. Las ruedas quad son mucho más anchas (entre 30 mm y 40 mm) y suelen tener una superficie de contacto plana con cantos rectos (square lip) para máximo agarre en derby o ruta, o cantos ligeramente redondeados (radius edge) en artístico y skatepark para facilitar giros y slides."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-en-linea-calidad-precio",
+    "rollerblade-hydrogen-80mm-85a-analisis-opiniones",
+    "mejores-ruedas-80mm-85a-freeskate-urbano",
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior"
+  ]
+}

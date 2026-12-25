@@ -1,0 +1,202 @@
+{
+  "id": 152,
+  "slug": "como-saber-si-un-rodamiento-esta-roto-o-solo-sucio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodamientos-frenos-herramientas",
+  "title": "Cómo Saber si un Rodamiento Está Roto o Solo Sucio",
+  "metaDescription": "Por qué la prueba de girar la rueda en el aire engaña: el test bajo carga, holgura axial, ruido metálico seco y cuándo conviene cambiar el juego completo.",
+  "primaryKeyword": "como saber si rodamiento patines esta roto o sucio",
+  "secondaryKeywords": [
+    "como saber si rodamiento patines esta roto o sucio amazon",
+    "como saber si rodamiento patines esta roto o sucio espana",
+    "como saber si rodamiento patines esta roto o sucio opiniones",
+    "bones reds"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como saber si rodamiento patines esta roto o sucio.",
+  "amazonBrandsModels": [
+    "Bones Reds",
+    "Wicked ABEC 9"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "Medida 608 (22×8×7 mm)",
+    "durometer": "Acero cromado / Escudo desmontable",
+    "skateType": "Patines en línea y patines quad",
+    "bearingStandard": "608Z / 608RS (8 mm eje)",
+    "idealSurface": "Mantenimiento tras lluvia, polvo y ciudad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1319,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber si un rodamiento (balero o rulemán) está roto o solo sucio, no te fíes de girar la rueda en el aire. Un rodamiento sucio hace un ruido arenoso constante, se frena rápido al tacto pero gira sin trabones duros tras limpiarlo con disolvente. Un rodamiento roto presenta holgura lateral excesiva, chasquidos metálicos secos, pistas picadas por óxido o una jaula deformada que se bloquea en un punto concreto incluso recién engrasado.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: síntomas de rodamiento sucio frente a rodamiento dañado",
+    "headers": [
+      "Síntoma observado",
+      "Rodamiento solo sucio",
+      "Rodamiento roto / irrecuperable",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Ruido al girar",
+        "Crujido fino continuo de arena o polvo",
+        "Golpeteo metálico seco o chasquido rítmico",
+        "Limpiar si es arena; cambiar si golpea"
+      ],
+      [
+        "Giro con los dedos",
+        "Pesado y espeso por grasa vieja",
+        "Se engancha o frena en un ángulo exacto",
+        "Limpiar en el primer caso; desechar en el segundo"
+      ],
+      [
+        "Holgura lateral (juego)",
+        "Mínima o nula entre aro interior y exterior",
+        "Bailoteo visible o ruido de cascabel fuerte",
+        "Sustituir el rodamiento completo"
+      ],
+      [
+        "Aspecto visual",
+        "Grasa negra y polvo pegado al escudo",
+        "Óxido naranja en bolas, escudo hundido o jaula rota",
+        "Descartar los oxidados o doblados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bones Reds",
+      "badge": "Recambio más Fiable",
+      "bestFor": "Sustituir un juego dañado por agua o desgaste con facilidad de limpieza",
+      "diameterOrSize": "608 (pack 8 o 16 unidades)",
+      "durometerOrSpec": "Acero Skate Rated con escudo de goma desmontable",
+      "discipline": "Freeskate / Quad / Skatepark",
+      "priceRange": "20–35 €/$",
+      "keySpecs": [
+        "Escudo rojo de goma sin contacto fácil de retirar para limpiar",
+        "Jaula de nylon de alta velocidad que resiste impactos",
+        "Pre-lubricados con aceite Speed Cream de fábrica",
+        "Tolerancias consistentes pensadas para cargas laterales del patinaje"
+      ],
+      "pros": [
+        "Muy fáciles de abrir, limpiar y volver a lubricar sin dañar el sello",
+        "Rodar suave y silencioso desde el primer kilómetro",
+        "Excelente relación durabilidad-precio en Amazon"
+      ],
+      "cons": [
+        "Un pack estándar de skate trae 8 unidades (necesitas 2 packs para un par de patines)",
+        "No son inoxidables si patinas bajo lluvia intensa sin secarlos"
+      ],
+      "analysis": "Cuando confirmas que tus rodamientos actuales están picados por el óxido o tienen jaulas rotas, los Bones Reds son el recambio más inteligente. Su gran ventaja frente a rodamientos blindados económicos no es solo la suavidad del giro bajo carga, sino que incorporan un escudo de goma roja desmontable en segundos con un alfiler. Eso te permite hacerles mantenimiento real cada pocos meses y evitar que la suciedad acabe destruyendo las pistas de acero.",
+      "queryES": "Bones Reds rodamientos patines",
+      "queryUS": "Bones Reds skate bearings"
+    },
+    {
+      "name": "Wicked ABEC 9",
+      "badge": "Alternativa Sellada 16 Pack",
+      "bestFor": "Patines en línea y quad que buscan un pack completo listo para montar",
+      "diameterOrSize": "608 (pack de 16 unidades)",
+      "durometerOrSpec": "Acero cromado ABEC 9 con lubricación ligera",
+      "discipline": "Freeskate / Triskate / Fitness",
+      "priceRange": "25–38 €/$",
+      "keySpecs": [
+        "Caja de 16 rodamientos para equipar dos patines de 4 ruedas",
+        "Lubricados con grasa sintética de larga duración",
+        "Escudo metálico o de goma según versión",
+        "Buena resistencia en rutas urbanas rápidas"
+      ],
+      "pros": [
+        "Incluye los 16 rodamientos en un solo estuche",
+        "Buena protección contra el polvo fino del asfalto",
+        "Precio competitivo por unidad"
+      ],
+      "cons": [
+        "Las versiones con escudo metálico fijo (ZZ) son más difíciles de limpiar a fondo",
+        "Si coges agua debes abrirlos o cambiarlos pronto"
+      ],
+      "analysis": "Los Wicked ABEC 9 destacan por venir directamente en formato de 16 unidades, pensado específicamente para patines de cuatro ruedas por pie (o dejar 4 de repuesto si usas triskate). Ofrecen un rodar rápido y estable bajo peso corporal, siendo una solución práctica cuando quieres renovar todo el juego de golpe sin complicarte comprando dos cajas sueltas.",
+      "queryES": "Powerslide Wicked ABEC 9 rodamientos 16",
+      "queryUS": "Wicked ABEC 9 inline skate bearings 16 pack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-giro-en-el-aire-engana",
+      "heading": "Por qué la prueba de girar la rueda en el aire te engaña",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo el mundo comprueba sus rodamientos levantando el patín y dando un manotazo a la rueda para ver cuántos segundos tarda en pararse. Ese test apenas sirve para nada real: un rodamiento completamente seco y sin grasa girará 30 segundos en el aire porque no tiene resistencia viscosa, pero en cuanto pongas tus 70 kilos encima se calentará, chirriará y perderá velocidad.",
+        "Al revés ocurre lo mismo: un rodamiento nuevo o recién engrasado con grasa densa puede pararse en 4 segundos en el aire debido a la fricción del lubricante, y sin embargo rodar como un rayo en el asfalto bajo carga. La prueba válida es rodar sobre ellos o desmontar el rodamiento y girarlo presionando el aro interior con el pulgar."
+      ]
+    },
+    {
+      "id": "test-de-holgura-y-bloqueo",
+      "heading": "El test manual en tres pasos: ruido arenoso frente a pista picada",
+      "level": 2,
+      "paragraphs": [
+        "Saca la rueda del patín, extrae el rodamiento usando la punta del eje o una herramienta específica y límpialo por fuera con un trapo. Introduce el dedo índice en el agujero central y haz girar el aro exterior mientras aplicas una ligera presión lateral. Si notas una vibración rugosa pareja, como si hubiera polvillo dentro, probablemente solo está sucio.",
+        "Si sientes un golpe seco siempre en el mismo punto de la vuelta, o si al sujetar el aro exterior y mover el interior de lado a lado notas un juego metálico exagerado (cascabeleo), las bolas o las pistas internas han sufrido desgaste por impacto o corrosión. En ese caso ninguna limpieza lo devolverá a su estado original."
+      ],
+      "bullets": [
+        "Grasa negra y espesa: suciedad normal mezclada con lubricante viejo; recuperable con limpieza.",
+        "Óxido rojo o marrón en las bolas: el acero ya tiene microporos; cambia ese rodamiento cuanto antes.",
+        "Escudo abollado hacia dentro: roza con la jaula de bolas y frena la rueda; intenta retirarlo o sustituye la pieza."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si una rueda se frena al apretar la tuerca o el tornillo del eje pero gira libre cuando está floja, el problema casi nunca es el rodamiento roto: te falta el separador interno (spacer) entre los dos rodamientos o el que llevas es demasiado corto."
+      }
+    },
+    {
+      "id": "cuando-limpiar-y-cuando-tirar",
+      "heading": "Cuándo merece la pena limpiar y cuándo es mejor cambiar el juego completo",
+      "level": 2,
+      "paragraphs": [
+        "Limpiar rodamientos tiene todo el sentido cuando patinas en seco por ciudad y acumulas polvo, pelusas o grasa degradada tras varios meses. Un baño en alcohol isopropílico o limpiador cítrico, secado completo y dos gotas de aceite específico los dejan como nuevos en media hora.",
+        "Sin embargo, si cogiste un chaparrón hace semanas y dejaste los patines guardados húmedos hasta que las ruedas quedaron clavadas, el óxido ya habrá mordido la pista de rodadura. Intentar forzar un rodamiento gripado puede incluso hacer que se parta la jaula en plena ruta y bloquee la rueda de golpe. Si más de tres o cuatro rodamientos están tocados, sale más barato y seguro montar un juego nuevo."
+      ]
+    },
+    {
+      "id": "errores-que-rompen-rodamientos",
+      "heading": "Tres errores comunes que destrozan rodamientos antes de tiempo",
+      "level": 2,
+      "paragraphs": [
+        "El primer enemigo es el agua sin secado inmediato: aunque el charco parezca pequeño, la fuerza centrífuga mete humedad dentro del escudo. El segundo es usar sprays multiusos tipo WD-40 tradicional como lubricante definitivo; disuelven la grasa original y dejan el acero seco en pocos días, acelerando el desgaste metal contra metal.",
+        "El tercer fallo ocurre al montar y desmontar: hacer palanca contra el escudo metálico con un destornillador lo hunde hacia dentro y roza las bolas. Usa siempre la zona del aro interior o una llave extractora adecuada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede patinar con un rodamiento haciendo ruido si la rueda sigue girando?",
+      "answer": "Si es un ligero zumbido de suciedad seca puedes terminar la sesión sin peligro, aunque conviene limpiarlo al llegar a casa. Si notas chasquidos fuertes o frenazos intermitentes, detente y revisa la rueda: un rodamiento con la jaula rota puede trabarse en marcha y provocar una caída."
+    },
+    {
+      "question": "¿Puedo cambiar solo un rodamiento roto o tengo que cambiar los 16?",
+      "answer": "Puedes cambiar perfectamente solo los que estén dañados, siempre que sean de la misma medida 608. De hecho, muchos patinadores guardan los rodamientos viejos que aún están sanos como repuestos de emergencia para sustituir unidades sueltas que se oxiden o golpeen."
+    },
+    {
+      "question": "¿Qué lubricante usar después de limpiar unos rodamientos sucios?",
+      "answer": "Usa aceite sintético específico para rodamientos de patines (como Bones Speed Cream) si buscas máxima velocidad y giro ligero, o grasa blanca de litio/teflón en poca cantidad si patinas por zonas con mucho polvo y prefieres espaciar los mantenimientos."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que limpiar los rodamientos en ciudad?",
+      "answer": "En asfalto seco estándar basta con revisarlos cada 3 a 6 meses según los kilómetros que hagas. Si patinas cerca de la playa (arena y salitre), por parques de tierra o después de llover, conviene limpiarlos y secarlos de inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodamientos-patines-abec-ilq-bones",
+    "mejores-herramientas-kits-limpieza-patines",
+    "bones-reds-rodamientos-patines-analisis-opiniones",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

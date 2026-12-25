@@ -1,0 +1,182 @@
+{
+  "id": 212,
+  "slug": "que-dureza-ruedas-elegir-segun-tu-peso-corporal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-linea",
+  "title": "Qué Dureza de Ruedas Elegir Según tu Peso Corporal",
+  "metaDescription": "Tabla práctica de ajuste de durómetro para patinadores de menos de 60 kg, 60–85 kg y más de 90 kg en línea y quad sin perder agarre ni aplastar el uretano.",
+  "primaryKeyword": "dureza ruedas patines segun peso",
+  "secondaryKeywords": [
+    "dureza ruedas patines segun peso amazon",
+    "dureza ruedas patines segun peso espana",
+    "dureza ruedas patines segun peso opiniones",
+    "powerslide spinner 80mm 88a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre dureza ruedas patines segun peso.",
+  "amazonBrandsModels": [
+    "Powerslide Spinner 80mm 88A",
+    "Rollerblade Hydrogen 80mm 85A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "72–110 mm (línea) / 58–65 mm (quad)",
+    "durometer": "78A–90A (ajustado por peso)",
+    "skateType": "Patines en línea y patines de 4 ruedas (quad)",
+    "bearingStandard": "608 (eje 8 mm)",
+    "idealSurface": "Asfalto urbano, carril bici y pista"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1156,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tu peso corporal comprime el uretano contra el suelo: a mayor peso, más dura debe ser la rueda para no aplastarse ni frenarse. En asfalto urbano, patinadores ligeros (< 60 kg) rinden mejor con 82A–84A para conservar agarre; entre 60 y 85 kg el estándar ideal es 84A–86A SHR; y por encima de 90 kg conviene subir a 86A–88A (o ruedas SHR de núcleo muy rígido) para evitar desgaste prematuro.",
+  "comparisonTable": {
+    "caption": "Tabla de dureza recomendada en exterior según peso corporal (en línea y quad)",
+    "headers": [
+      "Peso del patinador",
+      "Patines en línea (asfalto urbano)",
+      "Patines quad (asfalto / paseo)",
+      "Efecto si usas dureza incorrecta"
+    ],
+    "rows": [
+      [
+        "Menos de 60 kg (ligero / juvenil)",
+        "80A – 84A",
+        "78A – 82A",
+        "Con 88A+ puede resbalar en curvas y vibrar mucho"
+      ],
+      [
+        "60 kg – 85 kg (estándar)",
+        "84A – 86A SHR",
+        "78A – 85A (híbrida)",
+        "Con 78A–80A se gasta rápido y se siente pesada"
+      ],
+      [
+        "Más de 90 kg (corpulentos)",
+        "86A – 88A SHR",
+        "82A – 85A (núcleo rígido)",
+        "Con ≤ 82A se aplasta la goma, frena y se raja"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Powerslide Spinner 80mm 88A",
+      "badge": "Ideal para +85 kg y Derrapes",
+      "bestFor": "Patinadores de más de 85–90 kg que aplastan ruedas blandas o buscan máxima duración en asfalto.",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "88A",
+      "discipline": "Freeskate / Urbano",
+      "priceRange": "35–55 €/$ (pack 4 u 8)",
+      "keySpecs": [
+        "Durómetro 88A de alta resistencia a la compresión",
+        "Núcleo rígido reforzado que no flexa bajo cargas altas",
+        "Perfil ágil para ciudad y frenadas frecuentes",
+        "Estándar universal 608"
+      ],
+      "pros": [
+        "Evita la sensación chiclosa y lenta en patinadores pesados",
+        "Aguanta frenadas en T con mucho peso sin deshacerse",
+        "Precio muy competitivo frente a gamas de competición"
+      ],
+      "cons": [
+        "Demasiado dura y resbaladiza para alguien de 50 kg",
+        "Transmite más vibraciones en aceras de baldosa"
+      ],
+      "analysis": "Cuando pesas más de 85 o 90 kg, unas ruedas estándar de 80A o 82A se deforman tanto contra el pavimento que la huella de contacto se ensancha y el patín parece pegado al suelo. Las Powerslide Spinner 80mm 88A resuelven exactamente ese problema: su compuesto firme mantiene la forma circular bajo cargas elevadas, conserva la velocidad en recta y multiplica los kilómetros de vida útil frente a cualquier rueda blanda de serie.",
+      "queryES": "Powerslide Spinner 80mm 88A ruedas",
+      "queryUS": "Powerslide Spinner 80mm 88A inline wheels"
+    },
+    {
+      "name": "Rollerblade Hydrogen 80mm 85A",
+      "badge": "Equilibrio Universal 60–90 kg",
+      "bestFor": "Patinadores de peso medio (60–85 kg) e incluso pesados que buscan agarre SHR sin perder velocidad.",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "85A SHR",
+      "discipline": "Freeskate / Fitness urbano",
+      "priceRange": "65–85 €/$ (pack 8)",
+      "keySpecs": [
+        "Uretano SHR estadounidense de altísima resiliencia",
+        "Núcleo Scooped estructuralmente sólido",
+        "Equilibrio sobresaliente entre agarre en curva y rodadura",
+        "Estándar 608"
+      ],
+      "pros": [
+        "Gracias a su alto rebote SHR, soporta más peso que una 85A genérica",
+        "Agarre muy seguro incluso para patinadores ligeros de 55–65 kg",
+        "Desgaste muy uniforme"
+      ],
+      "cons": [
+        "Precio superior al de ruedas estándar",
+        "En pesos muy altos (>100 kg) con frenada en T intensa dura algo menos que una 88A"
+      ],
+      "analysis": "No toda la resistencia depende del número en el durómetro; la calidad del poliuretano SHR también cuenta. Las Rollerblade Hydrogen 80mm 85A tienen un rebote tan vivo y un núcleo tan bien apoyado que funcionan de maravilla tanto para alguien de 60 kg (que disfrutará de su agarre y suavidad) como para un patinador de 85 kg (que no notará que la rueda se hunda ni pierda inercia).",
+      "queryES": "Rollerblade Hydrogen 80mm 85A ruedas",
+      "queryUS": "Rollerblade Hydrogen 80mm 85A wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-peso-cambia-la-dureza-real",
+      "heading": "Por qué el mismo durómetro se comporta distinto según cuánto pesas",
+      "level": 2,
+      "paragraphs": [
+        "Las recomendaciones genéricas de dureza suelen asumir un patinador estándar de unos 70 kg. Sin embargo, la física del poliuretano es implacable: la fuerza que aplasta la rueda contra el asfalto es directamente proporcional a tu masa corporal (y se multiplica en saltos, giros cerrados o impulsos fuertes).",
+        "Si pesas 52 kg y montas unas ruedas de 88A en asfalto frío, apenas conseguirás comprimir el uretano para que genere huella de agarre: sentirás que el patín patina demasiado suelto y vibra en cada piedrecita. En el extremo opuesto, si pesas 95 kg y montas ruedas blandas de 80A, el uretano se aplasta en exceso en cada zancada, generando calor, frenándote en llano y desgastándose en cuestión de días."
+      ]
+    },
+    {
+      "id": "guia-por-tramos-de-peso",
+      "heading": "Ajuste práctico por tramos de peso: ligero, medio y pesado",
+      "level": 2,
+      "paragraphs": [
+        "Para patinadores ligeros (menos de 60 kg, incluidos muchos adolescentes y mujeres menudas), el rango ideal en calle es 80A a 84A en línea y 78A a 82A en quad. No necesitas durezas extremas para que la rueda dure, y agradecerás ese punto extra de goma blanda para agarrar bien en curvas y filtrar las juntas del suelo.",
+        "En la franja estándar (60 a 85 kg), 84A a 86A SHR en línea (y 78A en exterior o 84A–85A híbrida en quad) es el equilibrio perfecto. Por encima de 90 kg, conviene evitar cualquier rueda por debajo de 85A en patines en línea urbanos: sube a 86A–88A SHR y prioriza siempre ruedas con núcleo compacto o reforzado para evitar que el plástico flexe o el uretano se raje."
+      ],
+      "callout": {
+        "label": "Dato Clave en Quad",
+        "text": "En patines de 4 ruedas (quad) para asfalto, incluso si pesas más de 90 kg, no subas a 92A–98A para la calle porque perderás tracción y vibrarás muchísimo. Quédate en 78A de buena calidad (como Radar Energy) o sube a 82A–85A híbridas con núcleo rígido."
+      }
+    },
+    {
+      "id": "otros-factores-que-modifican-la-ecuacion",
+      "heading": "Temperatura del asfalto, número de ruedas y estilo de frenada",
+      "level": 2,
+      "paragraphs": [
+        "Además del peso, ten en cuenta tres variables rápidas: en verano, con el asfalto a 40 °C, el poliuretano se ablanda naturalmente, por lo que un punto extra de dureza ayuda; en invierno, con suelo frío, las ruedas se endurecen y conviene priorizar agarre.",
+        "También influye si llevas 3 o 4 ruedas: en un triskate (3×110 mm), el mismo peso corporal se reparte entre 3 puntos de apoyo en lugar de 4, lo que aumenta un 33 % la carga por rueda. Si pesas más de 85 kg y usas 3 ruedas, elegir 85A–88A SHR de buena calidad es todavía más importante."
+      ],
+      "bullets": [
+        "Si frenas mucho en T y pesas +85 kg: evita 80A–82A o te quedarás sin ruedas en pocas semanas.",
+        "Si haces saltos urbanos: el impacto multiplica tu peso por 3 o 4; exige núcleo sólido y 85A–88A."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si peso 95 kg y compro patines nuevos con ruedas 82A, tengo que cambiarlas el primer día?",
+      "answer": "No es obligatorio tirarlas nuevas; úsalas durante las primeras semanas para aprender o pasear. Simplemente notarás que se desgastan más rápido y que cuando las sustituyas por unas 85A–88A SHR el patín irá notablemente más rápido y fluido."
+    },
+    {
+      "question": "¿En pista cubierta de cemento pulido o madera también influye el peso?",
+      "answer": "Sí, exactamente igual. En roller derby o patinaje artístico en pista cubierta, un patinador de 55 kg suele preferir ruedas de 88A–92A para no resbalar, mientras que un patinador de 90 kg en la misma pista puede necesitar 95A–98A para conseguir el mismo nivel de deslizamiento controlado sin que la rueda se pegue al suelo."
+    },
+    {
+      "question": "¿Las ruedas con núcleo de aluminio ayudan si peso más de 90 kg?",
+      "answer": "Sí, en disciplinas donde existen (como velocidad, maratón o algunas ruedas de quad), el núcleo de aluminio no flexa bajo carga y disipa mejor el calor. Sin embargo, para uso urbano normal en 80 mm, un buen núcleo plástico reforzado (como el de Undercover, Hyper Concrete o Rollerblade Hydrogen) es más que suficiente y absorbe mejor los golpes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-en-linea-calidad-precio",
+    "rollerblade-hydrogen-80mm-85a-analisis-opiniones",
+    "mejores-ruedas-80mm-85a-freeskate-urbano",
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior"
+  ]
+}

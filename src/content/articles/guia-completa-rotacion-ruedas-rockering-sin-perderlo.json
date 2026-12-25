@@ -1,0 +1,185 @@
+{
+  "id": 170,
+  "slug": "guia-completa-rotacion-ruedas-rockering-sin-perderlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Cómo Rotar Ruedas en Setup Rockering sin Perder el Perfil",
+  "metaDescription": "El truco para invertir cantos y cambiar del patín izquierdo al derecho manteniendo la diferencia de milímetros entre extremos y ruedas centrales.",
+  "primaryKeyword": "como rotar ruedas patines con rockering",
+  "secondaryKeywords": [
+    "como rotar ruedas patines con rockering amazon",
+    "como rotar ruedas patines con rockering espana",
+    "como rotar ruedas patines con rockering opiniones",
+    "hyper concrete +g 80mm 84a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como rotar ruedas patines con rockering.",
+  "amazonBrandsModels": [
+    "Hyper Concrete +G 80mm 84A",
+    "Sonic Pro Skate Tool"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "76–80–80–76 mm (rockering)",
+    "durometer": "84A–85A SHR",
+    "skateType": "Patines en línea slalom / freeskate",
+    "bearingStandard": "608 (eje 8 mm)",
+    "idealSurface": "Pista de conos, plaza y asfalto urbano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1162,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para rotar ruedas en setup rockering (por ejemplo 76-80-80-76 mm) sin perder el perfil arqueado, nunca debes intercambiar las ruedas centrales con las de los extremos. La regla exacta consiste en mantener cada rueda en su misma posición numérica (1 con 1, 2 con 2, 3 con 3 y 4 con 4) cruzándola al patín contrario y volteando el dibujo hacia dentro para igualar el desgaste del canto.",
+  "comparisonTable": {
+    "caption": "Esquema de rotación exacta para rockering clásico (76–80–80–76 mm) o guía rockeada (4×80 mm)",
+    "headers": [
+      "Posición",
+      "Tipo de Rockering por Ruedas (76-80-80-76)",
+      "Tipo de Rockering por Guía (4×80 mm)",
+      "Movimiento de Rotación Correcto"
+    ],
+    "rows": [
+      [
+        "Rueda 1 (Punta)",
+        "76 mm → Pasa a posición 1 del otro patín",
+        "80 mm → Pasa a posición 4 del otro patín (o 1 si desgastas punta)",
+        "Voltear cara externa hacia el interior"
+      ],
+      [
+        "Rueda 2 (Centro del.)",
+        "80 mm → Pasa a posición 2 (o 3) del otro patín",
+        "80 mm → Pasa a posición 3 del otro patín",
+        "Voltear cara externa hacia el interior"
+      ],
+      [
+        "Rueda 3 (Centro tras.)",
+        "80 mm → Pasa a posición 3 (o 2) del otro patín",
+        "80 mm → Pasa a posición 2 del otro patín",
+        "Voltear cara externa hacia el interior"
+      ],
+      [
+        "Rueda 4 (Talón)",
+        "76 mm → Pasa a posición 4 del otro patín",
+        "80 mm → Pasa a posición 1 del otro patín",
+        "Voltear cara externa hacia el interior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hyper Concrete +G 80mm 84A",
+      "badge": "Referencia Slalom y Rockering",
+      "bestFor": "Patinadores de slalom y freeskate que buscan desgaste lento y predecible para mantener el rockering estable",
+      "diameterOrSize": "80 mm (disponible en 76 mm)",
+      "durometerOrSpec": "84A uretano de alta densidad",
+      "discipline": "Slalom y freeskate urbano",
+      "priceRange": "38–52 €/$ (pack de 4)",
+      "keySpecs": [
+        "Disponibilidad en 76 mm y 80 mm para montar rockering por diámetro",
+        "Perfil redondeado con excelente agarre en giros de conos",
+        "Desgaste uniforme y muy lento",
+        "Núcleo reforzado resistente a cargas laterales"
+      ],
+      "pros": [
+        "Mantiene el arco del rockering estable durante semanas",
+        "Gran control en trucos sobre una rueda (wheelings)",
+        "Fácil de encontrar en packs de 4 para combinar 76 y 80 mm"
+      ],
+      "cons": [
+        "Algo más pesada que ruedas con núcleo hueco"
+      ],
+      "analysis": "Las Hyper Concrete +G 80mm 84A (y su versión hermana de 76 mm) son el estándar clásico en slalom porque su uretano se desgasta de forma muy progresiva y sin arrancar trozos al hacer frenadas o derrapes cortos. Esto es clave cuando llevas rockering: si una rueda blanda se gasta rápido en los extremos, el patín se vuelve excesivamente nervioso; con las Hyper Concrete puedes predecir y controlar el desgaste en cada rotación.",
+      "queryES": "Hyper Concrete +G 80mm 84A ruedas",
+      "queryUS": "Hyper Concrete +G 80mm 84A inline wheels"
+    },
+    {
+      "name": "Sonic Pro Skate Tool",
+      "badge": "Herramienta Imprescindible",
+      "bestFor": "Patinadores que rotan sus ruedas con frecuencia y necesitan llave Allen de 4 mm y extractor de rodamientos",
+      "diameterOrSize": "Llave Allen 4 mm / Torx T25",
+      "durometerOrSpec": "Acero endurecido con mango ergonómico",
+      "discipline": "Mantenimiento de patines",
+      "priceRange": "18–26 €/$",
+      "keySpecs": [
+        "Punta Allen de 4 mm para la mayoría de ejes de patines",
+        "Extractor lateral integrado para sacar rodamientos sin dañar tapas",
+        "Mango en T para hacer palanca con seguridad"
+      ],
+      "pros": [
+        "Ahorra tiempo al desmontar y voltear 8 ruedas",
+        "Evita redondear tornillos de aluminio frente a llaves baratas"
+      ],
+      "cons": [
+        "Verifica si tus ejes usan Torx T25 (requiere adaptador en algunos modelos)"
+      ],
+      "analysis": "Rotar un setup rockering exige disciplina para no mezclar posiciones ni dañar los tornillos de los ejes. La Sonic Pro Skate Tool ofrece un mango cómodo y acero de calidad que encaja con precisión en los tornillos pasantes de 4 mm, permitiéndote completar la rotación en menos de diez minutos.",
+      "queryES": "Sonic Pro Skate Tool llave patines",
+      "queryUS": "Sonic Pro Skate Tool inline skate"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-rockering-por-ruedas-vs-guia",
+      "heading": "Rockering por diámetro de ruedas vs rockering en la propia guía",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar la llave Allen, debes identificar qué tipo de rockering usas. El rockering tradicional (banana) en guías planas se consigue montando dos ruedas más pequeñas en los extremos y dos más grandes en el centro (76-80-80-76 mm o 72-76-76-72 mm). Si aplicases aquí la rotación estándar 1-3 / 2-4 de un patín flat, destruirías el rockering al instante.",
+        "En cambio, si tienes una guía pre-rockeada (como muchas guías de slalom que ya traen los agujeros 1 y 4 elevados 2 mm, o llevan levas excéntricas) y montas las cuatro ruedas del mismo tamaño (por ejemplo 4×80 mm), entonces sí puedes rotar 1-3 y 2-4 con normalidad porque es el chasis quien mantiene la altura."
+      ],
+      "bullets": [
+        "Guía plana + ruedas 76-80-80-76 mm: nunca mezcles extremos (1 y 4) con centrales (2 y 3).",
+        "Guía rockeada + ruedas 4×80 mm iguales: rota en cruz 1↔3 y 2↔4 como un patín estándar.",
+        "Rockering natural (desgaste): si lo generaste patinando, rota sin intercambiar extremos con centro para conservarlo."
+      ]
+    },
+    {
+      "id": "paso-a-paso-rotacion-rockering",
+      "heading": "Paso a paso para rotar 76-80-80-76 mm sin perder el arqueo",
+      "level": 2,
+      "paragraphs": [
+        "Coloca ambos patines frente a ti en paralelo y saca primero solo las ruedas de un patín o trabaja por pares para no confundir los diámetros. Toma la rueda 1 (punta de 76 mm) del patín izquierdo y pásala a la posición 1 del patín derecho, girándola 180 grados para que el dibujo que miraba hacia fuera ahora quede hacia dentro.",
+        "Haz exactamente lo mismo con la rueda 4 (talón de 76 mm): pásala a la posición 4 del patín contrario volteando la cara. Con las ruedas centrales de 80 mm (posiciones 2 y 3) puedes intercambiar 2 del izquierdo con 3 del derecho y 3 del izquierdo con 2 del derecho, siempre volteando el canto desgastado hacia el exterior."
+      ],
+      "callout": {
+        "label": "Truco de Taller",
+        "text": "Si notas que desgastas mucho más la rueda delantera (1) que la trasera (4) por frenadas o empujes, intercambia la 1 del patín izquierdo con la 4 del patín derecho (ambas de 76 mm). Así mantienes intacto el rockering y repartes el desgaste entre punta y talón."
+      }
+    },
+    {
+      "id": "cada-cuanto-rotar-y-medir-desgaste",
+      "heading": "Cada cuánto rotar y qué hacer si las centrales se gastan más rápido",
+      "level": 2,
+      "paragraphs": [
+        "En un setup rockering, las ruedas centrales (2 y 3) soportan el mayor porcentaje de peso durante los giros y las transiciones, por lo que suelen desgastarse algo más rápido que los extremos. Si tardas demasiado en rotarlas, la diferencia de 4 mm (2 mm de radio) se irá reduciendo hasta dejar el patín casi plano.",
+        "Lo ideal es revisar visualmente el bisel del canto interno cada 3 o 4 sesiones intensas. En cuanto veas que el borde interior empieza a aplanarse, realiza la rotación cruzada volteando las caras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pasa si quiero recuperar el rockering cuando mis ruedas de 80 mm ya han bajado a 76 mm?",
+      "answer": "Si las ruedas centrales de 80 mm se han desgastado hasta medir 76–77 mm y las de los extremos están en 74 mm, sigues conservando el rockering proporcional. Solo necesitas medir con un pie de rey o regla para asegurarte de que las dos centrales siguen siendo al menos 2–3 mm más grandes que las de los extremos."
+    },
+    {
+      "question": "¿Puedo montar rockering en una guía 3×110 mm?",
+      "answer": "No se recomienda en guías triskate estándar de 3 ruedas porque dejarías el patín apoyado casi sobre una sola rueda central con muy poca estabilidad en línea recta. El rockering clásico está pensado para configuraciones de 4 ruedas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre rockering completo (banana) y rockering frontal?",
+      "answer": "El rockering completo eleva tanto la rueda delantera como la trasera (76-80-80-76 mm), maximizando la agilidad en slalom. El rockering frontal solo lleva más pequeña la rueda delantera (76-80-80-80 mm), lo que da más estabilidad en talón para freeskate urbano."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

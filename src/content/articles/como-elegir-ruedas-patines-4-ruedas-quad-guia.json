@@ -1,0 +1,228 @@
+{
+  "id": 29,
+  "slug": "como-elegir-ruedas-patines-4-ruedas-quad-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-quad",
+  "title": "Cómo Elegir Ruedas para Patines de 4 Ruedas (Quad)",
+  "metaDescription": "Todo sobre diámetro (55–65 mm), ancho de contacto (30–40 mm), dureza (78A a 101A) y borde redondeado o biselado para patinar en calle, pista o skatepark.",
+  "primaryKeyword": "como elegir ruedas patines 4 ruedas quad",
+  "secondaryKeywords": [
+    "como elegir ruedas patines 4 ruedas quad amazon",
+    "como elegir ruedas patines 4 ruedas quad espana",
+    "como elegir ruedas patines 4 ruedas quad opiniones",
+    "radar energy 62mm 78a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como elegir ruedas patines 4 ruedas quad.",
+  "amazonBrandsModels": [
+    "Radar Energy 62mm 78A",
+    "Atom Pulse 65mm 78A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "55 mm a 65 mm",
+    "durometer": "78A a 101A",
+    "skateType": "Patines de 4 ruedas (Quad)",
+    "bearingStandard": "608 (eje 8 mm estándar)",
+    "idealSurface": "Calle, pista interior y skatepark"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1153,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir ruedas de patines de 4 ruedas (quad) debes cruzar cuatro medidas: dureza (78A–82A para calle, 90A–98A para pista cubierta, 95A–101A para skatepark), diámetro (57–65 mm según busques agilidad o absorción de grietas), anchura (30–33 mm para baile/agilidad frente a 37–40 mm para estabilidad) y perfil del borde (redondeado para cruzar y bailar, biselado/recto para mayor agarre en velocidad).",
+  "comparisonTable": {
+    "caption": "Guía rápida de configuración de ruedas quad según disciplina y suelo",
+    "headers": [
+      "Disciplina / Suelo",
+      "Diámetro ideal",
+      "Anchura",
+      "Dureza recomendada",
+      "Perfil del borde"
+    ],
+    "rows": [
+      [
+        "Calle y rutas largas (Asfalto)",
+        "62 – 65 mm",
+        "32 – 38 mm",
+        "78A",
+        "Ligeramente redondeado"
+      ],
+      [
+        "Baile urbano / Jam en parque",
+        "57 – 62 mm",
+        "30 – 32 mm",
+        "78A – 85A",
+        "Redondeado (evita enganches)"
+      ],
+      [
+        "Pista interior (Madera / Terrazo)",
+        "57 – 62 mm",
+        "30 – 35 mm",
+        "90A – 98A",
+        "Borde recto o micro-bisel"
+      ],
+      [
+        "Roller Derby / Velocidad pista",
+        "59 – 62 mm",
+        "38 – 44 mm",
+        "88A – 96A",
+        "Borde recto (lip) para agarre"
+      ],
+      [
+        "Skatepark (Bowls y rampas)",
+        "54 – 58 mm",
+        "30 – 32 mm",
+        "95A – 101A",
+        "Redondeado para copings"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Radar Energy 62mm 78A",
+      "badge": "Polivalente Calle",
+      "bestFor": "Patinadores quad que quieren comodidad en asfalto sin perder agilidad para girar",
+      "diameterOrSize": "62 × 32 mm",
+      "durometerOrSpec": "78A + Micro-hub",
+      "discipline": "Quad Exterior / Dance",
+      "priceRange": "65–80 €/$ (pack 8)",
+      "keySpecs": [
+        "Anchura de 32 mm muy fácil de maniobrar",
+        "Dureza 78A con borde redondeado suave",
+        "Compatible con rodamientos estándar 608"
+      ],
+      "pros": [
+        "Equilibrio ideal entre absorción de pavimento y agilidad",
+        "Disponibles en 57, 62 y 65 mm según tu preferencia"
+      ],
+      "cons": [
+        "Se venden en packs de 4 unidades (necesitas 2 packs)"
+      ],
+      "analysis": "Las Radar Energy 62 mm 78A ilustran cómo la combinación de diámetro medio, huella estrecha (32 mm) y uretano blando resuelve el 90% de las salidas urbanas en quad. Permiten cruzar los pies sin que choquen las ruedas y filtran sin problema la textura del carril bici.",
+      "queryES": "Radar Energy 62mm 78A ruedas quad",
+      "queryUS": "Radar Energy 62mm 78A quad wheels"
+    },
+    {
+      "name": "Atom Pulse 65mm 78A",
+      "badge": "Máximo Confort Asfalto",
+      "bestFor": "Rutas largas sobre asfalto rugoso, aceras con juntas y principiantes",
+      "diameterOrSize": "65 × 37 mm",
+      "durometerOrSpec": "78A + Hollow Core",
+      "discipline": "Quad Ruta / Exterior",
+      "priceRange": "70–85 €/$ (pack 8)",
+      "keySpecs": [
+        "Gran diámetro de 65 mm y 37 mm de ancho",
+        "Núcleo hueco Hollow Core para reducir el peso",
+        "Compuesto 78A de alta absorción de vibraciones"
+      ],
+      "pros": [
+        "Estabilidad lateral sobresaliente",
+        "Pasan sobre grietas y ramitas sin frenarse"
+      ],
+      "cons": [
+        "Menos ágiles en giros cerrados que unas de 32 mm"
+      ],
+      "analysis": "Si tu prioridad es rodar cómodo por calles con pavimento irregular sin sentir cada junta en los talones, las Atom Pulse 65 × 37 mm aprovechan su gran volumen de goma 78A para ofrecer el rodar más suave del mercado quad.",
+      "queryES": "Atom Pulse 65mm 78A ruedas quad",
+      "queryUS": "Atom Pulse 65mm 78A quad wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diametro-y-altura-de-rueda",
+      "heading": "1. El diámetro (54 mm a 65 mm): velocidad y paso de obstáculos",
+      "level": 2,
+      "paragraphs": [
+        "El diámetro marca la altura de la rueda vista de perfil. Las ruedas pequeñas (54 a 57 mm) mantienen tus pies cerca del suelo, aceleran en dos pasos y ofrecen una agilidad inmediata para baile, artístico o trucos en rampa.",
+        "Las ruedas grandes (62 a 65 mm) tardan un poco más en arrancar, pero conservan mucho mejor la inercia en rutas largas y superan grietas, juntas de acera y piedrecitas sin trabarse."
+      ],
+      "bullets": [
+        "54–57 mm: skatepark, baile y pistas muy lisas.",
+        "58–62 mm: uso mixto urbano y principiantes.",
+        "65 mm: rutas exteriores por asfalto rugoso."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si tienes un patín quad de talla pequeña (35–37), verifica que entre la rueda delantera y la puntera o el taco de freno haya espacio suficiente antes de montar ruedas de 65 mm."
+      }
+    },
+    {
+      "id": "anchura-de-contacto-30mm-vs-40mm",
+      "heading": "2. Anchura de contacto (30 mm a 40 mm): estabilidad vs agilidad",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los patines en línea, en los quad la anchura de la rueda cambia drásticamente la maniobrabilidad. Una rueda ancha (37–44 mm) aporta una plataforma muy estable lateralmente y máximo agarre en curvas rápidas de roller derby o paseos rectos.",
+        "Una rueda estrecha (30–33 mm) reduce la fricción lateral al girar, permite pasar de un canto a otro con rapidez y evita que las ruedas internas de ambos pies choquen al hacer cruces."
+      ],
+      "bullets": [
+        "30–33 mm: baile, giros cerrados, skatepark y calle ágil.",
+        "37–40 mm: paseos estables, principiantes y rutas en asfalto malo."
+      ],
+      "callout": null
+    },
+    {
+      "id": "dureza-segun-superficie",
+      "heading": "3. Dureza (78A a 101A): el factor que más se nota bajo los pies",
+      "level": 2,
+      "paragraphs": [
+        "La dureza Shore A debe elegirse siempre en función del suelo que vas a pisar, no de la estética de la rueda. Usar ruedas 95A en la calle te hará vibrar los dientes en diez metros, mientras que usar ruedas 78A en una pista de madera pulida te frenará al intentar girar.",
+        "Si solo puedes permitirte un juego para alternar entre asfalto liso y pistas de cemento de polideportivo, una dureza intermedia entre 82A y 85A actúa como compromiso aceptable, aunque nunca igualará a tener un juego específico para cada entorno."
+      ],
+      "bullets": [
+        "Exterior rugoso: 78A.",
+        "Exterior muy liso / híbrido: 82A–85A.",
+        "Interior madera o terrazo: 90A–98A.",
+        "Skatepark cemento pulido: 95A–101A."
+      ],
+      "callout": null
+    },
+    {
+      "id": "perfil-borde-y-nucleo",
+      "heading": "4. Borde redondeado vs borde recto y tipo de núcleo (hub)",
+      "level": 2,
+      "paragraphs": [
+        "Fíjate en la esquina de la rueda. Un borde redondeado (radius edge) permite que la rueda deslice suavemente al inclinar el patín para hacer giros, baile o pasar por el coping de una rampa sin engancharse.",
+        "Un borde recto y afilado (square lip), muy común en ruedas de derby y velocidad, muerde el suelo en las curvas para evitar que derrapes cuando empujas fuerte. Por último, el núcleo rígido (de nylon o aluminio) hace la rueda más reactiva y veloz, mientras que un núcleo pequeño (micro-hub) deja más uretano para amortiguar baches."
+      ],
+      "bullets": [
+        "Borde redondeado: calle, baile y skatepark.",
+        "Borde recto: velocidad, derby y pistas con poco agarre."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo comprobar la compatibilidad con tus patines quad",
+    "paragraphs": [
+      "Casi todos los patines de 4 ruedas modernos (Moxi, Impala, Chaya, Rio Roller, Sure-Grip, KRF) utilizan ejes de 8 mm y rodamientos estándar 608, por lo que cualquier juego de ruedas quad estándar encajará sin problemas. Solo ten precaución con modelos muy antiguos o profesionales de artístico de gama alta que montan ejes de 7 mm (requieren rodamientos 627, aunque el alojamiento exterior de la rueda sigue siendo el mismo).",
+      "Recuerda también que la mayoría de marcas venden las ruedas quad en paquetes de 4 unidades. Para equipar un par de patines completo necesitarás comprar 2 packs (8 ruedas) y contar con 16 rodamientos 608."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner ruedas de skateboard en mis patines quad?",
+      "answer": "Técnicamente utilizan el mismo rodamiento 608 y ejes de 8 mm, así que encajan. De hecho, muchos patinadores de skatepark usan ruedas de skate (54–56 mm, 99A–101A). Sin embargo, para calle o pista normal son demasiado duras y estrechas, y muchas tienen bordes muy redondeados que no rinden igual en giros quad."
+    },
+    {
+      "question": "¿Qué medida de rueda quad es mejor si estoy empezando?",
+      "answer": "Si patinas en la calle, unas de 62 mm con dureza 78A y anchura entre 32 y 38 mm (como Radar Energy 62 o Atom Pulse Lite) ofrecen el mejor equilibrio entre estabilidad para no caer y manejabilidad para girar."
+    },
+    {
+      "question": "¿Los rodamientos van incluidos al comprar ruedas sueltas?",
+      "answer": "Por regla general, no. Las ruedas quad de recambio se venden sin rodamientos ni separadores. Puedes sacar los de tus ruedas actuales o comprar un juego nuevo de 16 rodamientos 608 como los Bones Reds."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior",
+    "radar-energy-57-62-65-ruedas-quad-exterior-analisis",
+    "radar-energy-vs-atom-pulse-ruedas-quad-exterior",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

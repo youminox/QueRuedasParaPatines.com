@@ -1,0 +1,191 @@
+{
+  "id": 112,
+  "slug": "sistemas-anclaje-guias-165mm-vs-trinity-vs-ufs",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Anclajes de Guías de Patines: 165mm vs Trinity vs UFS",
+  "metaDescription": "Qué guías son compatibles con tu bota antes de comprar un chasis triskate o de aluminio CNC: medidas entre tornillos, altura de talón y ventajas.",
+  "primaryKeyword": "anclaje guias patines 165mm vs trinity vs ufs",
+  "secondaryKeywords": [
+    "anclaje guias patines 165mm vs trinity vs ufs amazon",
+    "anclaje guias patines 165mm vs trinity vs ufs espana",
+    "anclaje guias patines 165mm vs trinity vs ufs opiniones",
+    "powerslide next core 80"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre anclaje guias patines 165mm vs trinity vs ufs.",
+  "amazonBrandsModels": [
+    "Powerslide Next Core 80",
+    "FR Skates FR1 80"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "165 mm / Trinity (3 puntos) / UFS",
+    "durometer": "Compatibilidad de bota y chasis",
+    "skateType": "Freeskate, Agresivo, Slalom y Triskate",
+    "bearingStandard": "Tornillos M6 / M8",
+    "idealSurface": "Guía de compatibilidad mecánica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1253,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los tres grandes estándares de anclaje de guías en patines en línea no son compatibles entre sí: el estándar 165 mm (SSM) usa 2 tornillos separados 165 mm con el talón elevado unos 11 mm (freeskate, slalom y muchas botas FR/Rollerblade); el Trinity usa 3 tornillos en triángulo exclusivos de Powerslide para bajar el centro de gravedad; y el UFS usa 2 tornillos sobre suela completamente plana (patines agresivos y wizard).",
+  "comparisonTable": {
+    "caption": "Tabla técnica de compatibilidad entre sistemas de anclaje 165 mm, Trinity, 195 mm y UFS",
+    "headers": [
+      "Sistema de anclaje",
+      "Número y posición de tornillos",
+      "Diferencia de altura talón-punta",
+      "Marcas principales",
+      "Ventaja técnica clave"
+    ],
+    "rows": [
+      [
+        "165 mm (SSM)",
+        "2 tornillos (165 mm entre centros)",
+        "Talón elevado (~11 mm / raised heel)",
+        "FR Skates, Rollerblade RB/Twister, Flying Eagle, Micro",
+        "Estándar universal más amplio para guías freeskate y wizard 165"
+      ],
+      [
+        "Trinity",
+        "3 tornillos (2 delanteros laterales + 1 trasero)",
+        "Talón elevado (anclaje delantero rebajado)",
+        "Powerslide (Next, Imperial modernos, Swell, Arise)",
+        "Centro de gravedad más bajo posible en triskates de 110–125 mm"
+      ],
+      [
+        "UFS (Universal Frame System)",
+        "2 tornillos (167 mm entre centros)",
+        "0 mm (suela totalmente plana)",
+        "USD, Roces, Razors, Them, Adapt, Kizer",
+        "Resistencia extrema a golpes y compatibilidad total en agresivo"
+      ],
+      [
+        "195 mm (LSM)",
+        "2 tornillos (195 mm entre centros)",
+        "Talón elevado (~11 mm)",
+        "Botas de velocidad y maratón (4×110 / 3×125)",
+        "Mayor base de apoyo en chasis muy largos de velocidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Powerslide Next Core 80",
+      "badge": "Referencia Sistema Trinity",
+      "bestFor": "Patinadores que quieren probar el anclaje Trinity de 3 puntos con opción futura de triskate",
+      "diameterOrSize": "4 × 80 mm (Chasis Elite Trinity 243 mm)",
+      "durometerOrSpec": "Anclaje Trinity 3 puntos / Bota rígida",
+      "discipline": "Freeskate / Urbano / Triskate",
+      "priceRange": "205–245 €/$",
+      "keySpecs": [
+        "Sistema de anclaje Trinity con dos tornillos delanteros en los laterales de la puntera",
+        "Permite montar guías de 3×110 o 3×125 mm manteniendo el pie muy cerca del suelo",
+        "Botín termomoldeable MYFIT Recall con espuma viscoelástica",
+        "Bota rígida robusta con cierres micrométricos"
+      ],
+      "pros": [
+        "Transmisión de energía muy directa y menos vibración gracias a los 3 puntos de apoyo",
+        "Menor altura total en ruedas grandes frente a un chasis 165 mm equivalente",
+        "Botín muy cómodo tras moldearlo"
+      ],
+      "cons": [
+        "Solo acepta guías con anclaje Trinity (no puedes montar guías FR, Endless 165 ni UFS)"
+      ],
+      "analysis": "El Powerslide Next Core 80 es el mejor ejemplo práctico de las ventajas del sistema Trinity. Al sustituir el tornillo delantero central por dos tornillos laterales en la puntera, la rueda delantera queda encajada justo debajo de la suela en un hueco rebajado, ganando entre 8 y 10 milímetros de altura libre. Si en un año decides cambiar tu guía de 4×80 mm por una de 3×110 mm, notarás el patín mucho más estable y pegado al asfalto que con un adaptador convencional, aunque quedarás ligado al catálogo de guías Trinity.",
+      "queryES": "Powerslide Next Core 80 patines trinity",
+      "queryUS": "Powerslide Next Core 80 Trinity skates"
+    },
+    {
+      "name": "FR Skates FR1 80",
+      "badge": "Referencia Estándar 165 mm",
+      "bestFor": "Patinadores que buscan máxima compatibilidad con guías aftermarket CNC (Endless, NN, FR)",
+      "diameterOrSize": "4 × 80 mm (Anclaje 165 mm con placas metálicas)",
+      "durometerOrSpec": "Anclaje 165 mm 7 agujeros / Bota rígida",
+      "discipline": "Freeskate / Slalom / Wizard 165",
+      "priceRange": "275–320 €/$",
+      "keySpecs": [
+        "Bloques de aluminio integrados en la suela con 7 posiciones de rosca para 165 mm",
+        "Compatible con cientos de guías 4×80, 4×90, 4×100, 3×110 y 3×125 de múltiples marcas",
+        "Bota rígida de referencia con hebilla superior metálica y strap de carraca a 45°",
+        "Permite ajustar la posición lateral y longitudinal de la guía con total precisión"
+      ],
+      "pros": [
+        "El ecosistema de guías compatibles más grande del mercado mundial",
+        "Los bloques metálicos de 7 agujeros ofrecen una rigidez de anclaje impecable",
+        "Fácil de encontrar repuestos y mejoras en cualquier tienda"
+      ],
+      "cons": [
+        "Altura ligeramente superior en ruedas de 110–125 mm respecto al sistema Trinity"
+      ],
+      "analysis": "Si valoras tener libertad total para cambiar de chasis en el futuro —por ejemplo montar unas guías rockered de aluminio CNC como Endless 90, NN Skates o chasis de carbono de otras marcas—, el estándar 165 mm representado por el FR Skates FR1 80 sigue siendo imbatible. Sus placas metálicas embutidas en la bota ofrecen 7 puntos roscados en cada extremo para centrar la guía exactamente bajo tu arco plantar.",
+      "queryES": "FR Skates FR1 80 patines freeskate",
+      "queryUS": "FR Skates FR1 80 inline skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-son-compatibles-entre-si",
+      "heading": "Por qué no puedes mezclar guías 165 mm, Trinity y UFS",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un chasis de aluminio CNC o un kit de conversión a triskate por internet, hay una regla innegociable: debes mirar qué sistema usa tu bota actual. Aunque a simple vista todas las guías parezcan barras de aluminio con agujeros, la geometría de la suela y el número de tornillos cambian por completo.",
+        "El sistema 165 mm (también llamado SSM o Standard Speed Mount) tiene la suela elevada en el talón respecto a la puntera (unos 11 mm de diferencia) y utiliza dos tornillos centrados separados por 165 milímetros. El sistema UFS (Universal Frame System) tiene una suela totalmente plana (0 mm de caída) y dos tornillos separados por 167 mm. Y el sistema Trinity utiliza tres tornillos formando un triángulo con anclaje patentado por Powerslide."
+      ],
+      "bullets": [
+        "Si intentas poner una guía 165 mm en una bota plana UFS, el talón quedará inclinado hacia atrás y las ruedas tocarán mal el suelo.",
+        "Si tu patín es de fitness básico con guía remachada o monocasco de plástico (como Rollerblade Zetrablade u Oxelo Fit500), la guía NO es desmontable."
+      ]
+    },
+    {
+      "id": "como-identificar-tu-anclaje-en-30-segundos",
+      "heading": "Cómo saber qué anclaje llevan tus patines en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Mira por debajo de la bota o entre las ruedas superiores. Si ves una base de patín agresivo ancha y plana con una placa deslizante (soulplate) y dos tornillos grandes con cabeza Allen que entran desde abajo hacia arriba, llevas anclaje UFS.",
+        "Si ves una bota rígida de freeskate con el talón claramente más alto que la puntera y dos tornillos que unen la guía a la bota, es casi seguro 165 mm (puedes medir la distancia del centro de un tornillo al otro: dará 16,5 cm). Si ves la palabra 'TRINITY' grabada en el chasis y dos tornillos delanteros situados a los lados de la primera rueda más uno en el talón, tu patín es Powerslide Trinity."
+      ],
+      "callout": {
+        "label": "Advertencia de Compra",
+        "text": "Existen adaptadores metálicos para montar guías de 165 mm en botas UFS (o viceversa), pero añaden peso, elevan demasiado la altura del patín y restan rigidez. Siempre es mejor comprar guías nativas para tu sistema."
+      }
+    },
+    {
+      "id": "que-sistema-elegir-si-compras-patines-nuevos",
+      "heading": "Qué sistema te conviene más al comprar patines nuevos",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas patinaje agresivo (grindar barandillas y bordillos) o quieres una bota de street para hacer wizard skating puro con chasis planos UFS (como Kizer Element o Wizard Frames), el sistema UFS es obligatorio. Si quieres un patín de freeskate con el catálogo más amplio de guías multimarca (FR, Rollerblade, Endless, NN, Flying Eagle), apuesta por 165 mm.",
+        "Por su parte, el sistema Trinity es excelente si tienes claro que vas a patinar con ruedas grandes de 110 mm o 125 mm y quieres reducir al máximo la altura respecto al suelo y las vibraciones, aceptando que tus futuras guías deberán ser de la marca Powerslide o compatibles Trinity."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo montar una guía Trinity en unos patines FR Skates o Rollerblade?",
+      "answer": "No. El sistema Trinity es un anclaje de 3 puntos patentado por Powerslide y requiere botas moldeadas específicamente con tres roscas en triángulo. No es compatible con botas de 2 tornillos de 165 mm."
+    },
+    {
+      "question": "¿Qué diferencia hay entre 165 mm y 195 mm?",
+      "answer": "La forma del anclaje (2 tornillos y talón elevado) es idéntica, pero cambia la separación entre el tornillo delantero y el trasero. 165 mm es el estándar de freeskate, slalom y muchas botas urbanas; 195 mm se usa en botas de velocidad y maratón con guías muy largas (4×110 o 3×125). Algunas guías modernas llevan ranuras dobles compatibles con ambos."
+    },
+    {
+      "question": "¿Se puede poner una guía de ruedas grandes (3×110) en una bota UFS?",
+      "answer": "Sí, siempre que compres una guía triskate fabricada específicamente con anclaje UFS plano (como las Kizer Trimax UFS o Ground Control Tri-Skate UFS), nunca una guía 165 mm estándar."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

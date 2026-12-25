@@ -1,0 +1,230 @@
+{
+  "id": 65,
+  "slug": "undercover-team-blank-80mm-86a-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ruedas-patines-linea",
+  "title": "Undercover Team y Blank 80mm 86A: Análisis Uretano",
+  "metaDescription": "Análisis técnico de las ruedas Undercover Team 86A y Blank: compuesto PU alemán/EE. UU., velocidad en perfil bullet y comparación directa con Hydrogen.",
+  "primaryKeyword": "undercover team ruedas 80mm 86a",
+  "secondaryKeywords": [
+    "undercover team ruedas 80mm 86a amazon",
+    "undercover team ruedas 80mm 86a espana",
+    "undercover team ruedas 80mm 86a opiniones",
+    "undercover team 80mm 86a"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para comparar y comprar undercover team ruedas 80mm 86a en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Undercover Team 80mm 86A",
+    "Undercover Blank 80mm 86A",
+    "Rollerblade Hydrogen 80mm 85A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "80 mm (4×80)",
+    "durometer": "86A UHR",
+    "skateType": "Freeskate, Freeride y Slides",
+    "bearingStandard": "608 estándar",
+    "idealSurface": "Asfalto, cemento y ciudad rápida"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las ruedas Undercover Team y Undercover Blank de 80 mm y 86A comparten un uretano de rebote ultra alto (UHR) y un perfil afilado tipo bullet que las sitúa en la élite del freeskate urbano rápido y los derrapes técnicos. Frente a las Rollerblade Hydrogen 85A, las Undercover ofrecen un punto extra de velocidad en giros y mayor facilidad para iniciar slides limpios, cediendo únicamente un poco de amortiguación en adoquines o asfalto muy rugoso.",
+  "comparisonTable": {
+    "caption": "Comparativa de Undercover Team y Blank 86A frente a Rollerblade Hydrogen 85A",
+    "headers": [
+      "Modelo",
+      "Diámetro / Dureza",
+      "Perfil de goma",
+      "Estética / Núcleo",
+      "Precio aprox. (pack 4 / 8)"
+    ],
+    "rows": [
+      [
+        "Undercover Team 80mm",
+        "80 mm / 86A UHR",
+        "Bullet (afilado)",
+        "Gráficos impresos / Núcleo sólido",
+        "42–78 €/$"
+      ],
+      [
+        "Undercover Blank 80mm",
+        "80 mm / 86A UHR",
+        "Bullet (afilado)",
+        "Blanco o negro liso / Mismo PU",
+        "38–72 €/$"
+      ],
+      [
+        "Rollerblade Hydrogen 80mm",
+        "80 mm / 85A SHR",
+        "Elíptico medio",
+        "Núcleo scooped americano",
+        "44–80 €/$ (pack 8)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Undercover Team 80mm 86A",
+      "badge": "Top Rendimiento Urbano",
+      "bestFor": "Patinadores de freeskate intermedios y avanzados que buscan velocidad, agilidad en cantos y derrapes limpios",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "86A UHR (Perfil Bullet)",
+      "discipline": "Freeskate / Freeride / Slides",
+      "priceRange": "42–78 €/$ (pack 4 u 8)",
+      "keySpecs": [
+        "Uretano de Ultra Alto Rebote (UHR) formulado para máxima velocidad",
+        "Perfil bullet estrecho que facilita los cambios rápidos de filo",
+        "Dureza 86A con excelente equilibrio entre agarre en curva y control de derrape",
+        "Núcleo rígido resistente a saltos urbanos de altura"
+      ],
+      "pros": [
+        "Respuesta instantánea al acelerar y trazar curvas rápidas en ciudad",
+        "Derrapes progresivos sin vibraciones molestas ni desgaste irregular",
+        "Uretano de altísima densidad que resiste cortes de piedritas o cristales"
+      ],
+      "cons": [
+        "En asfalto muy grueso transmiten algo más de vibración que unas 84A",
+        "Suelen venderse en packs de 4 unidades: comprueba el número de ruedas antes de pagar"
+      ],
+      "analysis": "Undercover es una marca nacida dentro del patinaje urbano y agresivo que se ha ganado la fama de fabricar el mejor uretano del mercado junto con Matter y Hydrogen. Las Undercover Team 80 mm 86A combinan dos ingredientes letales para la ciudad: un perfil bullet afilado que reduce la superficie de rozamiento cuando ruedas recto y una dureza 86A de rebote ultra alto (UHR). En cuanto das las tres primeras zancadas notas que el patín acelera con menos esfuerzo y cambia de canto exterior a interior en una fracción de segundo. Cuando toca frenar haciendo un powerslide o un soul slide, la rueda rompe la tracción de forma suave y controlada, desgastándose lentamente y de manera uniforme.",
+      "queryES": "Undercover Team 80mm 86A ruedas",
+      "queryUS": "Undercover Team 80mm 86A inline skate wheels"
+    },
+    {
+      "name": "Undercover Blank 80mm 86A",
+      "badge": "Misma Calidad, Menor Precio",
+      "bestFor": "Quienes quieren exactamente el mismo uretano de las Team pero con estética limpia y unos euros menos",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "86A UHR (Sin gráficos)",
+      "discipline": "Freeskate / Urbano / Slalom",
+      "priceRange": "38–72 €/$",
+      "keySpecs": [
+        "Idéntico compuesto UHR 86A y perfil bullet que la gama Team",
+        "Acabado minimalista en blanco o negro sin serigrafía lateral",
+        "Núcleo reforzado compatible con rodamientos 608 y separadores de 8 mm",
+        "Excelente relación prestaciones-precio en gama alta"
+      ],
+      "pros": [
+        "Mismo rendimiento élite a un coste ligeramente inferior por no llevar gráficos",
+        "Estética sobria que combina con cualquier color de bota",
+        "Muy duraderas para patinadores diarios"
+      ],
+      "cons": [
+        "Misma firmeza en pavimentos muy rotos que la versión Team",
+        "Stock a veces intermitente en packs de 8 unidades"
+      ],
+      "analysis": "La gran pregunta entre los patinadores es si existe alguna diferencia de rendimiento entre las Undercover Team y las Undercover Blank. La respuesta es no: las Blank utilizan el mismo molde, el mismo núcleo y exactamente la misma fórmula de uretano UHR de 86A, eliminando únicamente los gráficos impresos en la goma para ofrecer un precio más contenido y un look minimalista. Si no te importan los logotipos laterales y encuentras las Blank en stock, son una compra maestra.",
+      "queryES": "Undercover Blank 80mm 86A ruedas",
+      "queryUS": "Undercover Blank 80mm 86A wheels"
+    },
+    {
+      "name": "Rollerblade Hydrogen 80mm 85A",
+      "badge": "Principal Rival Directo",
+      "bestFor": "Patinadores que buscan un perfil ligeramente más redondo y un punto extra de comodidad en rutas",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "85A SHR (Perfil Elíptico)",
+      "discipline": "Freeskate / Rutas urbanas",
+      "priceRange": "44–80 €/$ (pack 8)",
+      "keySpecs": [
+        "Uretano fabricado en EE. UU. de rebote muy vivo",
+        "Dureza 85A ligeramente más tolerante en aceras rugosas",
+        "Núcleo scooped de gran disipación de calor",
+        "Disponibles habitualmente en packs completos de 8 ruedas"
+      ],
+      "pros": [
+        "Un punto más cómodas y adherentes en asfalto viejo que las Undercover 86A",
+        "Fáciles de comprar en caja de 8 ruedas listas para montar"
+      ],
+      "cons": [
+        "Perfil algo menos afilado para cambios de canto ultrarrápidos",
+        "Requieren un poco más de ángulo para iniciar derrapes en seco"
+      ],
+      "analysis": "Comparar Undercover Team/Blank 86A contra Rollerblade Hydrogen 85A es elegir entre dos campeonas absolutas del freeskate. Las Hydrogen brillan si haces rutas largas mezclando todo tipo de asfalto y quieres un equilibrio total con un punto extra de amortiguación (85A) y agarre. Las Undercover Team/Blank 86A se sienten un grado más reactivas, rápidas en aceleración y más limpias a la hora de deslizar y hacer derrapes técnicos.",
+      "queryES": "Rollerblade Hydrogen 80mm 85A ruedas",
+      "queryUS": "Rollerblade Hydrogen 80mm 85A wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-team-vs-blank-undercover",
+      "heading": "Undercover Team vs Undercover Blank: ¿cambia algo aparte del diseño?",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del catálogo de Undercover conviven las series Team (con tipografías o colores característicos de la marca) y las series Blank (completamente lisas en blanco crema o negro). Muchos patinadores sospechan que las Blank puedan llevar un uretano inferior, pero la marca mantiene exactamente la misma fórmula UHR 86A y el mismo núcleo de alta resistencia en ambas.",
+        "La única diferencia real está en el acabado estético y en un pequeño ahorro económico al prescindir de la tampografía lateral. Tanto si eliges Team como Blank en 80 mm 86A, disfrutarás de la misma velocidad, el mismo agarre y la misma resistencia al desgaste."
+      ],
+      "bullets": [
+        "Mismo uretano UHR 86A de alto rebote.",
+        "Mismo perfil bullet afilado.",
+        "Elige Blank si buscas estética limpia o mejor precio; elige Team si prefieres el diseño gráfico."
+      ],
+      "callout": {
+        "label": "Nota de Montaje",
+        "text": "Los núcleos de las ruedas Undercover están fabricados con tolerancias muy ajustadas para evitar holguras. Si te cuesta meter los rodamientos 608 a mano, ayúdate del propio eje del patín o de una prensa de rodamientos para asentarlos rectos."
+      }
+    },
+    {
+      "id": "perfil-bullet-y-uretano-86a",
+      "heading": "Cómo se siente el perfil bullet combinado con dureza 86A",
+      "level": 2,
+      "paragraphs": [
+        "El perfil bullet (en forma de bala o flecha redondeada) reduce el ancho de goma que toca el suelo cuando patinas recto. Eso significa menos fricción al avanzar y una facilidad pasmosa para inclinar los tobillos al hacer cruces, zigzags entre conos o giros cerrados en la acera.",
+        "Podría pensarse que combinar un perfil estrecho con una dureza 86A haría que la rueda resbalase en las curvas, pero aquí es donde entra en juego la calidad del uretano UHR: la goma tiene un rebote elástico altísimo que muerde el asfalto seco cuando cargas el peso en el canto. Solo cuando rompes deliberadamente el ángulo para derrapar, la rueda desliza sin vibrar."
+      ],
+      "bullets": [
+        "Aceleración más rápida que con ruedas de perfil ancho como las Hyper Concrete.",
+        "Desgaste uniforme si rotas las ruedas cada 4–5 sesiones.",
+        "Excelente comportamiento bajo patinadores de 70 a 95 kg."
+      ]
+    },
+    {
+      "id": "cuando-elegir-undercover-frente-a-otros",
+      "heading": "Para qué tipo de patinador brillan estas ruedas",
+      "level": 2,
+      "paragraphs": [
+        "Las Undercover Team y Blank 80 mm 86A están pensadas para patinadores urbanos que ya tienen cierto control y quieren exprimir al máximo la respuesta de sus guías de 243 mm. Si practicas freeride, saltas bordillos, haces derrapes para controlar la velocidad en bajadas o te desplazas rápido por la ciudad, notarás una mejora enorme frente a ruedas de serie.",
+        "En cambio, si patinas casi exclusivamente por zonas de adoquines antiguos o baldosas muy estriadas y priorizas la suavidad absoluta sobre la velocidad, unas ruedas de 84A como las Hyper Concrete +G o las Hydrogen 85A filtrarán un poco mejor el traqueteo."
+      ],
+      "bullets": [
+        "Ideales para: freeskate rápido, slides, saltos y ciudad en asfalto normal.",
+        "Menos ideales para: adoquines muy irregulares o patinadores principiantes que buscan máxima amortiguación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: Undercover Team/Blank 80 mm 86A",
+    "paragraphs": [
+      "Las Undercover Team y Blank 80 mm 86A son una inversión segura en uretano de gama alta. Duran notablemente más que las ruedas blandas de iniciación, mantienen la velocidad punta sin esfuerzo y ofrecen el mejor tacto del mercado para aprender y perfeccionar derrapes urbanos.",
+      "Recuerda comprobar antes de confirmar tu pedido en Amazon si el anuncio corresponde a un pack de 4 unidades (lo más frecuente en Undercover) o de 8 unidades, y aprovechar para revisar el estado de tus rodamientos y separadores de 8 mm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las Undercover Blank y las Team son exactamente la misma rueda?",
+      "answer": "Sí, comparten exactamente el mismo compuesto de uretano 86A, perfil bullet y núcleo. La única diferencia es que las Blank vienen en color liso sin gráficos impresos."
+    },
+    {
+      "question": "¿Qué diferencia hay entre 86A (Undercover) y 85A (Hydrogen)?",
+      "answer": "La diferencia es sutil pero perceptible: las Undercover 86A tienen un perfil más afilado y son algo más rápidas y fáciles para derrapar; las Hydrogen 85A tienen un perfil ligeramente más redondo que aporta un extra de agarre y absorción en asfalto rugoso."
+    },
+    {
+      "question": "¿Sirven para hacer slalom con configuración rockering?",
+      "answer": "Sí, funcionan muy bien en slalom urbano si las combinas en configuración 76-80-80-76 mm o en una guía con ejes excéntricos rockeables, ofreciendo cambios de filo muy rápidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-en-linea-calidad-precio",
+    "rollerblade-hydrogen-80mm-85a-analisis-opiniones",
+    "mejores-ruedas-80mm-85a-freeskate-urbano",
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior"
+  ]
+}

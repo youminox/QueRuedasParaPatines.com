@@ -1,0 +1,233 @@
+{
+  "id": 71,
+  "slug": "labeda-asphalt-ruedas-hockey-exterior-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ruedas-patines-linea",
+  "title": "Labeda Asphalt 85A: Análisis Ruedas Hockey Calle",
+  "metaDescription": "Review de las Labeda Asphalt 85A (72, 76 y 80 mm): la rueda de hockey línea más resistente al asfalto abrasivo, compatibilidad Hi-Lo y comparación con Labeda Gripper.",
+  "primaryKeyword": "labeda asphalt ruedas hockey exterior",
+  "secondaryKeywords": [
+    "labeda asphalt ruedas hockey exterior amazon",
+    "labeda asphalt ruedas hockey exterior espana",
+    "labeda asphalt ruedas hockey exterior opiniones",
+    "labeda asphalt 80mm 85a"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para comparar y comprar labeda asphalt ruedas hockey exterior en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Labeda Asphalt 80mm 85A",
+    "Labeda Asphalt 76mm 85A",
+    "Labeda Gripper 76A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "72 mm / 76 mm / 80 mm (Hi-Lo)",
+    "durometer": "85A (fórmula exterior)",
+    "skateType": "Patines de hockey línea y freeskate",
+    "bearingStandard": "608 (eje 8 mm o 6 mm)",
+    "idealSurface": "Asfalto abrasivo, cemento rugoso y pista exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1562,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Labeda Asphalt 85A son el estándar de referencia en hockey línea al aire libre gracias a un compuesto de uretano formulado específicamente para resistir el desgaste por fricción sobre asfalto y cemento rugoso sin agrietarse. Disponibles en 72, 76 y 80 mm para chasis Hi-Lo o planos, duran hasta tres veces más que unas ruedas blandas de pista interior (como las Labeda Gripper 76A), manteniendo un agarre predecible en frenadas rápidas.",
+  "comparisonTable": {
+    "caption": "Comparativa de ruedas de hockey línea: Labeda Asphalt 85A frente a Gripper y rivales de calle",
+    "headers": [
+      "Modelo",
+      "Dureza",
+      "Diámetros Hi-Lo",
+      "Superficie objetivo",
+      "Durabilidad en asfalto"
+    ],
+    "rows": [
+      [
+        "Labeda Asphalt",
+        "85A",
+        "72 / 76 / 80 mm",
+        "Asfalto, hormigón y pista callejera",
+        "Muy alta (referencia del sector)"
+      ],
+      [
+        "Labeda Gripper",
+        "76A (X-Soft)",
+        "72 / 76 / 80 mm",
+        "Pista interior, parquet y sport court",
+        "Muy baja (se deshace en calle)"
+      ],
+      [
+        "Rollerblade Hydrogen",
+        "85A",
+        "80 / 84 / 90 mm (sin 72/76)",
+        "Asfalto urbano y freeskate",
+        "Muy alta (uretano premium USA)"
+      ],
+      [
+        "Revision Asphalt / Clinger",
+        "84A–85A",
+        "72 / 76 / 80 mm",
+        "Asfalto y cemento pulido",
+        "Alta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Labeda Asphalt 80mm 85A (Pack 4 ruedas)",
+      "badge": "Rey del Asfalto Hockey",
+      "bestFor": "Jugadores de hockey callejero con chasis Hi-Lo (eje trasero) o patines freeskate 4×80 mm",
+      "diameterOrSize": "80 mm (disponible en packs 72/76/80 mm)",
+      "durometerOrSpec": "85A Fórmula Exterior Resistente a Abrasión",
+      "discipline": "Hockey línea exterior / Urbano",
+      "priceRange": "34–44 €/$",
+      "keySpecs": [
+        "Uretano de alta densidad 85A diseñado contra abrasión severa",
+        "Perfil de hockey elíptico para cambios de dirección rápidos",
+        "Núcleo rígido de radios ventilados estándar 608",
+        "Color blanco o naranja según lote (misma fórmula 85A)"
+      ],
+      "pros": [
+        "Resiste frenadas en hockey stop sobre asfalto sin deshacerse en bloques",
+        "Mantiene la redondez del perfil mucho más tiempo que ruedas blandas",
+        "Compatible con cualquier patín de hockey Hi-Lo o patín urbano de 80 mm"
+      ],
+      "cons": [
+        "Menor agarre lateral en pistas cubiertas de cemento muy pulido",
+        "Transmite más vibración que una rueda 78A si solo paseas"
+      ],
+      "analysis": "Si alguna vez has sacado tus patines de hockey recién comprados al asfalto del barrio, sabes lo que ocurre con las ruedas blandas de serie: en dos tardes pierden trozos de goma (chunking) y quedan cuadradas. Las Labeda Asphalt 85A nacieron exactamente para resolver ese problema. Su compuesto sacrifica la suavidad chiclosa del 74A/76A en favor de una densidad elástica que soporta aceleraciones bruscas, giros cerrados y frenadas laterales sobre grano grueso. En formato de 80 mm funcionan de maravilla tanto en las dos ruedas traseras de un chasis Hi-Lo como en un montaje plano de 4×80 mm para patinaje urbano diario.",
+      "queryES": "Labeda Asphalt 80mm 85A ruedas hockey",
+      "queryUS": "Labeda Asphalt 80mm 85A inline hockey wheels"
+    },
+    {
+      "name": "Labeda Asphalt 76mm 85A (o Set Hi-Lo 76/80 mm)",
+      "badge": "Medida Delantera Hi-Lo",
+      "bestFor": "Completar la configuración Hi-Lo (4×76 mm delante + 4×80 mm detrás) en patines Bauer, Mission o Tour",
+      "diameterOrSize": "76 mm (también disponible en 72 mm)",
+      "durometerOrSpec": "85A Fórmula Exterior",
+      "discipline": "Hockey línea exterior",
+      "priceRange": "32–42 €/$",
+      "keySpecs": [
+        "Diámetro de 76 mm para las posiciones frontales de chasis Hi-Lo",
+        "Idéntica dureza 85A y tasa de desgaste que la versión de 80 mm",
+        "Perfil ágil para giros cerrados y arrancadas explosivas",
+        "Alojamiento preciso para rodamientos 608 y separadores flotantes o largos"
+      ],
+      "pros": [
+        "Permite renovar el set Hi-Lo completo manteniendo el ángulo de ataque original",
+        "Desgaste uniforme entre tren delantero y trasero",
+        "Excelente respuesta en pista polideportiva de hormigón"
+      ],
+      "cons": [
+        "Debes comprar dos packs distintos (76 y 80 mm) si tu patín usa Hi-Lo",
+        "No incluye rodamientos ni separadores en la mayoría de packs básicos"
+      ],
+      "analysis": "La mayoría de patines de hockey línea modernos (Bauer Vapor/Supreme, Mission Inhaler, Alkali) montan una configuración Hi-Lo: dos ruedas de 76 mm delante y dos de 80 mm detrás (o 72/80 mm en tallas pequeñas o chasis específicos). Pedir cuatro unidades de Labeda Asphalt 76 mm junto a cuatro de 80 mm garantiza que todo el patín conserve exactamente la misma altura inclinada hacia delante y el mismo agarre en las cuatro ruedas.",
+      "queryES": "Labeda Asphalt 76mm 85A ruedas",
+      "queryUS": "Labeda Asphalt 76mm 85A hockey wheels"
+    },
+    {
+      "name": "Labeda Gripper 76A (X-Soft) — Solo Interior",
+      "badge": "Referencia Indoor (No Calle)",
+      "bestFor": "Pistas cubiertas de loseta plástica (Sport Court), parquet o cemento pintado muy liso",
+      "diameterOrSize": "72 mm / 76 mm / 80 mm",
+      "durometerOrSpec": "76A (compuesto muy blando de interior)",
+      "discipline": "Hockey línea indoor",
+      "priceRange": "38–48 €/$",
+      "keySpecs": [
+        "Uretano Flex-Lite de máximo agarre en superficies resbaladizas",
+        "Núcleo diseñado para flexar ligeramente en curvas de máxima inclinación",
+        "No apta para asfalto rugoso",
+        "Color amarillo o blanco clásico"
+      ],
+      "pros": [
+        "Agarre espectacular en pistas cubiertas donde una 85A patinaría",
+        "Frenada instantánea sin derrapar en parquet o loseta",
+        "Gran aceleración en pista limpia"
+      ],
+      "cons": [
+        "Se destruye en pocas horas si se usa en asfalto callejero",
+        "Precio ligeramente superior por rueda"
+      ],
+      "analysis": "Incluimos la Labeda Gripper 76A en esta comparativa precisamente para evitar la confusión más cara en Amazon. Muchos compradores ven la marca Labeda y piden las Gripper pensando que «más blando = mejor agarre en cualquier sitio». En realidad, en asfalto exterior una rueda 76A se recalienta, se arranca a trozos y frena tu rodadura. Reserva las Gripper exclusivamente para pabellones cubiertos y usa las Asphalt 85A para todo lo que sea calle o pista exterior.",
+      "queryES": "Labeda Gripper 76A ruedas hockey",
+      "queryUS": "Labeda Gripper 76A indoor hockey wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-labeda-asphalt-85a-dura-mas",
+      "heading": "El secreto de las Labeda Asphalt 85A: resistencia a la abrasión sin cristalizarse",
+      "level": 2,
+      "paragraphs": [
+        "No todas las ruedas de dureza 85A se comportan igual en la calle. Muchas ruedas genéricas baratas de 85A logran esa dureza a base de plásticos duros mezclados con uretano pobre; el resultado es una rueda que dura, sí, pero que resbala como el jabón en cuanto inclinas el patín y vibra de forma insoportable.",
+        "Labeda formula las Asphalt con un poliuretano de alto rebote endurecido químicamente para resistir el corte de las piedras del asfalto. Cuando clavas el canto en un giro cerrado, la goma cede lo justo para morder el pavimento y recuperar su forma al instante, evitando el desgaste prematuro en bisel."
+      ],
+      "callout": {
+        "label": "Nota sobre el color",
+        "text": "Labeda comercializa las Asphalt 85A en color blanco y en color naranja (y ocasionalmente negro en packs OEM). La fórmula de uretano y la dureza 85A son idénticas; elige según disponibilidad o estética de tu bota."
+      }
+    },
+    {
+      "id": "compatibilidad-hilo-y-freeskate",
+      "heading": "Compatibilidad con chasis Hi-Lo de hockey y guías freeskate 4×80",
+      "level": 2,
+      "paragraphs": [
+        "Las Labeda Asphalt cubren los tres diámetros clave del hockey línea moderno: 72 mm, 76 mm y 80 mm. Antes de comprar, mira el lateral de la guía de tus patines (por ejemplo, 76-76-80-80 o 72-72-80-80) para no equivocarte de combinación. Si patinas con patines urbanos estándar de cuatro ruedas iguales (4×80 mm), simplemente necesitas dos packs de 80 mm.",
+        "En cuanto a rodamientos, todas las Labeda Asphalt utilizan el alojamiento estándar 608. Si tus patines de hockey traen ejes delgados de 6 mm con separadores tipo manga (sleeve), podrás reutilizarlos sin problema; si usan ejes modernos de 8 mm, basta con insertar tus rodamientos 608 y un separador flotante de 8 mm."
+      ]
+    },
+    {
+      "id": "labeda-asphalt-vs-hydrogen-y-ruedas-urbanas",
+      "heading": "Labeda Asphalt vs Rollerblade Hydrogen: cuál conviene según tu uso",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten dureza 85A y un precio similar, están pensadas para perfiles ligeramente distintos. Las Rollerblade Hydrogen 80 mm 85A tienen un perfil algo más redondeado y carnoso en los flancos, pensado para rutas largas de freeskate, saltos de escaleras y absorción de kilómetros en ciudad.",
+        "Las Labeda Asphalt, por su parte, conservan un perfil de hockey más afilado en la cresta y un núcleo algo más rígido. Eso las hace ligeramente más ágiles en cambios de ritmo cortos, arrancadas y frenadas de partido en pista polideportiva de hormigón, además de ofrecer tallas de 72 y 76 mm que Hydrogen no fabrica."
+      ]
+    },
+    {
+      "id": "rotacion-y-mantenimiento-para-duplicar-vida-util",
+      "heading": "Cómo rotar las ruedas en montaje Hi-Lo para duplicar su vida útil",
+      "level": 2,
+      "paragraphs": [
+        "En un chasis Hi-Lo no puedes pasar la rueda trasera de 80 mm al eje delantero de 76 mm, pero sí debes rotarlas lateralmente de patín a patín. Como la mayoría de patinadores desgastan mucho más el canto interior al empujar y frenar, conviene intercambiar las ruedas entre el patín izquierdo y el derecho manteniendo su posición relativa.",
+        "Lleva la rueda 1 del patín izquierdo (con el logo hacia fuera) a la posición 2 del patín derecho (con el logo hacia dentro), y viceversa con las de 80 mm. Hacer esto cada 4 o 5 partidos mantiene el perfil simétrico y evita que los patines te tiren hacia un lado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: Cómo acertar al pedir tus Labeda Asphalt",
+    "paragraphs": [
+      "Si juegas pachangas de hockey línea en pistas exteriores de cemento, patios de colegio o asfalto, las Labeda Asphalt 85A son la compra más segura y rentable que puedes hacer en Amazon. Ninguna rueda blanda de serie sobrevive al grano del asfalto, y cambiar a este modelo te ahorrará tener que comprar ruedas nuevas cada mes.",
+      "Antes de confirmar el pedido, verifica tres puntos: primero, comprueba si el anuncio corresponde a un pack de 4 ruedas o a un set completo de 8 ruedas (muchas tiendas en Amazon venden packs de 4 unidades y necesitarás dos cajas). Segundo, lee la serigrafía de tu guía para confirmar si llevas 4×80 mm o configuración Hi-Lo 76/80 mm. Tercero, si juegas exclusivamente en pabellón cubierto de parquet o loseta plástica limpia, descarta las Asphalt 85A porque resbalarás en giros rápidos y opta por unas Labeda Gripper 76A o Millenium."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las Labeda Asphalt 85A sirven para patines freeskate urbanos normales (no de hockey)?",
+      "answer": "Sí, perfectamente. La medida de 80 mm 85A encaja en cualquier patín en línea urbano o fitness que admita ruedas de 80 mm y rodamientos 608 estándar, ofreciendo una resistencia excelente al desgaste en ciudad."
+    },
+    {
+      "question": "¿Cuántas ruedas vienen en la caja de Labeda Asphalt en Amazon?",
+      "answer": "Por norma general, los packs individuales de Labeda vienen en blíster o bolsa de 4 ruedas (salvo packs específicos marcados como '8-Pack Hi-Lo'). Revisa siempre la descripción antes de pagar para asegurarte de pedir 8 ruedas para el par completo."
+    },
+    {
+      "question": "¿Puedo usar las Labeda Asphalt en pista interior cubierta?",
+      "answer": "Solo si la pista interior es de hormigón rugoso sin pulir. En pistas cubiertas de parquet, terrazo pulido o loseta deportiva de hockey (Sport Court), la dureza 85A tendrá poco agarre lateral y patinarás al arrancar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-en-linea-calidad-precio",
+    "rollerblade-hydrogen-80mm-85a-analisis-opiniones",
+    "mejores-ruedas-80mm-85a-freeskate-urbano",
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior"
+  ]
+}

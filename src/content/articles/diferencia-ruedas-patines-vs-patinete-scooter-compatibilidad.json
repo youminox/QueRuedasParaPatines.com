@@ -1,0 +1,203 @@
+{
+  "id": 166,
+  "slug": "diferencia-ruedas-patines-vs-patinete-scooter-compatibilidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "¿Sirven las Ruedas de Patinete Scooter en Patines en Línea?",
+  "metaDescription": "Aunque algunas comparten 100 o 110 mm y rodamientos 608, el peso del núcleo metálico y el perfil plano de scooter penalizan el patinaje: análisis técnico.",
+  "primaryKeyword": "ruedas patinete scooter sirven para patines",
+  "secondaryKeywords": [
+    "ruedas patinete scooter sirven para patines amazon",
+    "ruedas patinete scooter sirven para patines espana",
+    "ruedas patinete scooter sirven para patines opiniones",
+    "rollerblade hydrogen 110mm 85a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre ruedas patinete scooter sirven para patines.",
+  "amazonBrandsModels": [
+    "Rollerblade Hydrogen 110mm 85A",
+    "Powerslide Spinner 110mm 88A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "100–110 mm (comparativa)",
+    "durometer": "85A–88A (patín) vs 88A+ (scooter)",
+    "skateType": "Patines en línea triskate / agresivo",
+    "bearingStandard": "608 (24 mm ancho de buje)",
+    "idealSurface": "Asfalto urbano y skatepark"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1238,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Técnicamente puedes montar algunas ruedas de patinete scooter freestyle de 100 o 110 mm en patines en línea si comparten un ancho de buje de 24 mm y rodamientos 608, pero no es recomendable para patinar. Su núcleo de aluminio macizo añade mucho peso por pie, su perfil plano dificulta inclinar los cantos en curvas y su uretano está pensado para resistir saltos verticales, no para ofrecer rebote y agarre en el empuje lateral.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre ruedas de patines en línea 110 mm y ruedas de scooter freestyle",
+    "headers": [
+      "Parámetro",
+      "Rueda Patín en Línea (110 mm)",
+      "Rueda Scooter Freestyle (110 mm)"
+    ],
+    "rows": [
+      [
+        "Ancho del buje (hub)",
+        "24 mm estándar",
+        "24 mm (algunas 26–30 mm incompatibles)"
+      ],
+      [
+        "Material del núcleo",
+        "Plástico técnico reforzado / nylon",
+        "Aluminio CNC pesado"
+      ],
+      [
+        "Peso aproximado por rueda",
+        "130–155 g",
+        "210–260 g"
+      ],
+      [
+        "Perfil del uretano",
+        "Elíptico / afilado para cantos",
+        "Plano o muy redondeado para impacto"
+      ],
+      [
+        "Respuesta al empuje lateral",
+        "Alto rebote y agarre progresivo",
+        "Dura, resbaladiza en inclinación y pesada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Hydrogen 110mm 85A",
+      "badge": "Estándar Recomendado para Patines",
+      "bestFor": "Patinadores con guía 3×110 mm que buscan ligereza, agarre real en curva y máxima duración",
+      "diameterOrSize": "110 mm",
+      "durometerOrSpec": "85A SHR",
+      "discipline": "Freeskate y rutas 3×110",
+      "priceRange": "65–80 €/$ (pack de 6)",
+      "keySpecs": [
+        "Núcleo de composite rígido con peso contenido",
+        "Perfil elíptico que facilita los giros profundos",
+        "Uretano 85A de alto rebote fabricado en EE. UU.",
+        "Ancho estándar de 24 mm compatible con guías de patín"
+      ],
+      "pros": [
+        "Mucho más ligera que cualquier rueda de scooter de aluminio",
+        "Agarre fiable al inclinar el patín en rotondas y frenadas",
+        "Excelente conservación de la velocidad"
+      ],
+      "cons": [
+        "Precio superior al de ruedas de scooter económicas"
+      ],
+      "analysis": "Frente a la tentación de comprar ruedas de scooter baratas por tener el mismo diámetro de 110 mm, las Rollerblade Hydrogen 110mm 85A muestran lo que realmente necesita un patinador. Su núcleo técnico reduce casi a la mitad el peso rotacional respecto a una rueda de aluminio CNC, algo que tus flexores de cadera agradecen tras diez minutos patinando. Además, su perfil elíptico y su uretano 85A ofrecen un agarre seguro cuando tumbas el patín en un giro.",
+      "queryES": "Rollerblade Hydrogen 110mm 85A ruedas",
+      "queryUS": "Rollerblade Hydrogen 110mm 85A wheels"
+    },
+    {
+      "name": "Powerslide Spinner 110mm 88A",
+      "badge": "Opción Resistente Calidad-Precio",
+      "bestFor": "Patinadores urbanos que buscan una rueda duradera de 110 mm para derrapes y ciudad a buen precio",
+      "diameterOrSize": "110 mm",
+      "durometerOrSpec": "88A",
+      "discipline": "Urbano y freeskate",
+      "priceRange": "40–55 €/$ (pack de 6)",
+      "keySpecs": [
+        "Dureza 88A resistente a derrapes y frenadas en T",
+        "Núcleo de fibra de vidrio reforzada",
+        "Perfil redondo-elíptico versátil para ciudad",
+        "Compatible con rodamientos 608 y ejes de 8 mm"
+      ],
+      "pros": [
+        "Coste muy competitivo frente a alternativas de scooter",
+        "Alta resistencia al desgaste en asfalto abrasivo",
+        "Peso ligero diseñado específicamente para patinaje"
+      ],
+      "cons": [
+        "Algo más dura y seca sobre asfalto muy roto que una 85A"
+      ],
+      "analysis": "Las Powerslide Spinner 110mm 88A desmontan el mito de que las ruedas de scooter son más baratas o resistentes para patinar. Están diseñadas específicamente para soportar frenadas laterales y derrapes en ciudad sin añadir el lastre de un núcleo metálico. Su dureza 88A aguanta muchos kilómetros en asfalto seco y su núcleo reforzado mantiene la integridad estructural en saltos urbanos.",
+      "queryES": "Powerslide Spinner 110mm 88A ruedas",
+      "queryUS": "Powerslide Spinner 110mm 88A inline wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-fisica-medidas",
+      "heading": "Compatibilidad física: cuándo encajan y cuándo chocan en la guía",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, una rueda de scooter freestyle de 100 mm o 110 mm parece idéntica a la de un patín en línea triskate: ambas usan rodamientos 608 con diámetro exterior de 22 mm y eje pasante de 8 mm, y la mayoría comparte un ancho de buje central de 24 mm.",
+        "Sin embargo, en los últimos años el mundo del scooter ha popularizado ruedas más anchas de 26 mm, 28 mm o 30 mm (como las llamadas Radix o 12 STD) que directamente no caben entre las paredes de una guía de patines en línea, diseñada de forma estricta para bujes de 24 mm."
+      ],
+      "bullets": [
+        "Ancho de buje 24 mm + rodamiento 608: encaja físicamente en guías de 100/110 mm.",
+        "Ancho de buje 26–30 mm: incompatible con guías estándar de patines en línea.",
+        "Ruedas de 115 o 120 mm de scooter: rozan con los puentes internos de muchas guías 3×110."
+      ]
+    },
+    {
+      "id": "el-problema-del-nucleo-de-aluminio",
+      "heading": "El gran inconveniente: el peso del núcleo metálico en los pies",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando una rueda de scooter de 110 mm entra sin problemas en tu guía, la sensación al patinar cambia a peor de inmediato. Mientras que un scooter soporta todo el peso del cuerpo sobre dos ruedas y el manillar absorbe parte de la inercia, en patines levantas cada pie completo cientos de veces por kilómetro.",
+        "Una rueda de scooter con núcleo de aluminio CNC pesa entre 210 y 260 gramos, frente a los 135–150 gramos de una rueda de patinaje de calidad. En un patín triskate de 3 ruedas por pie, eso supone cargar con casi medio kilo adicional de masa rotacional en los tobillos."
+      ],
+      "callout": {
+        "label": "Impacto Real",
+        "text": "Añadir 250 gramos extra por pie en las ruedas multiplica la fatiga en los flexores de la cadera y reduce tu cadencia de zancada desde los primeros 15 minutos de ruta."
+      }
+    },
+    {
+      "id": "perfil-y-dureza-del-uretano",
+      "heading": "Perfil plano vs perfil elíptico y comportamiento del uretano",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas de scooter están pensadas para rodar recto, caer en plano tras un salto y resistir golpes laterales sin partirse. Por eso suelen tener un perfil ancho y bastante plano en la zona de contacto, con un uretano muy denso y de poco rebote.",
+        "En patinaje en línea, cada zancada se apoya sobre el canto interno o externo del patín. Con una rueda de perfil plano de scooter, el cambio de canto se siente brusco, el patín tiende a resbalar cuando inclinas mucho en curva y pierdes esa elasticidad que te impulsa hacia delante al finalizar la extensión de la pierna."
+      ]
+    },
+    {
+      "id": "cuando-podria-tener-sentido",
+      "heading": "¿Existe algún caso en el que sí merezca la pena usarlas?",
+      "level": 2,
+      "paragraphs": [
+        "El único escenario puntual donde algunos patinadores experimentan con ruedas de scooter de 100 o 110 mm es en sesiones muy concretas de salto extremo o skatepark con patines tipo wizard/agresivo pesado si buscan evitar que un núcleo de plástico se fisure en recepciones brutales. Para cualquier uso urbano, fitness, slalom o ruta, es una mala inversión."
+      ],
+      "bullets": [
+        "Uso diario en ciudad o rutas: elige siempre ruedas específicas de patín (85A–88A).",
+        "Presupuesto ajustado: hay packs específicos de patín como Powerslide Spinner o Rollerblade Urban más baratos que dos ruedas de scooter de aluminio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las ruedas de patinete eléctrico sirven para patines?",
+      "answer": "No, en absoluto. Las ruedas de patinete eléctrico suelen ser de 8 a 10 pulgadas (200–250 mm), neumáticas o macizas de caucho, con ejes propios y motores integrados. Solo las ruedas pequeñas de scooter freestyle sin motor comparten medidas cercanas (100–110 mm) con algunos patines."
+    },
+    {
+      "question": "¿Puedo usar los rodamientos de un scooter en mis patines en línea?",
+      "answer": "Sí, si son rodamientos 608 estándar (diámetro interior de 8 mm, exterior de 22 mm y grosor de 7 mm). Los rodamientos 608 son exactamente los mismos en skate, patines en línea, quad actuales y scooters freestyle."
+    },
+    {
+      "question": "¿Por qué las ruedas de scooter suelen venderse por unidades y las de patines en packs?",
+      "answer": "Porque un patinete scooter solo lleva 2 ruedas y muchos riders cambian una sola rueda si se cuadra o rompe. Los patines en línea llevan 6 u 8 ruedas, por lo que las marcas de patinaje venden packs de 3, 4, 6 u 8 unidades con mejor precio por rueda."
+    },
+    {
+      "question": "¿Qué pasa si monto una rueda de scooter de 24 mm de buje solo para salir de un apuro?",
+      "answer": "Si te quedas sin una rueda y necesitas volver a casa o esperar un envío, puedes montarla temporalmente siempre que el diámetro coincida con el resto de tus ruedas y el buje sea de 24 mm. Eso sí, notarás ese patín más pesado y con distinto agarre al girar."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

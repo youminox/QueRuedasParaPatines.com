@@ -1,0 +1,205 @@
+{
+  "id": 162,
+  "slug": "que-ruedas-llevan-patines-fila-legacy-houdini-roces",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Qué Ruedas Llevan los Patines Fila (Legacy/Houdini) y Roces",
+  "metaDescription": "Tabla de compatibilidad rápida para los modelos más populares de Fila Skates y Roces en España y Latinoamérica, incluyendo tallas infantiles.",
+  "primaryKeyword": "que ruedas llevan patines fila roces",
+  "secondaryKeywords": [
+    "que ruedas llevan patines fila roces amazon",
+    "que ruedas llevan patines fila roces espana",
+    "que ruedas llevan patines fila roces opiniones",
+    "fila legacy pro 80"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre que ruedas llevan patines fila roces.",
+  "amazonBrandsModels": [
+    "Fila Legacy Pro 80",
+    "Rollerblade Supreme 80mm 85A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "70–76 mm (infantil) / 80–90 mm (adulto)",
+    "durometer": "82A de serie -> upgrade a 85A SHR",
+    "skateType": "Patines en línea Fila Skates y Roces",
+    "bearingStandard": "608 estándar (eje 8 mm o 6 mm según modelo)",
+    "idealSurface": "Carril bici, asfalto urbano y parques"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1227,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los patines de adulto Fila Legacy Pro 80, Fila NRK, Fila Houdini y Roces Argon/Iconic utilizan ruedas estándar de 80×24 mm (o 84 mm en Legacy Pro 84 y 90 mm en Houdini 90) con rodamientos 608. En los modelos infantiles extensibles como Fila J-One o Roces Compy, el diámetro varía según la talla entre 70 mm, 72 mm y 76 mm, por lo que conviene leer el número grabado en la rueda antes de pedir recambios.",
+  "comparisonTable": {
+    "caption": "Tabla de compatibilidad rápida de ruedas para modelos populares de Fila Skates y Roces",
+    "headers": [
+      "Marca y Modelo",
+      "Ruedas de serie",
+      "Máximo admitido",
+      "Dureza recomendada",
+      "Observaciones de eje / guía"
+    ],
+    "rows": [
+      [
+        "Fila Legacy Pro 80 / Primo",
+        "4×80 mm (82A)",
+        "80 mm (algunos 84 mm)",
+        "84A–85A SHR",
+        "Ancho estándar 24 mm; guía de aluminio"
+      ],
+      [
+        "Fila Legacy Pro 84 / Houdini 80-90",
+        "4×84 mm o 4×80 / 3×90 mm",
+        "84 mm / 90 mm según guía",
+        "85A SHR",
+        "Houdini permite configurar 4×80 o 3×90 en versiones híbridas"
+      ],
+      [
+        "Fila NRK Pro / NRK Fun",
+        "4×80 mm (84A)",
+        "80 mm",
+        "85A SHR",
+        "Freeskate bota rígida; ejes roscados 8 mm"
+      ],
+      [
+        "Roces M12 / Fifth Element (Agresivo)",
+        "4×58 o 60 mm (88A–92A)",
+        "60–62 mm (según guía UFS)",
+        "88A–92A",
+        "Configuración flat o antirocker con grindwheels"
+      ],
+      [
+        "Fila J-One / X-One / Roces Compy (Niños)",
+        "70 mm, 72 mm o 76 mm",
+        "Igual al tamaño de serie",
+        "82A–84A",
+        "El diámetro depende de la talla S, M o L; revisar flanco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fila Legacy Pro 80",
+      "badge": "Modelo Fitness Popular",
+      "bestFor": "Paseos urbanos cómodos y ejercicio en carril bici",
+      "diameterOrSize": "4×80 mm × 24 mm",
+      "durometerOrSpec": "82A de serie con guía de aluminio",
+      "discipline": "Fitness / Recreativo",
+      "priceRange": "110–145 €/$",
+      "keySpecs": [
+        "Bota blanda muy ventilada con tecnología Air Flow",
+        "Guía de aluminio ligero para 4 ruedas de 80 mm",
+        "Rodamientos ABEC 5 y freno trasero incluido",
+        "Compatible con cualquier recambio estándar de 80×24 mm"
+      ],
+      "pros": [
+        "Muy cómodo desde el primer minuto para rutas suaves",
+        "Fácil mantenimiento gracias a la medida universal de 80 mm",
+        "Ligero y fresco en meses de calor"
+      ],
+      "cons": [
+        "Las ruedas de serie 82A se desgastan relativamente rápido en asfalto rugoso",
+        "Menor sujeción lateral que un freeskate de carcasa rígida como el Houdini"
+      ],
+      "analysis": "El Fila Legacy Pro 80 es uno de los patines fitness más vendidos en España y Latinoamérica en grandes superficies y Amazon. Su punto fuerte es la comodidad inmediata de su bota transpirable sobre una guía de aluminio de 4×80 mm. Eso sí, sus ruedas originales de 82A están pensadas para paseos tranquilos; cuando las gastes, pasar a unas 85A de alto rebote alargará muchísimo su duración y mejorará la velocidad.",
+      "queryES": "Fila Legacy Pro 80 patines en linea",
+      "queryUS": "Fila Legacy Pro 80 inline skates"
+    },
+    {
+      "name": "Rollerblade Supreme 80mm 85A",
+      "badge": "Recambio Ideal 80 mm",
+      "bestFor": "Sustituir las ruedas gastadas de Fila Legacy, Houdini, NRK o Roces",
+      "diameterOrSize": "80 mm × 24 mm",
+      "durometerOrSpec": "85A SHR",
+      "discipline": "Fitness / Freeskate / Urbano",
+      "priceRange": "45–58 €/$ (pack 8)",
+      "keySpecs": [
+        "Diámetro exacto de 80×24 mm compatible al 100 % con Fila y Roces",
+        "Dureza 85A que duplica la vida útil frente a ruedas 82A de serie",
+        "Buen equilibrio entre agarre en ciudad y rodamiento fluido",
+        "Pack completo de 8 unidades para renovar ambos patines"
+      ],
+      "pros": [
+        "Upgrade directo sin tener que cambiar guías ni rodamientos",
+        "Reduce el desgaste prematuro al frenar en T",
+        "Excelente relación calidad-precio en Amazon"
+      ],
+      "cons": [
+        "No incluye rodamientos ni separadores en el paquete estándar",
+        "En tallas infantiles de Fila/Roces (70–76 mm) no caben por diámetro"
+      ],
+      "analysis": "Si tienes unos Fila Legacy Pro 80, Fila Houdini o unos Roces urbanos y buscas un recambio fiable que mejore claramente a las ruedas de fábrica sin gastar el dineral de gamas de competición, las Rollerblade Supreme 80 mm 85A son el ajuste perfecto. Mantienen el ancho universal de 24 mm y ofrecen un uretano mucho más resistente al asfalto abrasivo.",
+      "queryES": "Rollerblade Supreme 80mm 85A ruedas patines",
+      "queryUS": "Rollerblade Supreme 80mm 85A inline skate wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-fila-fitness-vs-freeskate",
+      "heading": "Fila Legacy y Primo frente a Fila Houdini y NRK: qué rueda lleva cada gama",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del catálogo de Fila Skates conviene distinguir dos familias muy claras. Por un lado están los modelos fitness como Legacy Pro, Primo Air Wave y Plume: suelen montar ruedas de 80 mm o 84 mm en dureza blanda (82A) para priorizar suavidad en carril bici.",
+        "Por otro lado, los modelos urbanos de bota rígida como el Fila Houdini y el Fila NRK equipan de serie ruedas más firmes de 84A–85A (en 80 mm, o 3×90 / 3×110 mm en versiones triskate). Todas ellas comparten el ancho universal de 24 mm y rodamientos 608, por lo que puedes intercambiar marcas de ruedas libremente respetando el diámetro máximo de la guía."
+      ]
+    },
+    {
+      "id": "tallas-infantiles-fila-y-roces",
+      "heading": "Ojo con los patines extensibles infantiles (Fila J-One / X-One y Roces Compy)",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al pedir recambios por internet para patines de niños es comprar ruedas de 80 mm pensando que son universales. En modelos extensibles como Fila X-One, Fila J-One o Roces Compy / Moody, el tamaño de la rueda cambia según el rango de talla de la bota.",
+        "Las tallas pequeñas (28–32 EU) suelen llevar ruedas de 70 mm o 72 mm; las medianas (32–36 EU) montan 72 mm o 74 mm; y solo las tallas grandes (36–40 EU) alcanzan los 76 mm. Si intentas meter una rueda de 80 mm en una guía infantil de 72 mm, chocará contra las ruedas vecinas."
+      ],
+      "bullets": [
+        "Mira el lateral de la rueda vieja: siempre viene impreso el diámetro en mm y la dureza (ej. 72mm 82A).",
+        "Nunca montes una rueda mayor al límite impreso en la guía metálica o plástica.",
+        "Si el niño frena mucho arrastrando el taco trasero, recuerda comprar también el recambio de goma específico de Fila o Roces."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Algunos modelos antiguos o infantiles de Fila y Roces utilizan ejes finos de 6 mm con separadores escalonados. Cuando saques los rodamientos viejos de la rueda gastada, guarda con cuidado el tubo separador central para reutilizarlo en la rueda nueva."
+      }
+    },
+    {
+      "id": "roces-urbano-vs-agresivo",
+      "heading": "Patines Roces: desde fitness urbano hasta el clásico agresivo M12",
+      "level": 2,
+      "paragraphs": [
+        "En Roces ocurre algo parecido: sus patines recreativos y de fitness (como Roces Argon, Pic o Thread) usan ruedas estándar de 80 mm u 84 mm y ancho 24 mm. Sin embargo, Roces es mundialmente famosa por sus patines agresivos M12 y Fifth Element.",
+        "En esos modelos de skatepark las ruedas de serie miden entre 58 mm y 60 mm con durezas de 88A a 92A, y muchas veces las dos posiciones centrales llevan ruedas diminutas y durísimas de plástico llamadas antirocker (45–47 mm) para deslizar por barandillas sin engancharse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner ruedas de 84 mm en unos Fila Legacy Pro 80?",
+      "answer": "En la mayoría de versiones del Legacy Pro 80 la guía viene ajustada al máximo de 80 mm (o muy justa con 82 mm), por lo que unas ruedas de 84 mm suelen rozar entre sí o contra la suela. Revisa la inscripción «MAX 80mm» en el lateral de tu guía antes de comprar."
+    },
+    {
+      "question": "¿Las ruedas de Decathlon (Oxelo) o Rollerblade sirven para patines Fila y Roces?",
+      "answer": "Sí, siempre que coincida el diámetro (por ejemplo 80 mm para 80 mm, o 72 mm para 72 mm). Todas utilizan el mismo ancho estándar de 24 mm y el mismo alojamiento para rodamientos 608."
+    },
+    {
+      "question": "¿Qué dureza conviene montar al cambiar las ruedas de serie de unos Fila?",
+      "answer": "Si patinas en exteriores (asfalto, parque o carril bici), sube de 82A a 84A o 85A. Notarás que el patín corre más fluido, frena bien en T y las ruedas te duran prácticamente el doble."
+    },
+    {
+      "question": "¿Dónde compro un freno de taco compatible para Fila Legacy o Houdini?",
+      "answer": "Busca recambios específicos «taco freno Fila Skates» en Amazon verificando la forma de encaje de tu soporte trasero, ya que la zapata de goma de los modelos fitness (Legacy/Primo) es distinta a la de los modelos freeskate (NRK/Houdini)."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

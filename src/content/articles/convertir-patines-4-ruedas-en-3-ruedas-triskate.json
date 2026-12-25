@@ -1,0 +1,194 @@
+{
+  "id": 160,
+  "slug": "convertir-patines-4-ruedas-en-3-ruedas-triskate",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Cómo Convertir tus Patines 4×80mm a Triskate 3×110mm",
+  "metaDescription": "Qué botas permiten cambiar solo la guía (anclaje 165 mm o Trinity), qué modelos remachados no se pueden modificar y cuánto cuesta la conversión.",
+  "primaryKeyword": "convertir patines 4 ruedas en 3 ruedas triskate",
+  "secondaryKeywords": [
+    "convertir patines 4 ruedas en 3 ruedas triskate amazon",
+    "convertir patines 4 ruedas en 3 ruedas triskate espana",
+    "convertir patines 4 ruedas en 3 ruedas triskate opiniones",
+    "powerslide next core 110"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre convertir patines 4 ruedas en 3 ruedas triskate.",
+  "amazonBrandsModels": [
+    "Powerslide Next Core 110",
+    "Rollerblade RB 110 3WD"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "De 4×80 mm a 3×110 mm",
+    "durometer": "85A–88A SHR en triskate",
+    "skateType": "Patines en línea con guía desmontable",
+    "bearingStandard": "608 (necesitas 12 rodamientos)",
+    "idealSurface": "Rutas urbanas y asfalto irregular"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1216,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para convertir unos patines 4×80 mm a triskate 3×110 mm necesitas que la bota tenga guía desmontable atornillada (anclaje estándar de 165 mm, Trinity de 3 puntos o UFS) y suficiente rigidez en el tobillo. No puedes simplemente poner ruedas de 110 mm en una guía de 4×80 mm, ni convertir patines económicos con guía remachada o integrada en la suela. Además, al sumar el coste de la guía, 6 ruedas y 12 rodamientos, a veces compensa más comprar un triskate completo.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de conversión a 3×110 mm según el tipo de bota y anclaje",
+    "headers": [
+      "Tipo de bota / Patín",
+      "Anclaje de guía",
+      "¿Se puede convertir?",
+      "Qué piezas necesitas comprar"
+    ],
+    "rows": [
+      [
+        "Freeskate estándar (FR1, RB Cruiser, Imperial, MF500)",
+        "165 mm (2 tornillos)",
+        "Sí, 100 % compatible",
+        "Guía 3×110 (165 mm) + 6 ruedas 110 mm + 12 rodamientos + 6 separadores"
+      ],
+      [
+        "Powerslide modernos (Next, Zoom, Swell)",
+        "Trinity (3 tornillos)",
+        "Sí, solo con guías Trinity",
+        "Guía Trinity 3×110 + 6 ruedas 110 mm + 12 rodamientos + 6 separadores"
+      ],
+      [
+        "Agresivo (USD, Roces M12, Razors)",
+        "UFS (suela plana 167 mm)",
+        "Sí, con guías UFS 3×110",
+        "Guía UFS 3×110 + 6 ruedas 110 mm + 12 rodamientos"
+      ],
+      [
+        "Fitness básico / Infantil (Zetrablade, Oxelo Fit)",
+        "Remachada o plástico moldeado",
+        "No es posible",
+        "Requiere comprar un patín triskate nuevo completo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Powerslide Next Core 110",
+      "badge": "Triskate Completo Referencia",
+      "bestFor": "Comparar si te sale más a cuenta comprar el patín completo frente a convertir",
+      "diameterOrSize": "3×110 mm",
+      "durometerOrSpec": "88A con anclaje Trinity",
+      "discipline": "Triskate urbano / Rutas rápidas",
+      "priceRange": "220–270 €/$",
+      "keySpecs": [
+        "Sistema Trinity de 3 puntos que acerca la rueda a la suela",
+        "Guía de aluminio fundido 243 mm",
+        "Botín termomoldeable MyFit Recall",
+        "Rodamientos Wicked ABEC 9 incluidos"
+      ],
+      "pros": [
+        "Centro de gravedad más bajo y estable que muchos montajes 165 mm",
+        "Precio cerrado inferior a comprar bota + kit de conversión suelto",
+        "Carcasa rígida preparada de fábrica para soportar la altura de 110 mm"
+      ],
+      "cons": [
+        "Las guías Trinity no sirven si ya tienes otra marca con anclaje 165 mm",
+        "No trae freno de taco montado de serie"
+      ],
+      "analysis": "Antes de gastar 150 o 180 euros en piezas sueltas para transformar unos patines viejos, conviene mirar el precio del Powerslide Next Core 110 completo. Si tu bota actual es de gama media-baja o tiene el botín ya muy cedido, estrenar un triskate completo con anclaje Trinity te dará mayor rigidez en el tobillo y un centro de gravedad más bajo que adaptar una guía 3×110 alta sobre una bota básica.",
+      "queryES": "Powerslide Next Core 110 patines triskate",
+      "queryUS": "Powerslide Next Core 110 inline skates"
+    },
+    {
+      "name": "Rollerblade RB 110 3WD",
+      "badge": "Alternativa 165 mm Robusta",
+      "bestFor": "Pies anchos y rutas urbanas sobre anclaje estándar 165 mm",
+      "diameterOrSize": "3×110 mm",
+      "durometerOrSpec": "85A Supreme con guía 3WD 255 mm",
+      "discipline": "Triskate / Freeskate rápido",
+      "priceRange": "230–280 €/$",
+      "keySpecs": [
+        "Bota moldeada RB de horma cómoda y muy ventilada",
+        "Guía de aluminio extrusionado 255 mm (anclaje 165 mm)",
+        "Ruedas Rollerblade Supreme 110 mm 85A",
+        "Rodamientos SG7 y doble cierre micrométrico"
+      ],
+      "pros": [
+        "Compatible con cualquier otra guía de 165 mm que ya tengas",
+        "Guía de 255 mm muy estable a alta velocidad",
+        "Excelente soporte de tobillo para ruedas de 110 mm"
+      ],
+      "cons": [
+        "Más alto del suelo que un sistema Trinity",
+        "Peso algo superior al de botas minimalistas"
+      ],
+      "analysis": "El Rollerblade RB 110 3WD demuestra lo bien que funciona la combinación de carcasa rígida clásica y tres ruedas de 110 mm. Si ya tienes unos RB Cruiser o unos FR1 en casa, el kit de guía 3WD más ruedas 110 mm te dará exactamente este comportamiento; pero si partes de unos patines fitness blandos, dar el salto directamente al RB 110 completo es la vía más segura.",
+      "queryES": "Rollerblade RB 110 3WD patines",
+      "queryUS": "Rollerblade RB 110 3WD inline skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-saber-si-tu-bota-sirve",
+      "heading": "Paso 1: Comprueba si tu bota permite cambiar la guía (y si aguantará)",
+      "level": 2,
+      "paragraphs": [
+        "Dale la vuelta al patín o saca la plantilla interior del botín para mirar cómo va unida la guía a la bota. Si ves dos tornillos grandes tipo Allen (uno bajo el metatarso y otro bajo el talón) separados por 165 mm, estás de suerte: tienes el estándar universal de freeskate. Si ves tres tornillos formando un triángulo en la parte delantera y trasera, tienes anclaje Trinity de Powerslide.",
+        "En cambio, si ves remaches metálicos redondos aplastados sin cabeza hexagonal, o si la guía y la suela son una misma pieza de plástico moldeado (muy común en modelos fitness económicos como Rollerblade Zetrablade o Oxelo Fit 500), no puedes convertirlos de forma segura."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Aunque algunos patines fitness de gama media tienen guías atornilladas, si la bota es de tela blanda (softboot) sin caña rígida, pasar a ruedas de 110 mm hará que los tobillos te tiemblen hacia dentro por la altura extra. Convierte solo botas rígidas (hardboot)."
+      }
+    },
+    {
+      "id": "cuanto-cuesta-la-conversion",
+      "heading": "Paso 2: El presupuesto real de convertir frente a comprar patines nuevos",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente piensa que convertir a triskate es solo comprar una guía barata, pero hay que sumar todos los componentes que no puedes reutilizar (o que conviene renovar). Una guía de aluminio decente de 3×110 mm cuesta entre 60 y 100 euros. A eso debes añadir 6 ruedas de 110 mm de calidad (entre 55 y 85 euros), ya que las ruedas de 80 mm actuales no sirven.",
+        "Además necesitarás 12 rodamientos 608 y 6 separadores de 8 mm (puedes reutilizar los de tus 4×80 mm actuales si están sanos, guardando 4 rodamientos de repuesto), o sumar otros 25–30 euros si quieres tener ambos juegos listos para intercambiar rápido."
+      ],
+      "bullets": [
+        "Guía 3×110 mm aluminio: 60–100 €/USD.",
+        "Pack 6 ruedas 110 mm (85A–88A): 55–85 €/USD.",
+        "Rodamientos + separadores (opcional si reutilizas): 25–35 €/USD.",
+        "Coste total del kit: entre 125 y 210 €/USD."
+      ]
+    },
+    {
+      "id": "que-cambia-al-pasar-a-3x110",
+      "heading": "Qué cambia al patinar cuando pasas de 4×80 mm a 3×110 mm",
+      "level": 2,
+      "paragraphs": [
+        "El primer día notarás que estás unos 2,5 a 3 centímetros más alto del suelo y que el patín acelera un poco más lento en los primeros tres pasos. Sin embargo, en cuanto coges ritmo, la inercia de las ruedas de 110 mm mantiene la velocidad con mucho menos esfuerzo y las grietas del asfalto dejan de frenarte.",
+        "Recuerda también que tu freno trasero de taco de 4×80 mm no servirá en la guía nueva de 3×110 mm; si aún dependes del taco para frenar, tendrás que comprar un freno universal específico para ruedas de 110 mm o practicar bien la frenada en T antes de hacer el cambio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner ruedas de 110 mm en mi guía actual de 4×80 mm quitando una rueda?",
+      "answer": "No. La altura de una guía de 4×80 mm está diseñada para un máximo de 80 mm (o 84 mm en algún modelo concreto). Las ruedas de 110 mm chocarían contra la suela de la bota y contra los tornillos de anclaje."
+    },
+    {
+      "question": "¿Se puede convertir un Oxelo MF500 de Decathlon a 3×110 mm?",
+      "answer": "Sí, el Oxelo MF500 tiene bota rígida y guía de aluminio desmontable con anclaje estándar de 165 mm, por lo que admite perfectamente una guía 3×110 mm de anclaje 165 mm (como las de Rollerblade, FR o Powerslide 165)."
+    },
+    {
+      "question": "¿Qué longitud de guía 3×110 mm es mejor para empezar: 243 mm o 255 mm?",
+      "answer": "Si buscas máxima agilidad en ciudad y tienes una talla de pie hasta la 42 EU, una guía corta de 243 mm resulta muy divertida y manejable. Si haces rutas largas de velocidad, pesas más de 80 kg o calzas un 43+ EU, una guía de 255 mm te dará un extra de estabilidad muy agradable."
+    },
+    {
+      "question": "¿Puedo volver a poner mi guía de 4×80 mm después de convertirlos?",
+      "answer": "Sí, el proceso es 100 % reversible en cinco minutos con una llave Allen de 4 mm, siempre que guardes los tornillos originales y tus dos guías completas."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

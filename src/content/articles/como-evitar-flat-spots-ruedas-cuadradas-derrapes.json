@@ -1,0 +1,197 @@
+{
+  "id": 214,
+  "slug": "como-evitar-flat-spots-ruedas-cuadradas-derrapes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-linea",
+  "title": "Cómo Evitar Flat-Spots (Ruedas Cuadradas) al Derrapar",
+  "metaDescription": "Por qué aparecen zonas planas que vibran al rodar tras frenar en T o hacer slides, cómo corregir el ángulo de entrada y qué compuestos resisten mejor.",
+  "primaryKeyword": "evitar flat spots ruedas cuadradas patines",
+  "secondaryKeywords": [
+    "evitar flat spots ruedas cuadradas patines amazon",
+    "evitar flat spots ruedas cuadradas patines espana",
+    "evitar flat spots ruedas cuadradas patines opiniones",
+    "undercover team 80mm 86a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre evitar flat spots ruedas cuadradas patines.",
+  "amazonBrandsModels": [
+    "Undercover Team 80mm 86A",
+    "Powerslide Spinner 80mm 88A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "72–90 mm",
+    "durometer": "85A–88A SHR / UHR",
+    "skateType": "Patines en línea freeskate y derrapes (slides)",
+    "bearingStandard": "608 (8 mm)",
+    "idealSurface": "Asfalto liso, cemento pulido y pistas exteriores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los flat-spots (zonas planas que hacen vibrar la rueda como si fuera cuadrada) aparecen cuando una rueda se bloquea por completo durante una frenada en T o un derrape, lijando un único punto del uretano por fricción térmica. Para evitarlos, reduce el ángulo del patín respecto al suelo para que las ruedas sigan girando levemente mientras deslizan, reparte la presión entre las cuatro ruedas y usa uretano duro de alto rebote (86A–88A).",
+  "comparisonTable": {
+    "caption": "Causas principales de flat-spots y cómo corregirlas en tu técnica y material",
+    "headers": [
+      "Error habitual",
+      "Qué ocurre en la rueda",
+      "Corrección técnica",
+      "Material recomendado"
+    ],
+    "rows": [
+      [
+        "Frenada en T con patín muy vertical (90°)",
+        "La rueda no gira y lija una sola cara plana",
+        "Inclinar el tobillo para que la rueda ruede en diagonal",
+        "Subir de 80A–82A a 85A–88A"
+      ],
+      [
+        "Cargar todo el peso en 1 sola rueda en el slide",
+        "Sobrecalentamiento puntual y arranque de goma",
+        "Repartir presión uniforme en las 4 ruedas (powerslide)",
+        "Uretano UHR/SHR (ej. Undercover 86A)"
+      ],
+      [
+        "Derrapar en asfalto muy rugoso o caliente",
+        "Abrasión extrema en milisegundos",
+        "Practicar slides en cemento liso o asfalto fino",
+        "88A en exteriores agresivos"
+      ],
+      [
+        "No rotar las ruedas tras sesiones de slides",
+        "Se acentúa el plano existente en la misma posición",
+        "Rotación cruzada frecuente cada 2–3 sesiones",
+        "Llave Allen 4 mm / Skate Tool"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Undercover Team 80mm 86A",
+      "badge": "Máxima Resistencia a Flat-Spots",
+      "bestFor": "Patinadores de freeskate que practican powerslide, magic slide, soul slide y frenadas urbanas intensas.",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "86A UHR (Ultra High Rebound)",
+      "discipline": "Freeskate / Slides / Urbano",
+      "priceRange": "55–75 €/$ (pack 4 u 8)",
+      "keySpecs": [
+        "Poliuretano UHR de altísima cohesión térmica frente a derrapes",
+        "Dureza 86A equilibrada: suelta con control y agarra al salir del slide",
+        "Perfil diseñado para transición suave del canto al derrape",
+        "Núcleo sólido compatible con rodamientos 608"
+      ],
+      "pros": [
+        "Resiste derrapes largos sin derretirse ni formar caras planas fácilmente",
+        "Desgaste muy lento y predecible",
+        "Excelente velocidad de rodadura en ciudad"
+      ],
+      "cons": [
+        "Más cara que las ruedas estándar de 85A",
+        "Sensación firme en adoquines o losetas muy rugosas"
+      ],
+      "analysis": "Si practicas derrapes con frecuencia, la diferencia entre una rueda básica y una Undercover Team 80mm 86A es abismal. Mientras las ruedas económicas se recalientan en un solo magic slide y desarrollan un flat-spot ruidoso al instante, el compuesto UHR de Undercover disipa mejor la fricción y se desgasta de forma limpia y progresiva. Es la rueda de referencia en escuelas de freeskate y slalom/slides por su fiabilidad.",
+      "queryES": "Undercover Team 80mm 86A ruedas",
+      "queryUS": "Undercover Team 80mm 86A inline wheels"
+    },
+    {
+      "name": "Powerslide Spinner 80mm 88A",
+      "badge": "Alternativa Económica 88A",
+      "bestFor": "Patinadores que frenan mucho en T o derrapan en asfalto abrasivo y buscan dureza alta a buen precio.",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "88A",
+      "discipline": "Freeskate / Urbano",
+      "priceRange": "35–55 €/$ (pack 4 u 8)",
+      "keySpecs": [
+        "Durómetro 88A que reduce la fricción de entrada al derrape",
+        "Núcleo reforzado resistente a impactos laterales",
+        "Buena disponibilidad en packs de 4 unidades",
+        "Estándar universal 608"
+      ],
+      "pros": [
+        "Al ser más dura (88A), suelta el agarre antes con menos esfuerzo",
+        "Gran resistencia al desgaste por abrasión",
+        "Precio contenido para sesiones de práctica intensiva"
+      ],
+      "cons": [
+        "Menor rebote y agarre fino en curvas que las Undercover UHR",
+        "Algo seca en pavimento muy irregular"
+      ],
+      "analysis": "Para quienes están aprendiendo sus primeros powerslides o frenan constantemente en T en ciudad con cuestas, las Powerslide Spinner 80mm 88A ofrecen una solución muy práctica. Su dureza 88A permite romper la tracción con menos fuerza de piernas y evita que la goma se muerda contra el asfalto y se quede cuadrada en el primer intento fallido.",
+      "queryES": "Powerslide Spinner 80mm 88A ruedas",
+      "queryUS": "Powerslide Spinner 80mm 88A inline wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-forma-un-flat-spot",
+      "heading": "Qué es un flat-spot y por qué aparece en segundos",
+      "level": 2,
+      "paragraphs": [
+        "Un flat-spot es literalmente una muesca plana en la circunferencia de la rueda. Ocurre cuando colocas el patín completamente perpendicular al sentido de la marcha y dejas de rodar: en ese instante, las ruedas se bloquean y todo el rozamiento contra el asfalto se concentra en un único punto de contacto de apenas unos milímetros.",
+        "La fricción dispara la temperatura del poliuretano en ese punto, ablandándolo y arrancándolo capa a capa como si pasaras una goma de borrar sobre papel de lija. Basta un único derrape largo con la rueda bloqueada a 90 grados para arruinar una rueda nueva y empezar a escuchar ese molesto 'tac-tac-tac' cada vez que das una vuelta."
+      ]
+    },
+    {
+      "id": "tecnica-angulo-de-entrada-y-frenada-en-t",
+      "heading": "Técnica anti-flat-spots: el ángulo de entrada y el giro residual",
+      "level": 2,
+      "paragraphs": [
+        "El secreto para derrapar sin cuadrar las ruedas está en mantener un mínimo movimiento de rotación mientras deslizan lateralmente. Al frenar en T, si apoyas el patín trasero muy erguido (cerca de los 90 grados respecto al suelo), las ruedas se clavan y dejan de girar. En cambio, si inclinas el tobillo del pie trasero tumbando las ruedas hacia el interior, la goma desliza de canto y suele seguir girando suavemente sobre su eje, repartiendo el desgaste por todo el perímetro.",
+        "Lo mismo se aplica a los slides avanzados como el powerslide, el soul slide o el magic slide: entra con el cuerpo bien flexionado (centro de gravedad bajo) y aplica el derrape con un ángulo agresivo respecto al suelo (patín muy tumbado, casi rozando la bota) en lugar de frenar con el patín plano y bloqueado."
+      ],
+      "callout": {
+        "label": "Consejo de Práctica",
+        "text": "Si estás aprendiendo a hacer slides, practica primero sobre cemento pulido o pistas deportivas lisas (y nunca en asfalto de grano grueso recién echado). El asfalto rugoso multiplica por cinco la probabilidad de crear flat-spots mientras depuras tu ángulo."
+      }
+    },
+    {
+      "id": "eleccion-de-dureza-y-compuesto",
+      "heading": "Qué dureza y uretano elegir si derrapas con frecuencia",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas blandas de iniciación (78A–82A) están diseñadas para agarrarse al suelo, no para deslizar. Si intentas hacer slides con ruedas de 80A, la goma muerde el asfalto, se traba y se desgarra generando flat-spots inmediatos.",
+        "Para derrapar con seguridad y durabilidad necesitas durezas de entre 85A y 88A (o incluso 90A si haces competición de slides en pista lisa), combinadas con poliuretano de alta densidad y buen rebote (SHR/UHR) como el de Undercover, Matter o Rollerblade Hydrogen. Además, evita las ruedas de perfil muy plano y busca perfiles redondos o bullet que permitan tumbar el canto con suavidad."
+      ],
+      "bullets": [
+        "Reparte el peso entre las 4 ruedas al hacer powerslide en lugar de clavar solo el talón o la punta.",
+        "Alterna el pie de freno en T (izquierdo y derecho) para no castigar siempre las mismas 4 ruedas."
+      ]
+    },
+    {
+      "id": "se-puede-arreglar-una-rueda-cuadrada",
+      "heading": "¿Tiene arreglo una rueda que ya tiene un flat-spot?",
+      "level": 2,
+      "paragraphs": [
+        "Si el plano es muy pequeño (apenas perceptible al pasar el dedo), puedes intentar redondearlo poco a poco colocando esa rueda en la posición 2 o 3 y haciendo un par de rutas suaves sin derrapar, o rotándola con frecuencia. Con los kilómetros, el desgaste natural suaviza los bordes de la muesca.",
+        "Sin embargo, si el flat-spot es profundo y hace vibrar el patín de forma molesta, la rueda ha perdido su redondez para siempre (ya que al rodar tiende a pararse siempre en la cara plana y agrandarlo más). En ese caso, la única solución segura es sustituirla por una rueda de diámetro equivalente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La frenada en T siempre provoca flat-spots?",
+      "answer": "No, si la ejecutas correctamente. Para evitar flat-spots al frenar en T, no arrastres el pie de golpe con las ruedas rígidas; apoya primero de forma progresiva con el patín inclinado y un ligero ángulo abierto (en V abierta, no a 90° exactos) para que las ruedas sigan girando lentamente mientras friccionan."
+    },
+    {
+      "question": "¿Las ruedas más duras (88A–90A) nunca sufren flat-spots?",
+      "answer": "Son mucho más resistentes que las blandas, pero no son inmunes. Si bloqueas una rueda de 88A a alta velocidad sobre asfalto muy abrasivo y caliente, también puede lijarse una cara plana, aunque tardará bastante más en ocurrir que con una 82A."
+    },
+    {
+      "question": "¿Por qué las ruedas LED parecen cuadrarse más rápido si derrapo con ellas?",
+      "answer": "Primero, porque el uretano translúcido de las ruedas LED suele ser menos resistente a la fricción térmica que el uretano opaco SHR; y segundo, porque el espaciador magnético genera un ligero freno interno que facilita que la rueda deje de girar durante un slide."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-en-linea-calidad-precio",
+    "rollerblade-hydrogen-80mm-85a-analisis-opiniones",
+    "mejores-ruedas-80mm-85a-freeskate-urbano",
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior"
+  ]
+}

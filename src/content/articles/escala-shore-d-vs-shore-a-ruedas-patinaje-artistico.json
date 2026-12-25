@@ -1,0 +1,226 @@
+{
+  "id": 31,
+  "slug": "escala-shore-d-vs-shore-a-ruedas-patinaje-artistico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-quad",
+  "title": "Escala Shore D vs Shore A en Patinaje Artístico (47D–60D)",
+  "metaDescription": "Tabla de equivalencia aproximada entre la escala Shore D usada por Roll-Line y la escala Shore A tradicional para acertar según la pista de madera, cemento o terrazo.",
+  "primaryKeyword": "escala shore d vs shore a ruedas patinaje artistico",
+  "secondaryKeywords": [
+    "escala shore d vs shore a ruedas patinaje artistico amazon",
+    "escala shore d vs shore a ruedas patinaje artistico espana",
+    "escala shore d vs shore a ruedas patinaje artistico opiniones",
+    "roll-line giotto 57mm"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre escala shore d vs shore a ruedas patinaje artistico.",
+  "amazonBrandsModels": [
+    "Roll-Line Giotto 57mm",
+    "Roll-Line Magnum 57mm"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "55 mm / 57 mm",
+    "durometer": "47D a 60D (equivalente 92A–101A+)",
+    "skateType": "Patinaje artístico sobre ruedas",
+    "bearingStandard": "608 o 627 según eje",
+    "idealSurface": "Madera barnizada, terrazo y cemento"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1192,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La escala Shore D mide materiales termoplásticos y uretanos rígidos donde la escala Shore A se queda corta por encima de 90A. En patinaje artístico (como en las ruedas Roll-Line Giotto o Magnum), las durezas van de 47D (aprox. 92A, máximo agarre para pistas muy resbaladizas) a 60D (aprox. 101A+, máximo deslizamiento para pistas muy adherentes o cemento áspero).",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencia aproximada Shore D (Roll-Line) vs Shore A y pista recomendada",
+    "headers": [
+      "Dureza Shore D",
+      "Equivalencia aprox. Shore A",
+      "Nivel de agarre",
+      "Tipo de pista recomendada",
+      "Uso típico"
+    ],
+    "rows": [
+      [
+        "47D",
+        "~91A – 92A",
+        "Muy alto (blanda en artístico)",
+        "Terrazo muy pulido o madera resbaladiza",
+        "Agarre máximo en pistas con poco grip"
+      ],
+      [
+        "49D",
+        "~93A – 94A",
+        "Alto",
+        "Parquet barnizado o sintético liso",
+        "Equilibrio seguro para iniciación/medio"
+      ],
+      [
+        "53D",
+        "~95A – 96A",
+        "Medio (Estándar)",
+        "Cemento pulido o madera con buen agarre",
+        "La dureza más polivalente de club"
+      ],
+      [
+        "57D",
+        "~98A – 99A",
+        "Bajo-medio (desliza bien)",
+        "Cemento fino o pista con resina/polvo",
+        "Giros rápidos, piruetas y saltos"
+      ],
+      [
+        "60D",
+        "~101A+",
+        "Mínimo agarre (muy dura)",
+        "Cemento rugoso exterior o pista pegajosa",
+        "Máxima velocidad y facilidad en piruetas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roll-Line Giotto 57mm",
+      "badge": "Estándar Competición",
+      "bestFor": "Patinadores artísticos de club y competición en libre, figuras o danza",
+      "diameterOrSize": "57 mm (banda estrecha)",
+      "durometerOrSpec": "47D / 49D / 53D / 57D / 60D",
+      "discipline": "Patinaje Artístico Quad",
+      "priceRange": "55–75 €/$ (pack 8)",
+      "keySpecs": [
+        "Fabricadas en termoplástico inyectado de alta precisión",
+        "Disponibles en cinco durezas exactas de 47D a 60D",
+        "Perfil de rodadura de 57 mm diseñado para respuesta rápida en saltos"
+      ],
+      "pros": [
+        "Escalonado de durezas muy preciso para adaptar el patín a cada pabellón",
+        "Excelente conservación de la velocidad y fluidez en piruetas"
+      ],
+      "cons": [
+        "No sirven para calle ni asfalto; vibran muchísimo fuera de pista"
+      ],
+      "analysis": "Las Roll-Line Giotto de 57 mm son el modelo de referencia mundial para entender la escala Shore D. Su compuesto termoplástico rígido no se deforma bajo presión lateral como el uretano blando, permitiendo ejecutar piruetas limpias y recepciones de saltos estables. Gracias a su gama completa desde 47D hasta 60D, muchos patinadores combinan dos durezas en el mismo patín para ajustar el agarre milimétricamente.",
+      "queryES": "Roll-Line Giotto 57mm ruedas",
+      "queryUS": "Roll-Line Giotto 57mm artistic wheels"
+    },
+    {
+      "name": "Roll-Line Magnum 57mm",
+      "badge": "Mejor Iniciación Artístico",
+      "bestFor": "Escuelas de patinaje artístico y patinadores en progresión en pista de cemento o parquet",
+      "diameterOrSize": "57 mm",
+      "durometerOrSpec": "49D / 53D / 57D / 60D",
+      "discipline": "Artístico Escuela / Club",
+      "priceRange": "40–55 €/$ (pack 8)",
+      "keySpecs": [
+        "Compuesto termoplástico monoinyectado de gran durabilidad",
+        "Durezas codificadas por color (49D a 60D)",
+        "Precio más accesible que la serie Giotto o Boxer"
+      ],
+      "pros": [
+        "Muy resistentes al desgaste en pistas de cemento de polideportivo",
+        "Excelente relación calidad-precio para entrenar varias veces por semana"
+      ],
+      "cons": [
+        "Menor variedad de perfiles que las gamas de élite"
+      ],
+      "analysis": "Las Roll-Line Magnum de 57 mm permiten acceder a la precisión de la escala Shore D por un precio contenido. Son la elección habitual en escuelas españolas y latinoamericanas donde se entrena sobre pistas de cemento pulido o terrazo, ofreciendo un rodar limpio y duradero.",
+      "queryES": "Roll-Line Magnum 57mm ruedas",
+      "queryUS": "Roll-Line Magnum 57mm roller skate wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existe-shore-d",
+      "heading": "Por qué el patinaje artístico usa Shore D en lugar de Shore A",
+      "level": 2,
+      "paragraphs": [
+        "La escala Shore A pierde precisión cuando el material supera los 90–95 puntos: dos ruedas distintas pueden marcar 98A y comportarse de forma muy diferente en pista porque la aguja del durómetro apenas penetra la superficie.",
+        "Para resolverlo, la industria de plásticos duros utiliza la escala Shore D, que emplea un penetrador más afilado y un muelle más fuerte. Así, marcas italianas como Roll-Line o Komplex pueden diferenciar con exactitud milimétrica entre una 47D, una 49D y una 53D."
+      ],
+      "bullets": [
+        "Shore A: ideal para gomas blandas y medias (74A a 90A).",
+        "Shore D: ideal para termoplásticos y uretanos muy duros (45D a 65D)."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "La equivalencia entre Shore D y Shore A nunca es matemática exacta porque depende de la elasticidad del compuesto, pero sirve como guía fiable: 47D equivale aproximadamente a 92A, 53D a 95–96A y 60D supera el 101A."
+      }
+    },
+    {
+      "id": "como-elegir-dureza-segun-pista",
+      "heading": "Cómo acertar tu dureza entre 47D y 60D según el suelo de tu pista",
+      "level": 2,
+      "paragraphs": [
+        "La regla en patinaje artístico es inversa a lo que mucha gente cree al principio: cuanto más resbaladiza sea la pista, más blanda debe ser la rueda (número D más bajo, como 47D o 49D) para generar agarre.",
+        "Por el contrario, si entrenas en una pista de cemento áspero o un parquet recién tratado con mucha adherencia, necesitarás ruedas más duras (57D o 60D) para que el patín no se quede clavado al intentar girar una pirueta."
+      ],
+      "bullets": [
+        "Terrazo muy brillante o madera sucia/resbaladiza -> 47D o 49D.",
+        "Pista polideportiva estándar (cemento pulido o sintético) -> 53D.",
+        "Cemento con grano fino o pista muy adherente -> 57D o 60D."
+      ],
+      "callout": null
+    },
+    {
+      "id": "combinar-durezas-en-patin-artistico",
+      "heading": "El montaje mixto: combinar 4 ruedas de distinta dureza por patín",
+      "level": 2,
+      "paragraphs": [
+        "En patinaje artístico de club es rarísimo llevar las ocho ruedas idénticas si compites en pistas variadas. El truco más extendido es montar cuatro ruedas más blandas en los cantos internos (para tener tracción segura al empujar y clavar saltos) y cuatro más duras en los cantos externos.",
+        "Otra combinación clásica consiste en poner las dos ruedas más blandas en diagonal (delantera interna y trasera externa) para facilitar el giro de las piruetas manteniendo agarre en las entradas."
+      ],
+      "bullets": [
+        "Ejemplo clásico en pista media: 4 ruedas 49D + 4 ruedas 53D.",
+        "Ejemplo en pista adherente: 4 ruedas 53D + 4 ruedas 57D."
+      ],
+      "callout": null
+    },
+    {
+      "id": "rodamientos-608-vs-627-en-ruedas-roll-line",
+      "heading": "Atención al diámetro del eje: 8 mm (608) vs 7 mm (627)",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas Roll-Line Giotto o Magnum tienen el mismo diámetro exterior para alojar el rodamiento (22 mm), por lo que sirven tanto para planchas estándar de 8 mm como para planchas profesionales de artístico con ejes de 7 mm.",
+        "Lo único que cambia es el rodamiento que metas dentro: necesitarás rodamientos 608 si tu eje es de 8 mm, o rodamientos 627 si tu plancha profesional (como muchas Roll-Line Variant, Mistral o Matrix) lleva ejes de 7 mm."
+      ],
+      "bullets": [
+        "Mide el grosor de tu eje antes de pedir rodamientos nuevos.",
+        "En patines recreativos y de iniciación casi siempre es de 8 mm (608)."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué dureza Roll-Line comprar si es tu primer juego Shore D",
+    "paragraphs": [
+      "Si entrenas en un pabellón polideportivo estándar de cemento pulido o terrazo y aún no conoces bien tus preferencias, 53D (en Roll-Line Magnum o Giotto) es el punto de partida más equilibrado y seguro. Si notas que en tu pista todo el mundo patina con cuidado porque resbala mucho, baja directamente a 49D o 47D.",
+      "Recuerda también que estas ruedas termoplásticas de 47D a 60D están diseñadas exclusivamente para pistas lisas cubiertas o pistas exteriores de cemento fino muy limpias. Si intentas usarlas en asfalto de calle normal se desgastarán de forma irregular y te transmitirán una vibración muy incómoda."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la equivalencia aproximada de 53D en Shore A?",
+      "answer": "Una rueda 53D equivale aproximadamente a una 95A–96A en la escala Shore A tradicional. Ofrece un equilibrio muy polivalente entre agarre en curvas y deslizamiento limpio en giros sobre pistas de cemento pulido o madera."
+    },
+    {
+      "question": "¿Puedo usar ruedas Roll-Line Giotto de 57D para patinar por la calle?",
+      "answer": "No es recomendable. Las ruedas Shore D están pensadas para pistas lisas; en asfalto de calle vibran muchísimo, resbalan con cualquier humedad y se tropiezan con gravilla pequeña. Para calle necesitas ruedas Shore A blandas como unas 78A."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Roll-Line Magnum y Roll-Line Giotto?",
+      "answer": "Las Magnum son más económicas y están orientadas a iniciación y entrenamiento diario en escuela, mientras que las Giotto ofrecen una banda de rodadura más precisa y mayor variedad de durezas (incluyendo 47D) para competición."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior",
+    "radar-energy-57-62-65-ruedas-quad-exterior-analisis",
+    "radar-energy-vs-atom-pulse-ruedas-quad-exterior",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": 158,
+  "slug": "ancho-estandar-rueda-patines-en-linea-24mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Ancho Estándar de Ruedas en Línea (24mm): Compatibilidad",
+  "metaDescription": "Por qué casi todas las ruedas inline miden exactamente 24 mm de ancho en el núcleo, qué excepciones existen en agresivo y por qué no sirven en quad.",
+  "primaryKeyword": "ancho estandar rueda patines en linea 24mm",
+  "secondaryKeywords": [
+    "ancho estandar rueda patines en linea 24mm amazon",
+    "ancho estandar rueda patines en linea 24mm espana",
+    "ancho estandar rueda patines en linea 24mm opiniones",
+    "rollerblade hydrogen 80mm 85a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre ancho estandar rueda patines en linea 24mm.",
+  "amazonBrandsModels": [
+    "Rollerblade Hydrogen 80mm 85A",
+    "Powerslide Wicked Separadores 8mm"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "Ancho estándar 24 mm (núcleo)",
+    "durometer": "Cualquier dureza inline (78A–92A)",
+    "skateType": "Patines en línea (fitness, freeskate, velocidad)",
+    "bearingStandard": "608 (7 mm × 2) + separador 10,2 mm",
+    "idealSurface": "Compatibilidad universal inline"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1233,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Casi todas las ruedas de patines en línea del mundo miden exactamente 24 mm de ancho en su núcleo central. Esa medida estándar no es casualidad: corresponde a la suma exacta de dos rodamientos 608 (7 mm cada uno) más un separador interno de 10 mm a 10,2 mm, lo que garantiza que la rueda encaje en cualquier guía inline moderna. Por el contrario, no sirven para patines quad porque las ruedas quad son mucho más anchas (30 a 40 mm) y tienen distinta geometría de eje.",
+  "comparisonTable": {
+    "caption": "Anatomía de los 24 mm estándar y comparación con ruedas de otras modalidades",
+    "headers": [
+      "Tipo de rueda",
+      "Ancho de núcleo",
+      "Separador interno",
+      "Compatibilidad",
+      "Notas clave"
+    ],
+    "rows": [
+      [
+        "Inline estándar (72 a 125 mm)",
+        "24 mm exactos",
+        "10,0–10,2 mm (para eje 8 mm)",
+        "Fitness, Freeskate, Triskate, Velocidad",
+        "Medida universal en todas las marcas"
+      ],
+      [
+        "Agresivo / Street (55–60 mm)",
+        "24 mm (núcleo) / perfil hasta 26 mm",
+        "10 mm estándar",
+        "Guías UFS de agresivo",
+        "Algunas guías estrechas rozan si el uretano es muy ancho"
+      ],
+      [
+        "Patines Quad (55–65 mm)",
+        "30 a 40 mm (ancho total)",
+        "Variable (10 mm o sin separador)",
+        "Solo ejes independientes de quad",
+        "Incompatible con guías en línea"
+      ],
+      [
+        "Patines infantiles muy antiguos",
+        "22 mm (raro hoy)",
+        "8 mm especial",
+        "Modelos de juguete descatalogados",
+        "Conviene medir antes de comprar recambio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Hydrogen 80mm 85A",
+      "badge": "Estándar Universal 24 mm",
+      "bestFor": "Sustituir ruedas en cualquier patín en línea 4×80 mm sin errores de ancho",
+      "diameterOrSize": "80 mm × 24 mm",
+      "durometerOrSpec": "85A SHR compatible con cualquier guía 243 mm",
+      "discipline": "Freeskate / Fitness / Urbano",
+      "priceRange": "65–75 €/$ (pack 8)",
+      "keySpecs": [
+        "Núcleo exacto de 24 mm de ancho",
+        "Alojamiento preciso para rodamientos 608",
+        "Compatible con ejes de 8 mm y 6 mm (usando separador adecuado)",
+        "Uretano de alto rebote fabricado en EE. UU."
+      ],
+      "pros": [
+        "Encaja sin roces en Rollerblade, FR, Powerslide, Oxelo, Fila y K2",
+        "Asiento firme del rodamiento que evita ruidos y vibraciones",
+        "Rendimiento excelente tanto en asfalto liso como urbano"
+      ],
+      "cons": [
+        "No incluye separadores en el paquete",
+        "Precio superior a ruedas básicas de fitness"
+      ],
+      "analysis": "Las Rollerblade Hydrogen 80×24 mm demuestran la ventaja del estándar universal de la industria: sin importar si tus patines son unos Oxelo MF500, unos Fila Legacy o unos FR Skates FR1, el ancho de 24 mm encaja al milímetro entre las paredes de la guía. Además, la precisión del moldeado de su núcleo hace que los rodamientos 608 entren firmes y alineados con el separador.",
+      "queryES": "Rollerblade Hydrogen 80mm 85A ruedas patines",
+      "queryUS": "Rollerblade Hydrogen 80mm 85A inline skate wheels"
+    },
+    {
+      "name": "Powerslide Wicked Separadores 8mm",
+      "badge": "Recambio Imprescindible",
+      "bestFor": "Garantizar que el conjunto rodamiento + separador sume exactamente 24 mm",
+      "diameterOrSize": "8 mm interior × 10,2 mm largo",
+      "durometerOrSpec": "Aluminio mecanizado CNC de precisión",
+      "discipline": "Freeskate / Triskate / Velocidad",
+      "priceRange": "8–14 €/$ (pack 8)",
+      "keySpecs": [
+        "Longitud calibrada de ~10,2 mm para alinear los dos rodamientos 608",
+        "Aluminio ligero que no se deforma al apretar el tornillo del eje",
+        "Evita que la rueda se frene al apretar fuerte en la guía",
+        "Compatible con ejes roscados de 8 mm"
+      ],
+      "pros": [
+        "Elimina el frenado mecánico por exceso de apriete en el eje",
+        "Reduce el ruido de rodamientos y alarga su vida útil",
+        "Mejora la estabilidad lateral en curvas rápidas"
+      ],
+      "cons": [
+        "No sirven para patines antiguos con tornillos finos de 6 mm (necesitan separador con cuello)",
+        "Fácil perder alguno al desmontar ruedas si no tienes cuidado"
+      ],
+      "analysis": "De nada sirve que la rueda mida 24 mm si falta el separador interno o está aplastado. Los separadores de aluminio calibrados como los Wicked mantienen exactamente la distancia entre ambos rodamientos 608 para que, al apretar el eje contra las paredes de la guía, la presión se transmita por un bloque rígido sólido y la rueda gire completamente libre.",
+      "queryES": "separadores rodamientos patines 8mm aluminio",
+      "queryUS": "inline skate bearing spacers 8mm aluminum"
+    }
+  ],
+  "sections": [
+    {
+      "id": "matematicas-de-los-24mm",
+      "heading": "La matemática exacta detrás de los 24 milímetros",
+      "level": 2,
+      "paragraphs": [
+        "La industria del patinaje en línea estandarizó los 24 mm hace décadas por pura suma mecánica. Cada rodamiento estándar 608 mide exactamente 7 milímetros de grosor. Como toda rueda lleva dos rodamientos (uno a cada lado), entre ambos suman 14 milímetros.",
+        "En medio de los dos rodamientos se coloca un separador metálico (spacer) que mide entre 10 y 10,2 milímetros. Si sumas 7 + 10 + 7 obtienes exactamente 24 milímetros. Esa medida coincide con la distancia interior entre los resaltes de la guía donde se atornilla el eje."
+      ]
+    },
+    {
+      "id": "excepciones-en-agresivo-y-fitness",
+      "heading": "Excepciones reales: cuándo una rueda puede rozar aunque el núcleo mida 24 mm",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el núcleo central donde van los rodamientos mida 24 mm, algunas ruedas de patinaje agresivo o de hockey tienen un perfil de uretano muy cuadrado o ancho (25 a 26 mm) pensado para aportar más goma al deslizar. En guías de agresivo estrechas o antiguas, ese milímetro extra de goma puede llegar a rozar si los tornillos o separadores ceden.",
+        "También existe una trampa habitual en patines infantiles muy baratos de supermercado o modelos de hace veinte años con ejes de 6 mm: algunos llevan ruedas de 22 mm de ancho en lugar de 24 mm. Si dudas con un patín muy antiguo o de juguete, mide el ancho del hueco de la guía con una regla antes de pedir ruedas nuevas."
+      ],
+      "bullets": [
+        "Ruedas de 72, 76, 80, 84, 90, 100, 110 y 125 mm: todas comparten el ancho de núcleo de 24 mm.",
+        "Puedes montar ruedas de cualquier marca (Rollerblade, Powerslide, FR, Undercover) en cualquier guía inline moderna si respetas el diámetro máximo.",
+        "Las ruedas de patinete scooter suelen medir también 24 mm de ancho (en 100–120 mm), pero sus perfiles y núcleos metálicos están pensados para saltos verticales y no para el empuje lateral del patinaje."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si alguna vez montas ruedas nuevas de 24 mm y al apretar el eje la rueda queda frenada, no aflojes el tornillo para que gire (se soltará patinando). Revisa que el separador interno esté bien puesto y que los dos rodamientos hayan entrado hasta el fondo de su alojamiento."
+      }
+    },
+    {
+      "id": "por-que-no-sirven-en-quad",
+      "heading": "Por qué no puedes usar ruedas en línea en patines quad (ni viceversa)",
+      "level": 2,
+      "paragraphs": [
+        "A veces surge la duda de si se pueden poner ruedas de patín en línea de 24 mm en unos patines de 4 ruedas (quad) porque usan los mismos rodamientos 608. Técnicamente podrías meterla en el eje, pero es una muy mala idea: la rueda de 24 mm dejaría un tramo enorme de eje metálico sobrante sin cubrir antes de llegar a la tuerca, y su perfil afilado carece de la estabilidad lateral que necesita una plancha quad.",
+        "Al revés es directamente imposible: una rueda quad de 32 a 40 mm de ancho no entra físicamente dentro de una guía en línea diseñada para 24 mm."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las ruedas de 80 mm, 90 mm y 110 mm tienen el mismo ancho de 24 mm?",
+      "answer": "Sí. Aunque aumente el diámetro exterior (de 80 a 110 o 125 mm), el ancho del núcleo central donde se alojan los rodamientos se mantiene siempre en 24 mm estándar."
+    },
+    {
+      "question": "¿Qué medida de ancho de rueda llevan los patines Oxelo o Rollerblade?",
+      "answer": "Todos los patines en línea adultos y juveniles modernos de Oxelo (Decathlon), Rollerblade, Powerslide, FR Skates, Fila y K2 utilizan el estándar universal de 24 mm de ancho de rueda."
+    },
+    {
+      "question": "¿Influye el ancho de 24 mm si mis ejes son de 6 mm en lugar de 8 mm?",
+      "answer": "El ancho de la rueda sigue siendo exactamente 24 mm. Lo único que cambia cuando tienes ejes finos de 6 mm (típicos de patines fitness antiguos o infantiles) es que debes usar separadores especiales con cuello reductor de 8 mm a 6 mm."
+    },
+    {
+      "question": "¿Puedo poner ruedas de patinete scooter de 110 mm en mis patines triskate?",
+      "answer": "Aunque el núcleo mida 24 mm y encaje, no es recomendable. Las ruedas de scooter suelen tener perfiles muy planos y núcleos de aluminio pesados pensados para impactos verticales, lo que hace el patinaje torpe en los giros y peligroso al inclinar el tobillo."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

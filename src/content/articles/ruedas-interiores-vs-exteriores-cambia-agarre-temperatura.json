@@ -1,0 +1,179 @@
+{
+  "id": 168,
+  "slug": "ruedas-interiores-vs-exteriores-cambia-agarre-temperatura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Cómo Afectan el Calor y el Frío al Agarre de tus Ruedas",
+  "metaDescription": "El uretano se ablanda en asfalto a 40 °C en verano y se endurece en invierno: cómo ajustar la dureza según tu clima para evitar desgaste prematuro.",
+  "primaryKeyword": "como afecta temperatura calor frio ruedas patines",
+  "secondaryKeywords": [
+    "como afecta temperatura calor frio ruedas patines amazon",
+    "como afecta temperatura calor frio ruedas patines espana",
+    "como afecta temperatura calor frio ruedas patines opiniones",
+    "rollerblade hydrogen 80mm 85a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como afecta temperatura calor frio ruedas patines.",
+  "amazonBrandsModels": [
+    "Rollerblade Hydrogen 80mm 85A",
+    "Radar Energy 62mm 78A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "57–110 mm",
+    "durometer": "78A–88A (variación térmica)",
+    "skateType": "Patines en línea y quad",
+    "bearingStandard": "608 estándar",
+    "idealSurface": "Asfalto caliente en verano / frío en invierno"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 991,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura modifica directamente el comportamiento del poliuretano: con el calor extremo del verano (asfalto a 40–50 °C) las ruedas se ablandan entre 2 y 4 puntos Shore A, aumentando el agarre pero también el desgaste y el rozamiento. En invierno, por debajo de 8–10 °C, el uretano se vuelve más rígido, pierde rebote y resbala con mayor facilidad en cemento liso o asfalto húmedo.",
+  "comparisonTable": {
+    "caption": "Comportamiento del uretano según la temperatura del pavimento",
+    "headers": [
+      "Clima / Temperatura Suelo",
+      "Efecto en el Uretano",
+      "Sensación al Patinar",
+      "Ajuste Recomendado"
+    ],
+    "rows": [
+      [
+        "Frío (< 8 °C)",
+        "Se endurece y pierde elasticidad",
+        "Menor agarre, más vibración y tacto seco",
+        "Bajar a 82A–85A en línea o 78A en quad"
+      ],
+      [
+        "Templado (12–25 °C)",
+        "Comportamiento nominal de fábrica",
+        "Equilibrio óptimo entre rebote, agarre y duración",
+        "Dureza estándar según disciplina"
+      ],
+      [
+        "Calor intenso (> 35 °C suelo)",
+        "Se ablanda y deforma bajo carga",
+        "Mayor agarre, sensación pesada y desgaste rápido",
+        "Subir a 85A–88A SHR en línea o 82A–85A en quad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Hydrogen 80mm 85A",
+      "badge": "Estabilidad Térmica en Línea",
+      "bestFor": "Patinadores urbanos que entrenan todo el año y buscan un uretano estable frente a cambios de temperatura",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "85A Premium Formula",
+      "discipline": "Freeskate y urbano",
+      "priceRange": "55–70 €/$ (pack de 8)",
+      "keySpecs": [
+        "Uretano de alta densidad con mínima pérdida de rebote",
+        "Dureza 85A que no se vuelve chiclosa en verano",
+        "Buena mordida en frío gracias a su fórmula americana",
+        "Núcleo rígido resistente a dilataciones"
+      ],
+      "pros": [
+        "Mantiene un desgaste uniforme incluso en asfalto muy caliente",
+        "Agarre predecible en mañanas frías de invierno",
+        "Excelente relación velocidad-durabilidad"
+      ],
+      "cons": [
+        "Precio superior al de ruedas básicas de serie"
+      ],
+      "analysis": "No todos los poliuretanos reaccionan igual ante el termómetro. Las ruedas económicas suelen perder mucha consistencia cuando el asfalto supera los 40 °C, deformándose y gastándose en pocas sesiones. Las Rollerblade Hydrogen 80mm 85A utilizan una fórmula de uretano curado en EE. UU. mucho más estable térmicamente: conservan su rebote en rutas de verano sin derretirse en las frenadas en T y mantienen suficiente elasticidad en invierno para no resbalar en pasos de cebra.",
+      "queryES": "Rollerblade Hydrogen 80mm 85A ruedas",
+      "queryUS": "Rollerblade Hydrogen 80mm 85A inline wheels"
+    },
+    {
+      "name": "Radar Energy 62mm 78A",
+      "badge": "Agarre en Invierno para Quad",
+      "bestFor": "Patinadores quad que salen a la calle en meses fríos y necesitan tracción fiable",
+      "diameterOrSize": "62 × 32 mm",
+      "durometerOrSpec": "78A uretano exterior",
+      "discipline": "Quad calle y ruta",
+      "priceRange": "38–48 €/$ (pack de 4)",
+      "keySpecs": [
+        "Compuesto 78A que conserva flexibilidad por debajo de 10 °C",
+        "Pisada de 32 mm ágil y ligera",
+        "Micro-hub rígido para respuesta precisa"
+      ],
+      "pros": [
+        "No se cristaliza ni resbala fácilmente en asfalto frío",
+        "Absorbe bien la rigidez extra del pavimento invernal"
+      ],
+      "cons": [
+        "En días de calor extremo en verano se siente más blanda y se gasta antes"
+      ],
+      "analysis": "Cuando bajan las temperaturas, las ruedas quad híbridas de 84A–85A pueden volverse sorprendentemente resbaladizas sobre cemento frío. En esas condiciones, las Radar Energy 62mm 78A siguen ofreciendo una goma suficientemente elástica como para morder el pavimento y darte confianza al girar o frenar.",
+      "queryES": "Radar Energy 62mm 78A ruedas quad",
+      "queryUS": "Radar Energy 62mm 78A outdoor wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambia-el-uretano-con-el-clima",
+      "heading": "La física del poliuretano: por qué una misma rueda cambia según el mes",
+      "level": 2,
+      "paragraphs": [
+        "El poliuretano con el que se fabrican las ruedas de patines es un elastómero termoplástico cuya elasticidad depende de la temperatura. La escala Shore A que marca el fabricante (por ejemplo 85A o 78A) se mide en laboratorio a temperatura ambiente estándar de unos 20–23 °C.",
+        "Cuando sales a patinar al sol en julio o agosto en ciudades de España o Latinoamérica, el asfalto negro puede alcanzar fácilmente entre 45 y 55 °C. Ese calor se transfiere directo a la banda de rodadura, ablandando la goma y haciendo que se hunda más bajo tu peso."
+      ],
+      "bullets": [
+        "En verano (> 30 °C ambiente): aumenta la deformación, el agarre en seco es altísimo pero el desgaste se acelera.",
+        "En invierno (< 10 °C ambiente): las cadenas del polímero se vuelven más rígidas y el rebote disminuye.",
+        "Las ruedas de uretano barato sufren cambios térmicos mucho más bruscos que las de gama alta (SHR)."
+      ]
+    },
+    {
+      "id": "como-ajustar-dureza-en-verano-e-invierno",
+      "heading": "Cómo ajustar tu elección de ruedas para verano e invierno",
+      "level": 2,
+      "paragraphs": [
+        "Si patinas en zonas muy calurosas durante el verano y haces frenadas en T o derrapes en línea, notarás que unas ruedas de 82A u 83A se consumen a ojos vista y dejan marcas negras en el suelo. Subir a 85A o incluso 88A en verano compensa ese reblandecimiento térmico y mantiene una rodadura rápida.",
+        "En invierno ocurre justo lo contrario: si sueles usar 88A en patines en línea o 85A híbridas en quad, notarás que el patín transmite más vibración y desliza más de la cuenta en losetas frías. Bajar a 84A–85A en línea o 78A en quad devuelve el control."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Nunca dejes los patines dentro del maletero del coche al sol en verano. Superar los 60 °C durante horas puede despegar el uretano del núcleo plástico (delaminación) o deformar las botas termomoldeables."
+      }
+    },
+    {
+      "id": "derrapes-calor-por-friccion-y-almacenamiento",
+      "heading": "Calor por fricción en derrapes y almacenamiento correcto",
+      "level": 2,
+      "paragraphs": [
+        "Además de la temperatura ambiente, la fricción intensa de una frenada en T larga en bajada o un derrape continuo calienta puntualmente el borde de la rueda. En verano, encadenar varios slides seguidos puede literalmente derretir la capa superficial del uretano.",
+        "Al guardar tus patines fuera de temporada, evita radiadores, ventanas con sol directo y trasteros húmedos o helados. Un lugar seco entre 15 y 25 °C preserva intactas las propiedades elásticas del uretano durante años."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis ruedas chirrían más en verano sobre suelo liso?",
+      "answer": "Al ablandarse con el calor, el uretano aumenta su fricción superficial contra el pavimento liso y vibra a alta frecuencia cuando giras o derrapas, produciendo ese chirrido característico. Es normal y no indica defecto de la rueda."
+    },
+    {
+      "question": "¿El frío puede agrietar unas ruedas de patines?",
+      "answer": "En temperaturas normales de invierno (0 a 10 °C) unas ruedas modernas de uretano no se agrietan al patinar, aunque sí se sienten más duras. El riesgo de fisura solo aparece en ruedas muy antiguas con plástico reseco o tras exposición prolongada bajo cero."
+    },
+    {
+      "question": "¿Cambia la presión o el agarre en pista cubierta según la estación?",
+      "answer": "En menor medida que en la calle, pero sí se nota: en polideportivos sin climatización, la madera o el cemento en invierno están más fríos y resbalan un poco más al inicio de la sesión hasta que las ruedas cogen algo de temperatura con el movimiento."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

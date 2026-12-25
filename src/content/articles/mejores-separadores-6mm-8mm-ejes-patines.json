@@ -1,0 +1,254 @@
+{
+  "id": 93,
+  "slug": "mejores-separadores-6mm-8mm-ejes-patines",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "rodamientos-frenos-herramientas",
+  "title": "Mejores Separadores (6mm vs 8mm) y Ejes de Recambio",
+  "metaDescription": "Por qué unos separadores de aluminio CNC de 8 mm o escalonados de 6 mm evitan que las ruedas se frenen al apretar el eje, y qué kits comprar en Amazon.",
+  "primaryKeyword": "separadores 6mm 8mm ejes patines",
+  "secondaryKeywords": [
+    "separadores 6mm 8mm ejes patines amazon",
+    "separadores 6mm 8mm ejes patines espana",
+    "separadores 6mm 8mm ejes patines opiniones",
+    "powerslide wicked separadores 8mm"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para comparar y comprar separadores 6mm 8mm ejes patines en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Powerslide Wicked Separadores 8mm",
+    "Rollerblade Separadores 8mm/6mm",
+    "Sonic Aluminium Spacers"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "Longitud estándar 10,2 mm (interior 8 mm o escalonado 6 mm)",
+    "durometer": "Aluminio CNC 6061/7075 o acero cromado",
+    "skateType": "Patines en línea y patines quad",
+    "bearingStandard": "608 (agujero 8 mm)",
+    "idealSurface": "Mantenimiento y optimización de rodadura"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "10 min de lectura",
+  "wordCount": 1920,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores separadores de patines evitan que los rodamientos se aplasten lateralmente cuando aprietas el tornillo del eje, manteniendo la rueda libre y silenciosa. Para patines freeskate y triskate con ejes de 8 mm destacan los Powerslide Wicked Aluminio 8mm y los Sonic Aluminium Spacers por su mecanizado preciso (10,2 mm); para patines fitness o infantiles con tornillos finos de 6 mm necesitas separadores escalonados como el kit Rollerblade 6mm.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores separadores de 8 mm y 6 mm para patines en Amazon",
+    "headers": [
+      "Producto",
+      "Diámetro de eje",
+      "Material",
+      "Formato",
+      "Compatibilidad principal",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Powerslide Wicked Separadores 8mm",
+        "8 mm (cilíndrico flotante)",
+        "Aluminio CNC",
+        "Pack de 8 o 16 uds.",
+        "Freeskate, triskate, agresivo y quad 8 mm",
+        "10–15 €/$"
+      ],
+      [
+        "Rollerblade Separadores 8mm / 6mm",
+        "8 mm o 6 mm (escalonado)",
+        "Aluminio / Acero",
+        "Pack de 8 uds. (+ ejes opcional)",
+        "Rollerblade Zetrablade, Macroblade, K2, Oxelo",
+        "12–18 €/$"
+      ],
+      [
+        "Sonic Aluminium Spacers 8mm",
+        "8 mm (mecanizado exacto)",
+        "Aluminio aeroespacial",
+        "Pack de 8 uds.",
+        "Ruedas de velocidad, fitness y freeskate 8 mm",
+        "12–16 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Powerslide Wicked Separadores 8mm",
+      "badge": "Mejor Calidad-Precio 8 mm",
+      "bestFor": "Patinadores urbanos, freeskate y triskate con ejes roscados de 8 mm",
+      "diameterOrSize": "8 mm interior × 10,2 mm largo",
+      "durometerOrSpec": "Aluminio CNC de alta precisión",
+      "discipline": "Freeskate / Triskate / Urbano",
+      "priceRange": "10–15 €/$",
+      "keySpecs": [
+        "Longitud calibrada con precisión CNC para encajar con los núcleos de rueda modernos",
+        "Aluminio ligero que no se oxida tras pisar humedad",
+        "Bordes completamente planos para apoyar limpio sobre la pista interior del rodamiento",
+        "Compatibles con cualquier rodamiento 608 y eje de 8 mm"
+      ],
+      "pros": [
+        "Permiten apretar los ejes firmemente sin frenar ni un segundo el giro de la rueda",
+        "Eliminan el ruido metálico de rodamientos presionados lateralmente",
+        "Muy ligeros y duraderos frente a separadores de plástico"
+      ],
+      "cons": [
+        "No sirven para ejes finos de 6 mm (patines fitness básicos o infantiles)",
+        "En algunas ruedas con núcleo algo más estrecho (10,0 mm) puede quedar un mínimo juego"
+      ],
+      "analysis": "Los separadores Powerslide Wicked de aluminio de 8 mm son el recambio básico que todo patinador de freeskate o triskate debería tener en su caja de herramientas. Muchos patines de gama media montan separadores estampados o de longitud irregular que, al apretar el tornillo del eje con fuerza para que no se suelte en saltos, comprimen las pistas internas de los rodamientos 608 y frenan la rueda. Con el mecanizado CNC de Wicked, ambos rodamientos apoyan en paralelo sobre un cilindro sólido: puedes apretar el eje con seguridad y la rueda sigue girando libre durante decenas de segundos.",
+      "queryES": "powerslide wicked separadores 8mm patines",
+      "queryUS": "powerslide wicked 8mm aluminum spacers"
+    },
+    {
+      "name": "Rollerblade Separadores 8mm/6mm",
+      "badge": "Solución para Ejes de 6 mm",
+      "bestFor": "Patines fitness e infantiles (K2, Zetrablade, Oxelo, Microblade) con tornillos finos de 6 mm",
+      "diameterOrSize": "6 mm escalonado (o kit 8 mm)",
+      "durometerOrSpec": "Aluminio / Acero mecanizado",
+      "discipline": "Fitness / Infantil / Recreativo",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Diseño escalonado (long sleeve) que adapta el agujero de 8 mm del rodamiento a ejes de 6 mm",
+        "Evita que el tornillo fino baile dentro de la rueda y genere holgura",
+        "Disponible en kits con tornillos de eje de recambio incluidos",
+        "Compatibles con ruedas estándar de 24 mm de ancho"
+      ],
+      "pros": [
+        "Indispensables si perdiste los separadores originales al tirar unas ruedas viejas",
+        "Compatibilidad directa con la mayoría de patines fitness e infantiles",
+        "Fácil montaje sin herramientas especiales"
+      ],
+      "cons": [
+        "Verifica bien en el título si estás comprando la versión de 6 mm o la de 8 mm",
+        "Los de acero pesan ligeramente más que los de aluminio"
+      ],
+      "analysis": "El kit de separadores Rollerblade es el salvavidas más buscado cuando alguien cambia por primera vez las ruedas de unos patines fitness o infantiles y descubre que las nuevas no traen el adaptador de 6 mm. Un separador de 6 mm tiene dos escalones en los extremos que entran dentro de los rodamientos 608, reduciendo el diámetro interior a 6 mm exactos. Sin ellos, montar ruedas nuevas en unos Zetrablade, K2 Kinetic o Oxelo Fit es imposible porque las ruedas bailan y golpean la guía. Comprar el kit oficial te garantiza tolerancias limpias y te ahorra tener que improvisar.",
+      "queryES": "rollerblade separadores 6mm 8mm ejes patines",
+      "queryUS": "rollerblade 6mm 8mm skate spacers axles"
+    },
+    {
+      "name": "Sonic Aluminium Spacers",
+      "badge": "Máxima Precisión de Rodadura",
+      "bestFor": "Rutas largas, velocidad y patinadores que buscan alinear perfectamente núcleos de 10,2 mm",
+      "diameterOrSize": "8 mm × 10,25 mm aprox.",
+      "durometerOrSpec": "Aluminio aeroespacial de alta tolerancia",
+      "discipline": "Rutas / Velocidad / Freeskate",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Tolerancia de corte muy estricta para evitar cualquier compresión lateral del rodamiento",
+        "Fabricados en aluminio anodizado resistente a la corrosión",
+        "Pack de 8 unidades exacto para un par completo de patines en línea de 4×4",
+        "Reduce el ruido de rodadura y prolonga la vida útil de rodamientos caros"
+      ],
+      "pros": [
+        "Acabado muy limpio sin rebabas en los extremos",
+        "Mejora perceptible en rodadura libre cuando aprietas fuerte los ejes",
+        "Ligerísimos para setups de ruedas grandes"
+      ],
+      "cons": [
+        "Solo válidos para ejes de 8 mm",
+        "Si usas un triskate (6 ruedas) te sobrarán dos unidades de recambio"
+      ],
+      "analysis": "Los Sonic Aluminium Spacers están pensados para quienes cuidan al detalle la eficiencia mecánica de su patín. Cuando usas rodamientos de gama alta (como Bones Swiss, ILQ-9 Pro o cerámicos) con ruedas de 90, 100 o 110 mm, un separador medio milímetro más corto de lo debido basta para generar fricción lateral y calentar el rodamiento en rutas largas. Sonic mecaniza sus separadores con caras perfectamente perpendiculares, logrando que el tornillo del eje, los rodamientos y el separador formen un bloque rígido mientras las bolas giran sin carga axial.",
+      "queryES": "sonic aluminium spacers 8mm separadores patines",
+      "queryUS": "sonic aluminum skate bearing spacers 8mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "para-que-sirven-los-separadores-de-patines",
+      "heading": "Por qué un separador barato o faltante frena tus ruedas al apretar el eje",
+      "level": 2,
+      "paragraphs": [
+        "Muchos patinadores piensan que el separador (spacer) es una pieza opcional que solo sirve para centrar el tornillo. En realidad, cumple una función mecánica crítica: soportar la fuerza de apriete del tornillo del eje. Un rodamiento 608 tiene un anillo exterior (que va encajado en la rueda) y un anillo interior (donde entra el eje).",
+        "Cuando aprietas el tornillo del eje contra la guía, estás empujando los anillos interiores de los dos rodamientos hacia el centro de la rueda. Si no hay un tubo metálico exactamente del mismo ancho que el escalón del núcleo de la rueda entre ambos rodamientos, los anillos interiores se hunden hacia dentro, aplastando las bolas de acero y frenando la rueda en seco."
+      ],
+      "bullets": [
+        "Sin separador: la rueda se bloquea al apretar el eje o queda peligrosa si dejas el tornillo flojo.",
+        "Con separador demasiado corto: la rueda gira lenta y los rodamientos se desgastan en pocas semanas.",
+        "Con separador CNC exacto: aprietas el eje con seguridad y la rueda gira completamente libre."
+      ],
+      "callout": {
+        "label": "Prueba de Taller",
+        "text": "Aprieta el tornillo del eje firmemente y haz girar la rueda con la mano. Si se frena antes de 3 o 4 segundos o notas un zumbido áspero, tu separador es demasiado corto o está deformado."
+      }
+    },
+    {
+      "id": "como-diferenciar-ejes-6mm-y-8mm",
+      "heading": "Cómo saber si tus patines llevan separadores de 6 mm o de 8 mm",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar separadores o ejes de recambio, saca una rueda de tu patín y observa el tornillo. Si el tornillo es grueso (8 mm, casi como el grosor del agujero del rodamiento) y se enrosca directamente en la pared opuesta de la guía (un solo tornillo de 8 mm) o lleva una tuerca ancha, necesitas separadores cilíndricos flotantes de 8 mm.",
+        "En cambio, si el tornillo que atraviesa la rueda es fino (6 mm, como un lápiz delgado) y normalmente consta de un tornillo largo más una camisa hembra que se atornilla por el otro lado, necesitas separadores escalonados de 6 mm. Este sistema de 6 mm es muy habitual en patines infantiles, patines de fitness básicos (Zetrablade, Oxelo Fit, K2 Kinetic) y guías de plástico o composite."
+      ],
+      "bullets": [
+        "Eje de 8 mm: típico de freeskate, triskate, agresivo y patines quad; usa separador cilíndrico simple de 8 mm.",
+        "Eje de 6 mm: típico de fitness económico e infantil; usa separador escalonado con labio de 6 mm.",
+        "Nunca montes un separador de 8 mm sobre un tornillo de 6 mm: la rueda bailará 2 mm dentro del eje."
+      ]
+    },
+    {
+      "id": "ejes-de-recambio-roscados-vs-dos-piezas",
+      "heading": "Ejes de recambio: cómo elegir el tornillo correcto si has pasado la cabeza Allen",
+      "level": 2,
+      "paragraphs": [
+        "Además de los separadores, es muy común necesitar ejes de recambio cuando se redondea la cabeza Allen de un tornillo por usar una llave desgastada. En patines de aluminio freeskate (como Rollerblade, Powerslide, FR o Seba), el eje suele ser de una sola pieza de 8 mm que se enrosca directamente en la rosca tallada en la guía.",
+        "Ten mucho cuidado al pedir ejes sueltos: aunque casi todos tienen diámetro de 8 mm, la longitud total (30 mm, 33 mm, 35 mm, 38 mm) y el paso de rosca (M7 o rosca específica según marca) varían entre fabricantes. Mide tu tornillo actual de punta a punta y comprueba si es rosca estándar de guía o eje de dos piezas de 6 mm."
+      ],
+      "bullets": [
+        "Mide siempre el largo total del eje actual en milímetros antes de pedir recambios.",
+        "El eje trasero donde va el freno de taco suele ser varios milímetros más largo que los demás.",
+        "Usa siempre una llave Allen de 4 mm en buen estado (nunca puntas redondeadas) para no pasar la cabeza."
+      ]
+    },
+    {
+      "id": "aluminio-vs-acero-y-mantenimiento",
+      "heading": "Aluminio frente a acero: cuál elegir y cuándo cambiar los separadores",
+      "level": 2,
+      "paragraphs": [
+        "Los separadores pueden estar fabricados en plástico (solo en patines muy baratos), acero o aluminio CNC. Los de plástico deben evitarse siempre porque se aplastan con el primer apriete y frenan el patín. Entre acero y aluminio, ambos cumplen perfectamente la función mecánica, aunque el aluminio CNC ofrece bordes más precisos, pesa la mitad y no se oxida.",
+        "Aunque los separadores duran años, conviene revisarlos cada vez que cambies de juego de ruedas. Si ves que los bordes del cilindro están marcados, abombados o tienen rebabas metálicas por haber patinado con rodamientos gripados, sustitúyelos para no estropear los rodamientos nuevos."
+      ],
+      "bullets": [
+        "Descarta separadores de plástico en cualquier patín de adulto.",
+        "Limpia los separadores con un trapo seco cada vez que limpies los rodamientos.",
+        "Lleva siempre 1 o 2 separadores y un eje de repuesto en tu mochila de rutas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: Qué revisar antes de pedir separadores o ejes",
+    "paragraphs": [
+      "El único error grave al comprar separadores es confundir la medida de 6 mm con la de 8 mm. Comprueba primero tus tornillos actuales: si son finos de dos piezas, pide separadores escalonados de 6 mm (como el kit Rollerblade); si son ejes gruesos de una pieza de 8 mm, elige separadores cilíndricos de aluminio CNC de 8 mm como los Powerslide Wicked o Sonic.",
+      "Verifica también cuántas unidades trae el paquete: para unos patines de 4 ruedas por pie necesitas 8 separadores (uno por rueda), mientras que para un triskate de 3×110 mm necesitas 6 unidades. Si además vas a pedir ejes de recambio, mide exactamente el largo del tornillo original y comprueba que coincide con tu modelo de guía."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos separadores lleva un par de patines?",
+      "answer": "Cada rueda lleva exactamente un separador colocado en el centro entre los dos rodamientos. Por lo tanto, unos patines de 4 ruedas por pie llevan 8 separadores en total, y unos triskate de 3 ruedas llevan 6 separadores."
+    },
+    {
+      "question": "¿Los patines de 4 ruedas (quad) también necesitan separadores?",
+      "answer": "En patines quad de eje 8 mm con tuerca autoblocante no es obligatorio usar separadores si ajustas la tuerca dejando un cuarto de vuelta de juego libre, aunque añadir separadores de aluminio de 8 mm permite apretar un poco más la tuerca sin frenar la rueda y mejora la alineación."
+    },
+    {
+      "question": "¿Qué pasa si pongo un separador de 8 mm de largo estándar (10,2 mm) en una rueda que suena rara?",
+      "answer": "Algunas ruedas muy económicas tienen ligeras variaciones en el ancho interno de su núcleo de plástico. Si el separador queda un pelo largo (sobresale décimas de milímetro), la rueda tendrá un mínimo juego lateral aunque aprietes el eje, pero girará libre; si queda corto, la rueda se frenará."
+    },
+    {
+      "question": "¿Puedo usar separadores de skate en patines en línea?",
+      "answer": "Sí, siempre que tus patines en línea tengan ejes de 8 mm y la longitud del separador sea la estándar de ~10,2 mm (0.40 pulgadas), que es la misma que utilizan los rodamientos 608 en monopatines."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodamientos-patines-abec-ilq-bones",
+    "mejores-herramientas-kits-limpieza-patines",
+    "bones-reds-rodamientos-patines-analisis-opiniones",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

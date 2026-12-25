@@ -1,0 +1,197 @@
+{
+  "id": 208,
+  "slug": "se-pueden-mezclar-ruedas-diferente-dureza-diametro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-linea",
+  "title": "¿Se Pueden Mezclar Ruedas de Distinta Dureza o Diámetro?",
+  "metaDescription": "Cuándo funciona combinar durezas (como en hockey o derrapes) o diámetros (rockering y Hi-Lo) y cuándo arruina tu estabilidad y postura.",
+  "primaryKeyword": "mezclar ruedas diferente dureza diametro patines",
+  "secondaryKeywords": [
+    "mezclar ruedas diferente dureza diametro patines amazon",
+    "mezclar ruedas diferente dureza diametro patines espana",
+    "mezclar ruedas diferente dureza diametro patines opiniones",
+    "hyper concrete +g 76mm/80mm"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre mezclar ruedas diferente dureza diametro patines.",
+  "amazonBrandsModels": [
+    "Hyper Concrete +G 76mm/80mm",
+    "Labeda Asphalt 76mm/80mm"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "72 / 76 / 80 mm (Hi-Lo o Rockering)",
+    "durometer": "74A–88A (combinaciones específicas)",
+    "skateType": "Patines en línea (freeskate, slalom, hockey) y quad",
+    "bearingStandard": "608 (eje 8 mm)",
+    "idealSurface": "Asfalto, pista cubierta y zonas de conos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1316,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, se pueden mezclar ruedas de distinta dureza o diámetro, pero siempre siguiendo un patrón simétrico entre ambos patines y con un objetivo técnico claro. Mezclar diámetros funciona en configuraciones de rockering (76-80-80-76 mm para slalom) o Hi-Lo en hockey (76-76-80-80 mm). Mezclar durezas es útil para combinar agarre y deslizamiento, pero combinar tamaños o durezas al azar arruinará tu equilibrio y postura.",
+  "comparisonTable": {
+    "caption": "Configuraciones válidas de mezcla de diámetros y durezas en patinaje",
+    "headers": [
+      "Configuración",
+      "Disposición (punta → talón)",
+      "Efecto en el patinaje",
+      "¿Cuándo usarla?"
+    ],
+    "rows": [
+      [
+        "Rockering clásico (Banana)",
+        "76 - 80 - 80 - 76 mm",
+        "Solo apoyan 2 ruedas a la vez; giro instantáneo",
+        "Slalom entre conos y baile urbano"
+      ],
+      [
+        "Rockering delantero (Front)",
+        "76 - 80 - 80 - 80 mm",
+        "Agilidad delante manteniendo estabilidad trasera",
+        "Freeskate técnico y transiciones"
+      ],
+      [
+        "Hi-Lo (requiere guía Hi-Lo)",
+        "76 - 76 - 80 - 80 mm",
+        "Inclina el cuerpo adelante para acelerar",
+        "Hockey línea (solo en chasis Hi-Lo)"
+      ],
+      [
+        "Mezcla de durezas (ej. 84A + 86A)",
+        "86A en puntas / 84A en centro (o viceversa)",
+        "Equilibra agarre en curva y resistencia al desgaste",
+        "Derrapes, pista mixta o aprovechar juegos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hyper Concrete +G 76mm/80mm",
+      "badge": "Estándar para Rockering 76-80-80-76",
+      "bestFor": "Patinadores de freeskate que quieren montar rockering clásico en guías planas de 243 mm.",
+      "diameterOrSize": "76 mm y 80 mm",
+      "durometerOrSpec": "84A",
+      "discipline": "Slalom / Freeskate urbano",
+      "priceRange": "55–70 €/$ (pack 4+4)",
+      "keySpecs": [
+        "Disponible en 76 mm y 80 mm con exactamente el mismo uretano 84A",
+        "Perfil redondo completo muy predecible al pivotar sobre ruedas centrales",
+        "Núcleo reforzado resistente a impactos",
+        "Estándar 608 universal"
+      ],
+      "pros": [
+        "Permite hacer rockering sin cambiar de marca ni de sensación de agarre",
+        "Transición muy suave al apoyar punta o talón en conos",
+        "Gran durabilidad en asfalto"
+      ],
+      "cons": [
+        "Al tener dos diámetros distintos no puedes rotar puntas con centro",
+        "Inestable a alta velocidad en bajadas"
+      ],
+      "analysis": "Cuando montas un rockering clásico (76-80-80-76 mm) en una guía plana de 243 mm, lo más recomendable es que las ruedas pequeñas y las grandes pertenezcan exactamente al mismo modelo y dureza. Combinar una pack de 4 unidades de Hyper Concrete +G de 76 mm en las puntas con 4 unidades de 80 mm en el centro te garantiza el mismo coeficiente de agarre y rebote en las cuatro posiciones, evitando que la punta resbale antes que el centro al hacer trucos de slalom.",
+      "queryES": "Hyper Concrete +G 76mm 80mm ruedas",
+      "queryUS": "Hyper Concrete +G 76mm 80mm wheels"
+    },
+    {
+      "name": "Labeda Asphalt 76mm/80mm",
+      "badge": "Referencia para Chasis Hi-Lo en Exterior",
+      "bestFor": "Jugadores de hockey línea que entrenan en asfalto o cemento con guías Hi-Lo.",
+      "diameterOrSize": "76 mm y 80 mm",
+      "durometerOrSpec": "85A",
+      "discipline": "Hockey línea exterior",
+      "priceRange": "45–65 €/$ (pack 4+4)",
+      "keySpecs": [
+        "Pack específico para configuraciones Hi-Lo (4×76 mm + 4×80 mm)",
+        "Compuesto 85A formulado para resistir asfalto abrasivo",
+        "Perfil estrecho de hockey para cambios rápidos de dirección",
+        "Compatible con rodamientos 608"
+      ],
+      "pros": [
+        "Resiste frenadas bruscas de hockey sobre cemento sin deshacerse",
+        "Mantiene la geometría exacta de inclinación de las guías Hi-Lo",
+        "Buena relación calidad-precio para exterior"
+      ],
+      "cons": [
+        "Demasiado dura para pistas interiores de parqué o sport court",
+        "Menor absorción de baches que una rueda freeskate de perfil ancho"
+      ],
+      "analysis": "En hockey línea es obligatorio mezclar diámetros si tu patín lleva guía Hi-Lo (dos ruedas delanteras de 76 mm y dos traseras de 80 mm, o 72/76 mm en tallas pequeñas). Las Labeda Asphalt están diseñadas precisamente para esa geometría en exterior: su uretano 85A aguanta arrancadas explosivas y frenadas en seco sobre pistas de cemento sin sufrir flat-spots prematuros.",
+      "queryES": "Labeda Asphalt 76mm 80mm ruedas hockey",
+      "queryUS": "Labeda Asphalt 76mm 80mm hockey wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-si-mezclar-diametros",
+      "heading": "Mezclar diámetros: rockering, Hi-Lo y por qué nunca debes improvisar",
+      "level": 2,
+      "paragraphs": [
+        "La regla fundamental al combinar diámetros es que la diferencia debe ser intencionada y exactamente igual en el patín izquierdo y en el derecho. El caso más popular en ciudad y slalom es el rockering (76-80-80-76 mm en una guía plana de 243 mm): al ser las ruedas extremas 4 mm más pequeñas en diámetro (2 mm de radio), el patín bascula ligeramente sobre las dos ruedas centrales, permitiéndote girar sobre el sitio con una agilidad asombrosa.",
+        "El segundo caso legítimo es el sistema Hi-Lo del hockey línea (76-76-80-80 mm), pero atención: esto solo funciona en guías fabricadas específicamente con ejes desnivelados para Hi-Lo. Si pones 76-76-80-80 mm en una guía plana normal de fitness o freeskate, ¡las dos ruedas delanteras ni siquiera tocarán el suelo y patinarás inclinado hacia delante de forma peligrosa!"
+      ]
+    },
+    {
+      "id": "cuando-mezclar-durezas-tiene-sentido",
+      "heading": "Mezclar durezas: trucos de hockey, derrapes y aprovechamiento de juegos",
+      "level": 2,
+      "paragraphs": [
+        "Combinar distintos durómetros en un mismo patín es menos conocido fuera de las pistas, pero muy práctico si entiendes lo que estás haciendo. En hockey pista o patinaje de derrapes, algunos patinadores colocan ruedas ligeramente más blandas (por ejemplo 82A–84A) en las posiciones interiores o traseras para ganar mordida al empujar, y ruedas más duras (86A–88A) en las puntas, que son las que más sufren al frenar en T.",
+        "También es frecuente hacerlo al aprovechar dos juegos a medio uso que comparten el mismo diámetro exacto (por ejemplo, cuatro ruedas de 80 mm 84A y cuatro de 80 mm 85A). Siempre que montes la misma combinación simétrica en ambos pies (por ejemplo 85-84-84-85 en izquierdo y derecho), el patín se comportará de forma predecible."
+      ],
+      "callout": {
+        "label": "Regla de Simetría",
+        "text": "Nunca montes una dureza o diámetro distinto en el pie izquierdo respecto al derecho. Cualquier asimetría entre ambos patines altera tu zancada, sobrecarga una rodilla o cadera y vuelve impredecible la frenada."
+      }
+    },
+    {
+      "id": "errores-peligrosos-al-mezclar",
+      "heading": "Cuándo mezclar ruedas arruina tu estabilidad y postura",
+      "level": 2,
+      "paragraphs": [
+        "El error más común ocurre cuando se rompe o se cuadra una rueda de 80 mm gastada (que ya mide 74 mm) y el patinador compra una sola rueda nueva de 80 mm para sustituirla. Al haber 6 mm de diferencia de diámetro entre una rueda y sus vecinas, esa rueda nueva sobresaldrá 3 mm por debajo del resto, convirtiendo tu guía en un balancín inestable que tropieza en cada bache.",
+        "Otro error típico es mezclar perfiles muy distintos (por ejemplo, una rueda plana de agresivo con una bullet afilada) o combinar una rueda muy blanda (78A) con una muy dura (88A) en ciudad: en asfalto húmedo o pintura vial, la rueda dura deslizará mucho antes que la blanda, provocando giros bruscos inesperados."
+      ],
+      "bullets": [
+        "Si necesitas reponer una sola rueda, mide con calibre el diámetro real de las demás para igualarlo.",
+        "Evita diferencias de dureza superiores a 4 puntos Shore A en un mismo patín salvo en configuraciones muy específicas de hockey."
+      ]
+    },
+    {
+      "id": "como-rotar-si-llevas-mezcla",
+      "heading": "Cómo rotar tus ruedas cuando llevas configuración mixta",
+      "level": 2,
+      "paragraphs": [
+        "Si usas rockering 76-80-80-76 o Hi-Lo 76-76-80-80, no puedes aplicar la rotación cruzada clásica 1↔3 y 2↔4 porque alterarías la posición de los diámetros. En su lugar, intercambia las ruedas pequeñas entre sí de un patín a otro (1 izquierdo ↔ 4 derecho y 4 izquierdo ↔ 1 derecho en rockering) y haz lo mismo con las grandes centrales (2 izquierdo ↔ 3 derecho), volteando siempre la cara gastada hacia fuera.",
+        "De esta forma mantienes la simetría entre pies, conservas el efecto banana o Hi-Lo intacto y evitas el desgaste biselado en el canto interior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner ruedas de 76 mm y 80 mm en patines de 4 ruedas (quad)?",
+      "answer": "No. En los patines de 4 ruedas (quad) las cuatro ruedas van paralelas en dos ejes (delantero y trasero). Poner diámetros distintos haría que el eje quede inclinado lateralmente o que dos ruedas queden en el aire. En quad sí se mezcla a veces dureza (ruedas más blandas en el lado izquierdo en roller derby para agarrar en curvas de óvalo)."
+    },
+    {
+      "question": "¿Qué pasa si pongo rockering 76-80-80-76 mm para hacer rutas largas?",
+      "answer": "Te cansarás más y notarás el patín nervioso a partir de 20 km/h. El rockering concentra el peso en solo dos ruedas, lo que es fantástico para girar entre conos o bailar, pero resta estabilidad direccional y aumenta ligeramente la resistencia en rutas largas."
+    },
+    {
+      "question": "¿Se pueden mezclar ruedas de distinta marca si tienen el mismo diámetro y dureza?",
+      "answer": "Sí, se puede hacer sin problema técnico grave siempre que midan exactamente lo mismo y tengan perfiles similares. Aun así, como cada marca formula su poliuretano con distinto rebote, lo ideal es agrupar las cuatro de una marca en las posiciones centrales (2 y 3) y las cuatro de la otra marca en las puntas (1 y 4) para que ambos pies sientan exactamente lo mismo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-en-linea-calidad-precio",
+    "rollerblade-hydrogen-80mm-85a-analisis-opiniones",
+    "mejores-ruedas-80mm-85a-freeskate-urbano",
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior"
+  ]
+}

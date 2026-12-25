@@ -1,0 +1,193 @@
+{
+  "id": 180,
+  "slug": "como-saltar-bordillos-bajar-escaleras-patines-urbano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tecnica-aprendizaje-patinaje",
+  "title": "Cómo Saltar Bordillos y Superar Obstáculos en Ciudad",
+  "metaDescription": "Posición tijera (scissor stance) para pasar rejillas y juntas, técnica de salto limpio con aterrizaje amortiguado y por qué una bota rígida protege tus tobillos.",
+  "primaryKeyword": "como saltar bordillos escaleras patines",
+  "secondaryKeywords": [
+    "como saltar bordillos escaleras patines amazon",
+    "como saltar bordillos escaleras patines espana",
+    "como saltar bordillos escaleras patines opiniones",
+    "rollerblade twister xt"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como saltar bordillos escaleras patines.",
+  "amazonBrandsModels": [
+    "Rollerblade Twister XT",
+    "Powerslide Next Core 80"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "80 mm (4×80) o 110 mm (3×110)",
+    "durometer": "85A–88A SHR",
+    "skateType": "Patines en línea freeskate / urbano",
+    "bearingStandard": "608 con separadores metálicos",
+    "idealSurface": "Ciudad, aceras, bordillos y escalones"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1078,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para superar obstáculos urbanos con seguridad en patines, adopta siempre la posición tijera (un pie medio patín por delante del otro y peso retrasado hacia los talones) al pasar rejillas, juntas o baldosas podotáctiles. Al saltar o bajar bordillos, despega flexionando rodillas y recogiendo los pies en el aire, y aterriza también en tijera amortiguando el impacto con tobillos, rodillas y cadera dentro de una bota rígida (hardboot).",
+  "comparisonTable": {
+    "caption": "Técnica recomendada según el tipo de obstáculo urbano",
+    "headers": [
+      "Obstáculo Urbano",
+      "Técnica Segura",
+      "Distribución de Peso",
+      "Error Más Común"
+    ],
+    "rows": [
+      [
+        "Rejillas, vías o juntas anchas",
+        "Posición tijera (scissor stance) sin empujar",
+        "60–70 % en el pie trasero / talones",
+        "Llevar los pies juntos y cargar peso en las punteras"
+      ],
+      [
+        "Subir un bordillo (10–15 cm)",
+        "Salto limpio recogiendo rodillas al pecho",
+        "Despegue simétrico, aterrizaje en tijera",
+        "Saltar solo con los tobillos sin recoger piernas"
+      ],
+      [
+        "Bajar un bordillo",
+        "Paso escalonado (drop) o salto corto en tijera",
+        "Pie trasero absorbe primero o caída simultánea suave",
+        "Caer con las rodillas bloqueadas y estiradas"
+      ],
+      [
+        "Tramo de 3–5 escalones suaves",
+        "Bajada de espaldas o en tijera muy flexionada (nivel avanzado)",
+        "Centro de gravedad muy bajo y pies escalonados",
+        "Intentarlo sin dominar primero el bordillo único"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Twister XT",
+      "badge": "Referencia Urbana en Saltos",
+      "bestFor": "Patinadores urbanos que saltan bordillos, hacen rutas por ciudad y necesitan máxima sujeción y amortiguación de talón",
+      "diameterOrSize": "4×80 mm",
+      "durometerOrSpec": "Bota rígida + Shock Absorber + Ruedas Hydrogen 85A",
+      "discipline": "Freeskate urbano",
+      "priceRange": "250–310 €/$",
+      "keySpecs": [
+        "Carcasa rígida moldeada que protege el tobillo en recepciones",
+        "Absorbedor de impactos integrado bajo el talón",
+        "Ruedas Rollerblade Hydrogen 80mm 85A de serie",
+        "Guía de aluminio extruido muy resistente"
+      ],
+      "pros": [
+        "Estabilidad sobresaliente al aterrizar en tijera",
+        "Suplemento anti-impacto en talón que cuida las rodillas",
+        "Ruedas de alta gama incluidas de fábrica"
+      ],
+      "cons": [
+        "Precio elevado frente a gamas de entrada",
+        "Horma media-estrecha (revisar tallaje)"
+      ],
+      "analysis": "Cuando empiezas a bajar bordillos y saltar obstáculos en ciudad, la diferencia entre un patín fitness blando y una bota rígida como la del Rollerblade Twister XT es abismal. Su carcasa externa impide que el tobillo venza hacia los lados si aterrizas ligeramente desequilibrado, mientras que el shock absorber del talón suaviza las recepciones sobre asfalto duro.",
+      "queryES": "Rollerblade Twister XT patines",
+      "queryUS": "Rollerblade Twister XT inline skates"
+    },
+    {
+      "name": "Powerslide Next Core 80",
+      "badge": "Alternativa Hardboot Trinity",
+      "bestFor": "Patinadores urbanos de pie medio-estrecho que buscan centro de gravedad bajo y gran resistencia estructural",
+      "diameterOrSize": "4×80 mm",
+      "durometerOrSpec": "Bota rígida Trinity + Ruedas Spinner 88A",
+      "discipline": "Freeskate y urbano",
+      "priceRange": "210–260 €/$",
+      "keySpecs": [
+        "Carcasa rígida con anclaje Trinity de 3 puntos",
+        "Cuff ajustable en altura y dureza",
+        "Ruedas Spinner 88A resistentes a impactos urbanos"
+      ],
+      "pros": [
+        "Base muy estable en recepciones por los 3 puntos de anclaje",
+        "Botín MyFit termomoldeable muy cómodo tras adaptarse"
+      ],
+      "cons": [
+        "No recomendado para pies muy anchos"
+      ],
+      "analysis": "El Powerslide Next Core 80 es otro pilar del patinaje urbano gracias a su bota rígida y a la solidez del chasis Trinity de tres tornillos, que reparte muy bien la fuerza de los impactos al bajar escalones o saltar bordillos.",
+      "queryES": "Powerslide Next Core 80 patines",
+      "queryUS": "Powerslide Next Core 80 inline skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "posicion-tijera-ante-rejillas-y-juntas",
+      "heading": "La posición tijera (scissor stance): tu seguro de vida en la ciudad",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de caídas urbanas no ocurren saltando, sino al pisar una rejilla de alcantarilla, una junta de dilatación, un cambio de baldosa o una rama pequeña con los pies paralelos y rígidos. Si la rueda delantera choca con un obstáculo y llevas el peso repartido al 50 %, saldrás catapultado hacia delante.",
+        "La solución universal es la posición tijera: antes de llegar al obstáculo, deja de empujar, adelanta un pie respecto al otro (como medio patín o un patín entero de distancia), flexiona las rodillas y lleva el peso hacia el pie trasero y los talones. Así, si la rueda delantera tropieza, el pie trasero te sostiene y pasas por encima sin caer."
+      ],
+      "bullets": [
+        "Adopta la tijera al cruzar pasos de cebra húmedos, baldosas podotáctiles, adoquines y alcantarillas.",
+        "Cruza las vías de tranvía o juntas longitudinales siempre en diagonal, nunca en paralelo."
+      ]
+    },
+    {
+      "id": "tecnica-de-salto-limpio-y-aterrizaje",
+      "heading": "Cómo saltar un bordillo: despegue, recogida y aterrizaje amortiguado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de saltar un bordillo en movimiento, practica el gesto en parado sobre hierba o suelo de goma. Un error frecuente es intentar saltar estirando los tobillos mientras mantienes el cuerpo rígido; así apenas despegas dos centímetros del suelo.",
+        "Para un salto limpio: flexiona rodillas y cadera justo antes del bordillo, impúlsate hacia arriba con ambos pies a la vez y, lo más importante, recoge las rodillas hacia el pecho en el aire para dar altura a las ruedas. Al bajar, extiende ligeramente las piernas para recibir el suelo con las puntas primero y luego los talones en ligera posición tijera, dejando que las rodillas flexionen para absorber todo el golpe."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "El aterrizaje debe sonar lo más silencioso posible. Si escuchas un golpe seco contra el asfalto, significa que estás cayendo con las rodillas demasiado estiradas."
+      }
+    },
+    {
+      "id": "bajar-bordillos-y-escalones-sin-saltar",
+      "heading": "Cómo bajar bordillos y pequeños tramos de escalones",
+      "level": 2,
+      "paragraphs": [
+        "Para bajar un bordillo único sin dar un salto alto, simplemente adopta una posición tijera bien marcada con las rodillas flexionadas y deja caer primero el patín delantero manteniendo el peso en el trasero, o salta suavemente justo antes del borde para aterrizar con ambos patines a la vez en tijera.",
+        "En tramos de 3 o 4 escalones continuos (solo cuando ya domines el bordillo aislado y lleves protecciones completas), la técnica más estable consiste en bajar en tijera pronunciada manteniendo las ruedas en contacto suave con los cantos de los escalones, o bajar de espaldas flexionado dejando que la puntera guíe el descenso."
+      ]
+    },
+    {
+      "id": "por-que-importa-una-bota-rigida",
+      "heading": "Por qué una bota rígida (hardboot) protege tus tobillos al saltar",
+      "level": 2,
+      "paragraphs": [
+        "En patines fitness de tela blanda, un aterrizaje ligeramente inclinado sobre un canto puede doblar el tobillo hacia dentro o hacia fuera al instante. Una carcasa rígida de freeskate actúa como una férula articulada que solo permite flexionar hacia delante y hacia atrás, protegiendo los ligamentos laterales y soportando la torsión de los ejes al caer."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden saltar bordillos con patines de 3 ruedas (3×110 mm)?",
+      "answer": "Sí, siempre que lleves una bota rígida de freeskate y una guía de aluminio resistente. De hecho, las ruedas de 110 mm facilitan bajar escalones suaves por su mayor diámetro, aunque exigen aterrizar bien centrado por su mayor altura respecto al suelo."
+    },
+    {
+      "question": "¿Se rompen los rodamientos al saltar bordillos?",
+      "answer": "Los rodamientos estándar 608 de buena calidad soportan perfectamente saltos de bordillos siempre que lleves instalados los espaciadores metálicos correctos dentro de cada rueda. Sin espaciadores, las pistas internas del rodamiento reciben cargas laterales y se dañan."
+    },
+    {
+      "question": "¿Puedo bajar escaleras con patines de 4 ruedas (quad)?",
+      "answer": "Bajar bordillos únicos en quad es fácil en posición tijera o dando un saltito, pero bajar tramos de escaleras continuas es bastante más técnico que en línea y requiere cuidar mucho que los ejes (trucks) y la plancha no enganchen con los cantos del escalón."
+    }
+  ],
+  "relatedSlugs": [
+    "como-aprender-a-patinar-desde-cero-adultos",
+    "como-frenar-en-patines-en-linea-tecnicas-taco-t-cuna",
+    "como-frenar-en-patines-de-4-ruedas-quad",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

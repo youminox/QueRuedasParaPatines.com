@@ -1,0 +1,215 @@
+{
+  "id": 100,
+  "slug": "como-rotar-ruedas-patines-en-linea-4-y-3-ruedas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Cómo Rotar Ruedas de Patines en Línea (4 y 3 Ruedas)",
+  "metaDescription": "Esquemas visuales exactos (1-3 / 2-4 invertido en 4 ruedas y rotación circular en triskates 3×110) para duplicar la vida útil y evitar desgaste en cuña.",
+  "primaryKeyword": "como rotar ruedas patines en linea esquema",
+  "secondaryKeywords": [
+    "como rotar ruedas patines en linea esquema amazon",
+    "como rotar ruedas patines en linea esquema espana",
+    "como rotar ruedas patines en linea esquema opiniones",
+    "sonic pro skate tool"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como rotar ruedas patines en linea esquema.",
+  "amazonBrandsModels": [
+    "Sonic Pro Skate Tool",
+    "Rollerblade Blade Tool Pro"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "72 mm a 125 mm",
+    "durometer": "78A a 88A",
+    "skateType": "Patines en línea 4 ruedas y Triskate 3 ruedas",
+    "bearingStandard": "Llave Allen 4 mm / Torx T25",
+    "idealSurface": "Asfalto, carril bici y pista"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1576,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para rotar ruedas de patines en línea de 4 ruedas, aplica el esquema cruzado 1-3 y 2-4: cambia cada rueda al patín contrario intercambiando la posición 1 por la 3 y la 2 por la 4, y dándole la vuelta para que la cara gastada quede hacia el exterior. En triskates de 3 ruedas (3×110 o 3×125), rota de forma circular (1→2, 2→3, 3→1) alternando de patín e invirtiendo siempre las caras.",
+  "comparisonTable": {
+    "caption": "Esquema exacto de rotación de ruedas para 4 ruedas (4×80) y 3 ruedas (3×110 / 3×125)",
+    "headers": [
+      "Configuración",
+      "Movimiento de posición",
+      "Cambio de patín",
+      "Giro de cara (Flip)",
+      "Frecuencia recomendada"
+    ],
+    "rows": [
+      [
+        "4 ruedas estándar (4×80 / 4×84)",
+        "1 ↔ 3 y 2 ↔ 4",
+        "Sí (Izquierdo ↔ Derecho)",
+        "Sí (cara interna hacia fuera)",
+        "Cada 3–5 sesiones o 50 km"
+      ],
+      [
+        "3 ruedas Triskate (3×110 / 3×125)",
+        "1 → 2 → 3 → 1 (rotación circular)",
+        "Sí (Izquierdo ↔ Derecho)",
+        "Sí (cara interna hacia fuera)",
+        "Cada 3–4 sesiones o 60 km"
+      ],
+      [
+        "Setup Hi-Lo Hockey (ej. 76-76-80-80)",
+        "1 ↔ 2 y 3 ↔ 4 (solo mismo diámetro)",
+        "Sí (Izquierdo ↔ Derecho)",
+        "Sí (cara interna hacia fuera)",
+        "Cada 2–3 partidos"
+      ],
+      [
+        "Setup Rockering Slalom (76-80-80-76)",
+        "1 ↔ 4 (76 mm) y 2 ↔ 3 (80 mm)",
+        "Sí (Izquierdo ↔ Derecho)",
+        "Sí (cara interna hacia fuera)",
+        "Cada 3–4 sesiones"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sonic Pro Skate Tool",
+      "badge": "Herramienta Todo en Uno",
+      "bestFor": "Rotar ruedas y sacar rodamientos rápidamente sin dañar cabezas de tornillos",
+      "diameterOrSize": "Llave Allen 4 mm + Torx T25 + extractor",
+      "durometerOrSpec": "Acero endurecido S2 con mango ergonómico",
+      "discipline": "Mantenimiento / Freeskate / Triskate",
+      "priceRange": "18–26 €/$",
+      "keySpecs": [
+        "Punta Allen de 4 mm y Torx T25 de acero endurecido para evitar pasar roscas",
+        "Extractor lateral integrado para retirar rodamientos sin golpear",
+        "Mango en T de alto agarre para soltar tornillos con fijador de roscas",
+        "Tamaño compacto ideal para llevar en la mochila de patinaje"
+      ],
+      "pros": [
+        "No redondea los tornillos de aluminio como las llaves L baratas",
+        "Sirve tanto para ejes Hexagonales (4 mm) como Torx (T25 de Powerslide/Sebas)",
+        "Integra extractor de rodamientos por si quieres limpiar durante la rotación"
+      ],
+      "cons": [
+        "Algo más pesada que una llave Allen suelta minimalista"
+      ],
+      "analysis": "Rotar las ruedas con una llave Allen genérica de ferretería suele terminar igual: el metal blando de la llave cede y redondea la cabeza del tornillo de aluminio del chasis, dejándote la rueda bloqueada. La Sonic Pro Skate Tool está pensada específicamente para patines en línea, con acero S2 de alta dureza en ambas puntas más habituales del mercado (4 mm hexagonal y Torx T25). Su mango anatómico permite hacer palanca con comodidad para romper el fijador de roscas azul de fábrica sin forzar la mano, agilizando la rotación semanal a menos de diez minutos.",
+      "queryES": "Sonic Pro Skate Tool llave patines",
+      "queryUS": "Sonic Pro Skate Tool inline skate wrench"
+    },
+    {
+      "name": "Rollerblade Blade Tool Pro",
+      "badge": "Compacta y Precisa",
+      "bestFor": "Llevar encima en rutas urbanas y realizar rotaciones periódicas en casa",
+      "diameterOrSize": "Allen 4 mm + Torx T25 + extractor rodamientos",
+      "durometerOrSpec": "Mango ergonómico desmontable con puntas reversibles",
+      "discipline": "Urbano / Fitness / Maratón",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Punta doble reversible de 4 mm y Torx T25",
+        "Empuñadura diseñada para aplicar par de apriete controlado",
+        "Gancho extractor de rodamientos compatible con separadores flotantes",
+        "Acabado ligero fácil de guardar en cualquier riñonera"
+      ],
+      "pros": [
+        "Muy ligera y cómoda para llevar durante rutas largas",
+        "Permite limpiar y reubicar separadores fácilmente en el mismo proceso",
+        "Excelente precisión en las cabezas de tornillos Rollerblade y FR"
+      ],
+      "cons": [
+        "No incluye vaso para tuercas de ejes pasantes antiguos de 6 mm"
+      ],
+      "analysis": "La Rollerblade Blade Tool Pro es la alternativa directa si prefieres una herramienta ligera que quepa en una riñonera pequeña durante tus salidas. Incluye las puntas Allen de 4 mm y Torx T25 alojadas en un cuerpo ergonómico que protege el canto del tornillo. Al tener el extractor de rodamientos integrado, te permite aprovechar la rotación de ruedas para limpiar el polvo acumulado alrededor de los retenes y comprobar que los separadores internos no tengan holgura.",
+      "queryES": "Rollerblade Blade Tool Pro llave patines",
+      "queryUS": "Rollerblade Blade Tool Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-gastan-en-cuna",
+      "heading": "Por qué se desgastan en cuña las ruedas y qué pasa si no las rotas",
+      "level": 2,
+      "paragraphs": [
+        "Al patinar, nunca empujas con la rueda completamente vertical. Tanto en el empuje lateral como al frenar en T o girar, apoyas el canto interior de cada rueda contra el asfalto. Además, casi todos los patinadores cargan más peso y frenan más con una pierna dominante que con la otra, y desgastan más rápido la rueda delantera (por el impulso final de la puntera) y la trasera (por el peso del talón).",
+        "Si dejas las ruedas siempre en el mismo sitio durante meses, el perfil redondeado o elíptico se transforma en una cuña afilada hacia un lado. El resultado inmediato es pérdida de estabilidad, vibración al cambiar de canto y una sensación incómoda de que los tobillos se vencen hacia dentro. Rotar a tiempo compensa ese desgaste asimétrico y permite aprovechar el 100 % del uretano hasta llegar cerca del núcleo."
+      ],
+      "bullets": [
+        "Duplica la vida útil real de un juego de ruedas de 50–80 euros.",
+        "Evita que se forme un rockering involuntario e inestable por desgaste desigual de la rueda delantera.",
+        "Mantiene la altura y respuesta uniforme en ambos pies."
+      ]
+    },
+    {
+      "id": "esquema-4-ruedas-1-3-2-4",
+      "heading": "Esquema paso a paso para patines de 4 ruedas (4×80, 4×84, 4×90)",
+      "level": 2,
+      "paragraphs": [
+        "El método universal para patines en línea de cuatro ruedas con todas las ruedas del mismo tamaño se conoce como rotación cruzada 1-3 / 2-4 con inversión de cara. Si numeramos las ruedas del 1 (delantera, junto a la puntera) al 4 (trasera, en el talón), coloca ambos patines en paralelo sobre una mesa para no perder la referencia.",
+        "La regla es sencilla: la rueda 1 del patín izquierdo pasa a la posición 3 del patín derecho, y la rueda 3 del izquierdo pasa a la posición 1 del derecho. Del mismo modo, la 2 del izquierdo va a la 4 del derecho, y la 4 del izquierdo va a la 2 del derecho. Al montarlas, gira cada rueda 180 grados sobre su eje vertical para que el dibujo o el lado más desgastado mire hacia el exterior del patín."
+      ],
+      "bullets": [
+        "Izquierda 1 → Derecha 3 (cara gastada hacia fuera).",
+        "Izquierda 2 → Derecha 4 (cara gastada hacia fuera).",
+        "Izquierda 3 → Derecha 1 (cara gastada hacia fuera).",
+        "Izquierda 4 → Derecha 2 (cara gastada hacia fuera)."
+      ],
+      "callout": {
+        "label": "Truco Visual",
+        "text": "Si las ruedas ya no tienen serigrafía en uno de los lados, haz una pequeña marca con rotulador permanente en el núcleo antes de empezar para recordar qué cara estuvo por dentro."
+      }
+    },
+    {
+      "id": "esquema-triskate-3-ruedas",
+      "heading": "Cómo rotar ruedas en triskates de 3 ruedas (3×110 y 3×125)",
+      "level": 2,
+      "paragraphs": [
+        "En un chasis triskate de 3 ruedas el patrón anterior no se puede aplicar directamente porque no hay cuatro posiciones. En estos patines, la rueda central suele girar sobre el punto de apoyo principal y sufre un desgaste distinto al de los extremos delantero y trasero, mientras que la primera rueda recibe el impacto del impulso.",
+        "Para igualar el diámetro de las tres ruedas, utiliza una rotación circular cruzada: la rueda 1 del patín izquierdo pasa a la posición 2 del derecho; la 2 del izquierdo pasa a la 3 del derecho; y la 3 del izquierdo pasa a la 1 del derecho (y viceversa con las del patín derecho hacia el izquierdo). Al igual que en 4 ruedas, invierte siempre la cara de la rueda para que el canto desgastado quede mirando hacia el lado exterior."
+      ],
+      "bullets": [
+        "Si notas que la rueda central está ligeramente más alta o baja que las otras dos, mide con una regla y deja la más grande en la posición que menos desgaste sufre en tu estilo de patinaje.",
+        "En triskates de 110 mm o 125 mm, revisa el apriete tras la primera salida después de rotar, ya que los ejes largos sufren más torsión."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-apriete-y-frecuencia",
+      "heading": "Cuándo rotar y cómo apretar los tornillos sin dañar el chasis",
+      "level": 2,
+      "paragraphs": [
+        "No esperes a ver el uretano completamente plano por un lado. Lo recomendable en patinaje urbano es inspeccionar el perfil cada 3 a 5 salidas (o unos 40–60 kilómetros) y rotar en cuanto notes una diferencia visible entre el canto interno y el externo. Si frenas habitualmente en T con un solo pie, es posible que necesites rotar incluso cada dos sesiones.",
+        "Al volver a montar las ruedas, aprovecha para pasar un trapo seco por el interior de la guía y por las tapas de los rodamientos. Aprieta cada tornillo hasta que haga tope firme contra el chasis, sin forzar en exceso: la rosca de aluminio de las guías se puede pasar si aplicas demasiada palanca. Si el tornillo venía de fábrica con una gota de fijador azul (Loctite 243 medio), asegúrate de que gire firme pero sin bloquear nunca la rueda."
+      ],
+      "bullets": [
+        "Si una rueda deja de girar libre al apretar el tornillo, revisa que el separador interno esté bien colocado entre ambos rodamientos.",
+        "Nunca uses pegamento instantáneo en los tornillos; utiliza solo fijador de roscas removible de resistencia media si notas que se aflojan."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que rotar las ruedas de los patines?",
+      "answer": "Depende de tu peso, la dureza del uretano y cuánto frenes en T, pero la regla general es rotar cada 3 a 5 sesiones de patinaje o en cuanto observes que la cara interna empieza a biselarse respecto a la cara externa."
+    },
+    {
+      "question": "¿Puedo rotar las ruedas si tengo configuración Rockering (76-80-80-76)?",
+      "answer": "Sí, pero nunca mezcles los tamaños entre sí. Debes intercambiar las ruedas de 76 mm entre la posición 1 y 4 del patín contrario, y las de 80 mm entre la posición 2 y 3 del patín contrario, invirtiendo siempre las caras."
+    },
+    {
+      "question": "¿Por qué después de rotar las ruedas me cuesta más girar o siento los patines raros?",
+      "answer": "Es totalmente normal durante los primeros cinco minutos si habías dejado que las ruedas se gastaran mucho en cuña. Al poner el canto más alto hacia el interior, cambia ligeramente el punto de apoyo hasta que el uretano se vuelve a asentar de forma simétrica."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

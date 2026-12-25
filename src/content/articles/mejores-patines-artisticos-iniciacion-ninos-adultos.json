@@ -1,0 +1,262 @@
+{
+  "id": 115,
+  "slug": "mejores-patines-artisticos-iniciacion-ninos-adultos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "patines-cuatro-ruedas",
+  "title": "Mejores Patines Artísticos de Iniciación (4 Ruedas)",
+  "metaDescription": "Selección de patines de bota alta con soporte real de tobillo para escuelas de patinaje artístico: KRF School PPH, Roces RC1/RC2, Riedell Citizen y packs con Roll-Line.",
+  "primaryKeyword": "mejores patines artisticos iniciacion",
+  "secondaryKeywords": [
+    "mejores patines artisticos iniciacion amazon",
+    "mejores patines artisticos iniciacion espana",
+    "mejores patines artisticos iniciacion opiniones",
+    "krf school pph"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para comparar y comprar mejores patines artisticos iniciacion en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "KRF School PPH",
+    "Roces RC1 Classic",
+    "Riedell Citizen",
+    "Rio Roller Signature"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "57 mm – 58 mm (perfil artístico)",
+    "durometer": "90A – 95A (pista) / 82A (exterior)",
+    "skateType": "Patines de 4 ruedas (Quad) bota alta artística",
+    "bearingStandard": "608 / 627 (ejes 7 mm u 8 mm según plancha)",
+    "idealSurface": "Parqué, terrazo pulido y pista de cemento liso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1770,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para iniciarse en patinaje artístico con garantías, el KRF School PPH es la referencia más equilibrada por su plancha de polipropileno con freno ajustable y bota reforzada. Si buscas mayor rigidez en el tobillo para saltos básicos y giros en escuela, el Riedell Citizen ofrece un salto claro en sujeción, mientras que el Roces RC1 Classic destaca para paseos artísticos recreativos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de patines artísticos de iniciación para niños y adultos",
+    "headers": [
+      "Modelo",
+      "Rigidez de bota",
+      "Plancha / Chasis",
+      "Ruedas de serie",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "KRF School PPH",
+        "Media (soporte escolar)",
+        "Polipropileno (PPH) + freno roscado",
+        "PU 58×32 mm (90A–92A)",
+        "Escuelas de patinaje e iniciación técnica"
+      ],
+      [
+        "Riedell Citizen (111)",
+        "Media-Alta (refuerzo real)",
+        "Nylon Thrust o aluminio PowerDyne",
+        "57 mm poliuretano pista/híbrido",
+        "Adultos y niños avanzando a saltos simples"
+      ],
+      [
+        "Roces RC1 Classic",
+        "Media-Blanda",
+        "PP compuesto con ejes aluminio",
+        "54×32 mm 85A",
+        "Uso recreativo, pista suave y paseo"
+      ],
+      [
+        "Rio Roller Signature",
+        "Media (acolchada)",
+        "PP alto impacto + ejes aluminio",
+        "58 mm / 62 mm 82A",
+        "Iniciación mixta pista y asfalto liso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "KRF School PPH",
+      "badge": "Mejor Calidad-Precio Escuela",
+      "bestFor": "Niños y adultos que empiezan clases regladas de patinaje artístico",
+      "diameterOrSize": "58 × 32 mm",
+      "durometerOrSpec": "PU Casting 90A–92A / ABEC-5",
+      "discipline": "Patinaje Artístico Iniciación",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Bota de piel sintética con refuerzo lateral en tobillo",
+        "Plancha PPH ligera con ejes de aluminio fundido",
+        "Taco de freno (toe stop) regulable en altura con tuerca",
+        "Ruedas estrechas de perfil artístico con buen deslizamiento"
+      ],
+      "pros": [
+        "Incluye freno regulable en altura, imprescindible en clases de artístico",
+        "Soporte de tobillo muy superior al de patines de juguete o retro",
+        "Repuestos de gomas, frenos y ruedas fáciles de encontrar"
+      ],
+      "cons": [
+        "La bota sintética necesita varias sesiones para amoldarse al empeine",
+        "Los rodamientos ABEC-5 cumplen en pista pero admiten mejora posterior"
+      ],
+      "analysis": "El KRF School PPH es uno de los modelos más recomendados por entrenadores de clubes y escuelas municipales para el primer año de patinaje artístico. A diferencia de los patines quad puramente estéticos, su bota incorpora un contrafuerte firme alrededor del tobillo que evita que el pie ceda hacia dentro al apoyar los filos. Otro detalle fundamental es su plancha de polipropileno de alta tenacidad equipada con taco de freno roscado y regulable: permite ajustar la inclinación exacta para ejecutar frenadas en T, arrancadas y los primeros saltos de medio giro sin rozar accidentalmente el suelo. Sus ruedas de 58 mm en dureza media-alta deslizan con fluidez sobre parqué, terrazo y pistas polideportivas cubiertas.",
+      "queryES": "KRF School PPH patines artisticos",
+      "queryUS": "KRF School PPH artistic roller skates"
+    },
+    {
+      "name": "Riedell Citizen",
+      "badge": "Mejor Soporte de Tobillo",
+      "bestFor": "Patinadores adultos o jóvenes que buscan progresar hacia saltos y piruetas",
+      "diameterOrSize": "57 mm",
+      "durometerOrSpec": "82A–92A según pack / ABEC-5",
+      "discipline": "Artístico / Danza / Pista",
+      "priceRange": "155–195 €/$",
+      "keySpecs": [
+        "Bota Riedell 111 con índice de soporte 20–25 real",
+        "Forro interior Dri-Lex transpirable y acolchado anatómico",
+        "Plancha PowerDyne Thrust ligera de nylon reforzado",
+        "Lengüeta estabilizada que no se gira al patinar"
+      ],
+      "pros": [
+        "Calidad de horma y acabados muy por encima de gamas económicas",
+        "Excelente sujeción en talón y arco plantar para trabajar filos",
+        "Compatible con frenos roscados estándar 5/8 de pulgada"
+      ],
+      "cons": [
+        "Precio claramente más elevado que los packs de entrada",
+        "La horma estándar es algo estrecha en pies muy anchos"
+      ],
+      "analysis": "Cuando un adulto empieza en patinaje artístico o un niño supera los ejercicios básicos de equilibrio, las botas blandas se doblan con facilidad y restan seguridad en los aterrizajes. El Riedell Citizen monta la veterana bota 111, famosa por su equilibrio entre comodidad inmediata y rigidez estructural. Su forro interior evacúa mejor el sudor que los sintéticos básicos y los ganchos superiores permiten graduar con precisión la tensión del cordón en el tobillo. Combinado con la plancha PowerDyne Thrust, ofrece una respuesta predecible en giros de tres, águilas y primeros saltos simples, convirtiéndose en una inversión duradera antes de dar el salto a botas de cuero con planchas Roll-Line de competición.",
+      "queryES": "Riedell Citizen 111 patines artisticos",
+      "queryUS": "Riedell Citizen artistic roller skates"
+    },
+    {
+      "name": "Roces RC1 Classic",
+      "badge": "Mejor Opción Recreativa",
+      "bestFor": "Iniciación suave, baile sencillo y paseos en pista o acera lisa",
+      "diameterOrSize": "54 × 32 mm",
+      "durometerOrSpec": "PVC / PU 85A según versión / ABEC-5",
+      "discipline": "Artístico Recreativo / Paseo",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Bota alta clásica de vinilo suave con cuello acolchado",
+        "Suela anatómica y plantilla EVA de confort",
+        "Plancha de polipropileno con ejes de aluminio",
+        "Taco de freno delantero atornillado fijo"
+      ],
+      "pros": [
+        "Muy cómodo desde el primer minuto sin apenas periodo de adaptación",
+        "Estética atemporal y buena calidad de costura",
+        "Peso contenido para niños y principiantes"
+      ],
+      "cons": [
+        "Soporte de tobillo limitado para saltos o giros exigentes",
+        "El freno delantero no es regulable en altura"
+      ],
+      "analysis": "El Roces RC1 Classic es un patín de cuatro ruedas pensado para quienes desean aprender a deslizarse, patinar hacia atrás y disfrutar de sesiones recreativas sin la rigidez severa de una bota de competición. Su bota acolchada resulta amable con el tobillo desde el primer día y facilita aprender la postura básica. Aunque en escuelas federadas suele quedarse corto en cuanto empiezan las figuras de un pie con velocidad, cumple de sobra para clases lúdicas, baile en pista cubierta y patinaje de fin de semana en superficies lisas.",
+      "queryES": "Roces RC1 Classic patines 4 ruedas",
+      "queryUS": "Roces RC1 Classic quad roller skates"
+    },
+    {
+      "name": "Rio Roller Signature",
+      "badge": "Mejor Híbrido Pista y Calle",
+      "bestFor": "Principiantes que alternan pista polideportiva con asfalto liso",
+      "diameterOrSize": "58 mm / 62 mm",
+      "durometerOrSpec": "PU 82A / ABEC-7",
+      "discipline": "Artístico Urbano / Paseo",
+      "priceRange": "85–110 €/$",
+      "keySpecs": [
+        "Bota vegana reforzada con talón moldeado anatómico",
+        "Plancha exclusiva de PP alto impacto con ejes de aluminio",
+        "Ruedas Coaster 82A con núcleo integrado para absorber baches",
+        "Taco de freno delantero reemplazable con tornillo Allen"
+      ],
+      "pros": [
+        "Ruedas de 82A que perdonan pequeñas irregularidades del suelo exterior",
+        "Rodamientos ABEC-7 rápidos y silenciosos de serie",
+        "Talón bien encajado que evita deslizamientos internos"
+      ],
+      "cons": [
+        "Ruedas demasiado adherentes si la pista cubierta es de parqué muy pegajoso",
+        "No está diseñado para saltos de nivel medio-alto"
+      ],
+      "analysis": "No todos los principiantes tienen acceso diario a una pista de parqué o terrazo pulido. El Rio Roller Signature destaca por ofrecer una estética de bota alta artística con un tren de rodaje más versátil para el aire libre. Sus ruedas de uretano 82A absorben las vibraciones del cemento fino o el carril bici liso mucho mejor que una rueda dura de 92A o 95A, manteniendo al mismo tiempo un buen soporte de tobillo para practicar transiciones, cruces y giros básicos.",
+      "queryES": "Rio Roller Signature patines 4 ruedas",
+      "queryUS": "Rio Roller Signature quad skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-patin-artistico-vs-recreativo",
+      "heading": "Qué diferencia a un patín artístico de iniciación de uno de paseo",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista muchos patines de cuatro ruedas parecen idénticos porque comparten bota alta y tacón elevado, pero la estructura interna cambia por completo. Un patín de escuela artística incorpora refuerzos termoformados o contrafuertes entre el forro y la piel exterior para sujetar el tobillo cuando apoyas todo el peso sobre un solo patín en curva.",
+        "Además, el tren de rodaje es distinto: los patines artísticos montan ruedas más estrechas (alrededor de 30 a 32 mm de ancho y 57–58 mm de diámetro) que permiten girar con agilidad y cruzar los pies sin que choquen entre sí, frente a las ruedas anchas y blandas típicas de paseo."
+      ],
+      "bullets": [
+        "Refuerzo lateral real: al presionar los lados de la bota con la mano no debe doblarse como una zapatilla.",
+        "Ganchos metálicos superiores: facilitan atar el tobillo con firmeza sin estrangular el empeine.",
+        "Freno roscado regulable: permite ajustar la distancia al suelo según la altura del taco."
+      ]
+    },
+    {
+      "id": "plancha-polipropileno-vs-aluminio-roll-line",
+      "heading": "Plancha de polipropileno frente a aluminio y saltos a Roll-Line",
+      "level": 2,
+      "paragraphs": [
+        "En la etapa de iniciación, una plancha de polipropileno reforzado o nylon (como las de KRF PPH o PowerDyne Thrust) resulta ligera y suficiente para aprender equilibrio, deslizamiento hacia atrás, frenadas y giros básicos. Los niños agradecen especialmente el menor peso al levantar la pierna.",
+        "Sin embargo, si el patinador adulto supera los 70 kg o el alumno ya entrena saltos de una vuelta y piruetas rápidas, la flexión del plástico resta precisión. En ese momento conviene dar el paso a una plancha de aluminio o montar un pack con plancha Roll-Line Variant o Mistral, que ofrece suspensión milimétrica y ejes de acero templado."
+      ],
+      "callout": {
+        "label": "Consejo de Club",
+        "text": "Si tu escuela permite cambiar piezas por separado, prioriza una buena bota con plancha roscada: más adelante podrás cambiar solo las ruedas a 95A o 97A según el suelo del pabellón."
+      }
+    },
+    {
+      "id": "eleccion-de-ruedas-segun-pista",
+      "heading": "Qué dureza de ruedas necesitas según el suelo donde entrenas",
+      "level": 2,
+      "paragraphs": [
+        "El rendimiento de cualquier patín artístico depende en gran medida de la combinación entre la dureza de la rueda y el suelo de la pista. En pistas exteriores de cemento rugoso o asfalto fino, una rueda de 82A a 88A aporta agarre y comodidad sin vibraciones molestas.",
+        "En cambio, dentro de un polideportivo con parqué barnizado o suelo sintético, una rueda blanda se frena demasiado y dificulta los giros de un pie. Para interiores se utilizan durezas entre 90A y 98A (o escala HD equivalente en marcas como Roll-Line o Giotto), que permiten deslizar con limpieza y ejecutar derrapes controlados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: Cómo acertar con tu primer patín artístico",
+    "paragraphs": [
+      "Antes de elegir modelo, mide ambos pies descalzos apoyando el talón contra una pared y compara los centímetros exactos con la tabla de tallas del fabricante. En patinaje artístico la bota debe quedar ceñida, sin que el pie baile al hacer presión lateral; comprar una talla de más para que dure varios años provoca ampollas en el talón y malas posturas de tobillo en los niños.",
+      "El segundo filtro es el peso del patinador y la intensidad semanal. Para niños menores de 40 kg o adultos que patinan una vez por semana de forma recreativa, opciones como KRF School PPH o Roces RC1 cumplen perfectamente. Si eres adulto con experiencia previa o planeas entrenar dos o tres días por semana en club, invertir de inicio en un Riedell Citizen o un conjunto con plancha metálica evita tener que renovar equipo a los seis meses.",
+      "Por último, verifica siempre el tipo de taco de freno (toe stop). Los frenos con rosca y contratuerca permiten regular la altura y girar el taco cuando se desgasta de un lado, algo imprescindible para proteger la puntera de la bota y mantener el ángulo correcto en las arrancadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los patines artísticos deben tener tacón obligatoriamente?",
+      "answer": "Sí, el tacón elevado forma parte de la biomecánica del patinaje artístico: desplaza ligeramente el centro de gravedad hacia delante, facilita la flexión de rodillas y ayuda a mantener el equilibrio en giros y aterrizajes de saltos."
+    },
+    {
+      "question": "¿Sirven las ruedas de serie del KRF School PPH para patinar en la calle?",
+      "answer": "Funcionan en aceras muy lisas o pistas de cemento pulido, pero su dureza cercana a 90A–92A transmite bastante vibración en asfalto rugoso. Si vas a salir con frecuencia al exterior, conviene tener un juego extra de ruedas blandas de 78A–82A."
+    },
+    {
+      "question": "¿Qué diferencia hay entre eje de 7 mm y de 8 mm en patines artísticos?",
+      "answer": "La mayoría de patines recreativos y marcas americanas usan ejes de 8 mm (rodamientos estándar 608). Las planchas europeas de competición como Roll-Line suelen usar ejes de 7 mm (rodamientos 627), por lo que debes comprobarlo antes de comprar rodamientos de repuesto."
+    },
+    {
+      "question": "¿Cómo se regulan las gomas (bushings) si el patín gira demasiado duro?",
+      "answer": "Debajo de la plancha hay una tuerca central (kingpin) en cada eje. Aflójala un cuarto de vuelta por igual en los cuatro ejes para que los giros sean más suaves, o sustituye las gomas de serie por unas más blandas acordes a tu peso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patines-4-ruedas-quad-adultos",
+    "mejores-patines-4-ruedas-principiantes",
+    "mejores-patines-4-ruedas-calle-exterior",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

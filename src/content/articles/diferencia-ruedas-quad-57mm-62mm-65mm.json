@@ -1,0 +1,225 @@
+{
+  "id": 30,
+  "slug": "diferencia-ruedas-quad-57mm-62mm-65mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-quad",
+  "title": "Ruedas Quad 57mm vs 62mm vs 65mm: Guía de Medidas",
+  "metaDescription": "Cómo cambia el tacto, la velocidad y la agilidad entre 57 mm (dance/ágil), 62 mm (equilibrio) y 65 mm (máxima comodidad en asfalto rugoso).",
+  "primaryKeyword": "diferencia ruedas quad 57mm 62mm 65mm",
+  "secondaryKeywords": [
+    "diferencia ruedas quad 57mm 62mm 65mm amazon",
+    "diferencia ruedas quad 57mm 62mm 65mm espana",
+    "diferencia ruedas quad 57mm 62mm 65mm opiniones",
+    "radar energy 57mm 78a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre diferencia ruedas quad 57mm 62mm 65mm.",
+  "amazonBrandsModels": [
+    "Radar Energy 57mm 78A",
+    "Radar Energy 62mm 78A",
+    "Atom Pulse 65mm 78A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "57 mm / 62 mm / 65 mm",
+    "durometer": "78A Exterior",
+    "skateType": "Patines de 4 ruedas (Quad)",
+    "bearingStandard": "608 estándar",
+    "idealSurface": "Desde pistas lisas hasta asfalto roto"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1238,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En ruedas quad exteriores (78A), la medida de 57 mm ofrece máxima agilidad, aceleración rápida y menor peso para baile y trucos en suelo liso; 62 mm es la medida todoterreno más equilibrada para alternar paseos urbanos y giros; y 65 mm proporciona la mayor velocidad sostenida y absorción de grietas para rutas largas sobre asfalto rugoso.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de diámetros quad: 57 mm vs 62 mm vs 65 mm",
+    "headers": [
+      "Parámetro",
+      "57 mm (Ágil / Dance)",
+      "62 mm (Equilibrada)",
+      "65 mm (Ruta / Confort)"
+    ],
+    "rows": [
+      [
+        "Altura respecto al suelo",
+        "Muy baja (máximo control)",
+        "Media (+2,5 mm de radio)",
+        "Alta (+4 mm frente a 57 mm)"
+      ],
+      [
+        "Aceleración desde parado",
+        "Muy rápida",
+        "Equilibrada",
+        "Más progresiva (mayor inercia)"
+      ],
+      [
+        "Superación de grietas y piedras",
+        "Básica (exige suelo limpio)",
+        "Buena en asfalto normal",
+        "Excelente incluso en asfalto roto"
+      ],
+      [
+        "Agilidad en giros y cruces",
+        "Sobresaliente",
+        "Muy buena (con 32–33 mm ancho)",
+        "Menor (especialmente si miden 37 mm)"
+      ],
+      [
+        "Riesgo de roce (wheel bite)",
+        "Nulo",
+        "Muy bajo",
+        "Revisar en tallas pequeñas (<37)"
+      ],
+      [
+        "Ejemplo de referencia",
+        "Radar Energy 57mm 78A",
+        "Radar Energy 62mm 78A",
+        "Atom Pulse 65mm 78A"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Radar Energy 57mm 78A",
+      "badge": "Referencia 57 mm Ágil",
+      "bestFor": "Baile urbano, jam skating y trucos en cemento liso o pistas exteriores cuidadas",
+      "diameterOrSize": "57 × 32 mm",
+      "durometerOrSpec": "78A + Micro-hub",
+      "discipline": "Quad Dance / Urbano Liso",
+      "priceRange": "60–75 €/$ (pack 8)",
+      "keySpecs": [
+        "Diámetro compacto de 57 mm que acerca el pie al suelo",
+        "Anchura de 32 mm para giros y pasos rápidos sin tropiezos",
+        "Dureza 78A que suaviza cemento exterior sin perder respuesta"
+      ],
+      "pros": [
+        "Muy ligeras al levantar los pies en saltos y pasos de baile",
+        "Aceleración instantánea y cero roces con el freno"
+      ],
+      "cons": [
+        "Se traban más fácil con piedrecitas o ramas que unas 62 o 65 mm"
+      ],
+      "analysis": "Las Radar Energy 57 mm 78A son la demostración de que una rueda blanda de exterior no tiene por qué ser enorme ni pesada. Si patinas habitualmente en pistas de baloncesto, paseos marítimos lisos o plazas de granito y disfrutas haciendo giros, spins y pasos de baile, estos 57 mm te dan una reactividad imposible de conseguir con ruedas de 65 mm.",
+      "queryES": "Radar Energy 57mm 78A ruedas",
+      "queryUS": "Radar Energy 57mm 78A quad wheels"
+    },
+    {
+      "name": "Atom Pulse 65mm 78A",
+      "badge": "Referencia 65 mm Ruta",
+      "bestFor": "Patinadores de calle que recorren kilómetros sobre asfalto rugoso o aceras",
+      "diameterOrSize": "65 × 37 mm",
+      "durometerOrSpec": "78A + Hollow Core",
+      "discipline": "Quad Ruta / Asfalto",
+      "priceRange": "70–85 €/$ (pack 8)",
+      "keySpecs": [
+        "Diámetro máximo habitual de 65 mm para superar obstáculos",
+        "Huella ancha de 37 mm para máxima estabilidad lateral",
+        "Núcleo Hollow Core aligerado"
+      ],
+      "pros": [
+        "La máxima suavidad disponible para asfalto malo",
+        "Mantienen la velocidad de crucero con menos esfuerzo"
+      ],
+      "cons": [
+        "Aumentan la altura y el peso total del patín"
+      ],
+      "analysis": "En el extremo opuesto de la escala, las Atom Pulse 65 mm 78A convierten un suelo hostil en patinable. Esos 8 milímetros extra de diámetro respecto a unas 57 mm marcan la diferencia entre frenarte de golpe en una junta de dilatación o pasar por encima con total tranquilidad.",
+      "queryES": "Atom Pulse 65mm 78A ruedas",
+      "queryUS": "Atom Pulse 65mm 78A quad wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-cambia-el-centro-de-gravedad",
+      "heading": "Altura del centro de gravedad y estabilidad en tobillos",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre 57 mm y 65 mm supone 8 milímetros de diámetro total, es decir, 4 milímetros de altura extra desde el eje hasta el suelo. Aunque 4 milímetros suenen insignificantes, en unos patines quad se traducen en una sensación de palanca distinta sobre el tobillo y en un ángulo ligeramente diferente al apoyar el freno delantero.",
+        "Con 57 mm te sientes más pegado al suelo y más seguro al aprender movimientos técnicos sobre un solo pie. Con 65 mm vas un poco más elevado, pero ganas una plataforma amplia que perdona errores sobre suelo irregular."
+      ],
+      "bullets": [
+        "Si cambias de 57 mm a 65 mm, recuerda bajar un poco el taco de freno si es ajustable para mantener el mismo ángulo de frenado."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si montas ruedas de 65 mm en patines con freno fijo muy bajo, prueba primero en parado que al inclinar la puntera el freno toca el suelo antes de que las ruedas traseras se despeguen demasiado."
+      }
+    },
+    {
+      "id": "inercia-velocidad-y-fatiga",
+      "heading": "Aceleración, inercia y fatiga muscular en rutas",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas de 57 mm tienen menos masa rotacional: arrancar desde cero o hacer cambios de ritmo rápidos cuesta muy poco esfuerzo. Sin embargo, en cuanto dejas de empujar, pierden velocidad antes, especialmente si el asfalto es áspero.",
+        "Las ruedas de 65 mm requieren un poco más de fuerza en las dos primeras zancadas para coger ritmo, pero una vez lanzadas conservan la inercia mucho mejor. En paseos de más de 5 kilómetros por carril bici, la diferencia de desgaste físico en los cuádriceps es muy evidente."
+      ],
+      "bullets": [
+        "57 mm: arranques rápidos, frenadas frecuentes, espacios cortos.",
+        "62 mm: ritmo constante urbano con buena capacidad de reacción.",
+        "65 mm: rutas largas, paseos marítimos y desplazamientos punto a punto."
+      ],
+      "callout": null
+    },
+    {
+      "id": "peso-del-conjunto-y-wheel-bite",
+      "heading": "Peso añadido y el peligro del wheel bite en tallas pequeñas",
+      "level": 2,
+      "paragraphs": [
+        "Una rueda de 65 × 37 mm contiene bastante más uretano que una de 57 × 32 mm. Multiplicado por ocho ruedas, puedes estar añadiendo entre 250 y 350 gramos extra a tus pies, algo que notarás si practicas saltos o levantamientos de pierna.",
+        "Además, en botas pequeñas (tallas 35 a 37 EU) con planchas cortas y ejes flojos, unas ruedas de 65 mm pueden llegar a rozar con la suela de la bota o los tornillos de montaje durante giros muy cerrados (efecto conocido como wheel bite). En esas tallas, 57 mm o 62 mm es siempre la apuesta más segura."
+      ],
+      "bullets": [
+        "Tallas 35–37: evita 65 mm salvo que tu plancha tenga holgura comprobada.",
+        "Tallas 38 en adelante: 57, 62 y 65 mm encajan sin problema."
+      ],
+      "callout": null
+    },
+    {
+      "id": "por-que-62mm-es-la-medida-comodín",
+      "heading": "Por qué 62 mm es la medida comodín si tienes dudas",
+      "level": 2,
+      "paragraphs": [
+        "Si es la primera vez que compras ruedas de recambio y no sabes si tu zona es lo bastante lisa para unas 57 mm o si unas 65 mm te resultarán demasiado toscas, 62 mm (idealmente en anchura de 32–33 mm, como Radar Energy 62 o Atom Pulse Lite) resuelve el dilema.",
+        "Con 62 mm tienes suficiente diámetro para pasar grietas normales de acera y carril bici sin sobresaltos, pero mantienes una agilidad muy digna para girar, frenar en T y practicar transiciones básicas."
+      ],
+      "bullets": [
+        "62 × 32 mm combina lo mejor de ambos mundos en un solo juego."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir tu diámetro en 30 segundos",
+    "paragraphs": [
+      "Mira el suelo donde patinas el 80% del tiempo. Si es una pista de cemento liso, cancha deportiva o paseo muy cuidado y te gusta bailar o hacer trucos, compra 57 mm (Radar Energy 57 mm 78A). Si sales a explorar carriles bici, parques y calles con asfalto variado, compra 62 mm (Radar Energy 62 mm o Atom Pulse Lite 62 mm).",
+      "Reserva los 65 mm (Atom Pulse 65 mm o Moxi Gummy) exclusivamente para asfalto rugoso, aceras con muchas juntas o rutas largas donde la comodidad y la estabilidad en línea recta estén por encima de la agilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se nota mucha diferencia entre 57 mm y 62 mm?",
+      "answer": "Sí, se nota especialmente al pasar por encima de juntas de baldosas, gravilla fina o asfalto envejecido. Con 62 mm tropiezas mucho menos y mantienes mejor la velocidad en paseo, mientras que con 57 mm sientes el patín más ligero y ágil para girar."
+    },
+    {
+      "question": "¿Puedo montar 65 mm delante y 57 mm detrás?",
+      "answer": "No es recomendable en patines quad porque cambiarías la inclinación de la plancha y el apoyo simultáneo de los cuatro ejes, alterando el equilibrio y el giro. Las 8 ruedas de un patín quad deben tener siempre el mismo diámetro."
+    },
+    {
+      "question": "¿Qué medida traen de serie los patines quad como Impala o Moxi Beach Bunny?",
+      "answer": "Tanto Impala Quad como Moxi Beach Bunny y Moxi Rainbow Rider montan ruedas de 58 mm de serie, un punto muy cercano a 57 mm pensado para ofrecer control inicial en suelos lisos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior",
+    "radar-energy-57-62-65-ruedas-quad-exterior-analisis",
+    "radar-energy-vs-atom-pulse-ruedas-quad-exterior",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

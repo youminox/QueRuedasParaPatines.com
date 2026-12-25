@@ -1,0 +1,217 @@
+{
+  "id": 90,
+  "slug": "como-rotar-ruedas-patines-4-ruedas-esquema",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-quad",
+  "title": "Cómo Rotar las Ruedas de Patines de 4 Ruedas (Esquema)",
+  "metaDescription": "Patrón en X de rotación para patines quad que equilibra el desgaste de las ruedas interiores delanteras y traseras alargando la vida útil del juego.",
+  "primaryKeyword": "como rotar ruedas patines 4 ruedas quad",
+  "secondaryKeywords": [
+    "como rotar ruedas patines 4 ruedas quad amazon",
+    "como rotar ruedas patines 4 ruedas quad espana",
+    "como rotar ruedas patines 4 ruedas quad opiniones",
+    "atom pulse 65mm 78a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como rotar ruedas patines 4 ruedas quad.",
+  "amazonBrandsModels": [
+    "Atom Pulse 65mm 78A",
+    "Sonic Pro Skate Tool"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "54–65 mm (patines quad)",
+    "durometer": "78A calle a 101A pista/park",
+    "skateType": "Patines de 4 ruedas (quad / paralelo)",
+    "bearingStandard": "608 (tuercas 5/16\") o 627 (artístico 7 mm)",
+    "idealSurface": "Asfalto, cemento, pista interior y skatepark"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1494,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para rotar correctamente las ruedas de unos patines de 4 ruedas (quad), utiliza el patrón en X cruzado entre ambos patines: las dos ruedas interiores de un patín (que soportan el mayor desgaste del empuje y frenado en T) pasan a las posiciones exteriores en diagonal del patín contrario, dando además la vuelta a cada rueda si el núcleo es simétrico. Hazlo cada 3 a 5 sesiones en calle.",
+  "comparisonTable": {
+    "caption": "Esquema visual en X para rotar las 8 ruedas de patines quad",
+    "headers": [
+      "Posición actual (Patín Izquierdo)",
+      "Nueva posición (Patín Derecho)",
+      "Posición actual (Patín Derecho)",
+      "Nueva posición (Patín Izquierdo)"
+    ],
+    "rows": [
+      [
+        "Delantera Interior (máximo desgaste)",
+        "Trasera Exterior",
+        "Delantera Interior (máximo desgaste)",
+        "Trasera Exterior"
+      ],
+      [
+        "Trasera Interior (desgaste alto)",
+        "Delantera Exterior",
+        "Trasera Interior (desgaste alto)",
+        "Delantera Exterior"
+      ],
+      [
+        "Delantera Exterior (desgaste bajo)",
+        "Trasera Interior",
+        "Delantera Exterior (desgaste bajo)",
+        "Trasera Interior"
+      ],
+      [
+        "Trasera Exterior (desgaste mínimo)",
+        "Delantera Interior",
+        "Trasera Exterior (desgaste mínimo)",
+        "Delantera Interior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Atom Pulse 65mm 78A",
+      "badge": "Ruedas de Calle Duraderas",
+      "bestFor": "Rutas exteriores en quad donde buscas suavidad y un perfil amplio fácil de rotar",
+      "diameterOrSize": "65 mm × 37 mm",
+      "durometerOrSpec": "78A con tecnología Hollow Core",
+      "discipline": "Quad Exterior / Rutas urbanas",
+      "priceRange": "55–75 €/pack 8",
+      "keySpecs": [
+        "Diámetro de 65 mm ideal para absorber asfalto rugoso y grietas",
+        "Dureza 78A con buen rebote para no perder demasiada velocidad",
+        "Ancho de 37 mm con superficie de apoyo muy estable",
+        "Núcleo hueco ligero que reduce peso en ruedas grandes"
+      ],
+      "pros": [
+        "Absorben vibraciones de calle mejor que casi cualquier rueda quad",
+        "Al ser anchas y uniformes, responden muy bien a la rotación en X",
+        "Excelente agarre lateral en curvas sobre acera y carril bici"
+      ],
+      "cons": [
+        "Demasiado anchas y pesadas para giros rápidos de roller dance en pista",
+        "Si frenas mucho en T sin rotarlas, el borde interior se come rápido por ser 78A"
+      ],
+      "analysis": "Las Atom Pulse de 65 mm y 78A son una de las ruedas más populares para patinar en calle con patines de 4 ruedas, y precisamente por su compuesto blando de exterior son el mejor ejemplo de por qué hay que rotarlas a tiempo. Al frenar en T o empujar en asfalto abrasivo, la rueda trasera interior y la delantera interior sufren mucho más roce que las exteriores. Si aplicas el patrón en X cada cuatro salidas con unas Atom Pulse, mantendrás los 37 mm de huella planos durante toda su vida útil sin que el patín tienda a irse hacia un lado.",
+      "queryES": "atom pulse 65mm 78a ruedas patines quad",
+      "queryUS": "atom pulse 65mm 78a outdoor quad skate wheels"
+    },
+    {
+      "name": "Sonic Pro Skate Tool",
+      "badge": "Llave Completa de Mantenimiento",
+      "bestFor": "Rotar ruedas quad rápido en casa o en ruta sin dañar las tuercas autoblocantes",
+      "diameterOrSize": "Vaso 1/2\" + extractor + Allen",
+      "durometerOrSpec": "Acero endurecido multifunción",
+      "discipline": "Quad / Mantenimiento",
+      "priceRange": "18–26 €/$",
+      "keySpecs": [
+        "Vaso de 1/2 pulgada de ajuste exacto para tuercas quad de 5/16\"",
+        "Vaso de 9/16\" para tuerca del kingpin y llave de frenos",
+        "Extractor de rodamientos integrado para limpieza periódica",
+        "Formato compacto con buen brazo de palanca"
+      ],
+      "pros": [
+        "Hace que rotar las 8 ruedas lleve menos de 10 minutos",
+        "Evita redondear las tuercas Nyloc frente a alicates o llaves inglesas",
+        "Todo en una sola herramienta ligera"
+      ],
+      "cons": [
+        "En llantas muy profundas conviene comprobar que el vaso entra holgado",
+        "El extractor integrado funciona mejor con rodamientos 608 que con 627"
+      ],
+      "analysis": "La pereza de rotar las ruedas suele venir de no tener una llave cómoda a mano. Con una Sonic Pro Skate Tool (o una Y-Tool equivalente con vaso de 1/2\"), quitar las 8 tuercas autoblocantes, cruzar las ruedas en X y volver a ajustarlas lleva apenas diez minutos. Al sujetar las seis caras de la tuerca de forma uniforme, no marcas el metal ni fuerzas la rosca del truck.",
+      "queryES": "sonic pro skate tool llave patines",
+      "queryUS": "sonic pro skate tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-desgastan-desigual-ruedas-quad",
+      "heading": "Por qué se desgastan de forma desigual las ruedas de los patines quad",
+      "level": 2,
+      "paragraphs": [
+        "En un patín de cuatro ruedas en paralelo, la carga que recibe cada rueda nunca es simétrica. Cuando empujas lateralmente para avanzar, apoyas casi todo el peso sobre el canto interior de las ruedas (especialmente la delantera interior). Y cuando frenas en T o haces un plow stop en cuña, vuelves a castigar las ruedas interiores.",
+        "Además, la mayoría de patinadores tiene un pie dominante con el que frena o inicia los giros con más fuerza. Si dejas las ruedas siempre en el mismo eje, las interiores acabarán desarrollando un perfil inclinado (efecto cono) y perdiendo milímetros de diámetro respecto a las exteriores, lo que hace que el patín vibre, pierda estabilidad y tire hacia un lado."
+      ],
+      "bullets": [
+        "Las ruedas interiores delanteras y traseras soportan alrededor del 70 % del desgaste de empuje.",
+        "Las ruedas exteriores suelen permanecer casi nuevas si no las intercambias.",
+        "Rotar a tiempo evita tener que tirar un juego completo cuando solo dos o cuatro ruedas están comidas."
+      ],
+      "callout": {
+        "label": "Señal de Alerta",
+        "text": "Mira tus patines de frente apoyados sobre una mesa plana: si ves luz por debajo de las ruedas interiores o notas que el borde del uretano está biselado en diagonal, ya vas tarde con la rotación."
+      }
+    },
+    {
+      "id": "esquema-en-x-paso-a-paso",
+      "heading": "Cómo aplicar el esquema en X paso a paso sin confundirte",
+      "level": 2,
+      "paragraphs": [
+        "Para no liarte con ocho ruedas sueltas sobre la mesa, la mejor táctica es trabajar por parejas en diagonal o colocar los dos patines delante de ti apuntando hacia fuera. La regla básica consiste en mandar cada rueda del lado interior de un patín al lado exterior del patín contrario, alternando delante y detrás.",
+        "Concretamente: la delantera interior izquierda pasa a la trasera exterior derecha, y la trasera interior izquierda pasa a la delantera exterior derecha. Después haces exactamente lo mismo con las del patín derecho hacia el izquierdo. De este modo, todas las ruedas que más trabajaron descansan en el lado exterior del otro pie y viceversa."
+      ],
+      "bullets": [
+        "Paso 1: Coloca ambos patines frente a ti en el suelo o sobre una toalla.",
+        "Paso 2: Saca solo las 4 tuercas de un patín primero o haz el cambio por diagonales de dos en dos.",
+        "Paso 3: Si tus ruedas tienen grafismo solo por fuera, puedes girarlas 180° (cara interior hacia fuera) si el núcleo es simétrico; si es asimétrico (offset), mantén el lado plano hacia dentro."
+      ]
+    },
+    {
+      "id": "ruedas-simetricas-vs-offset-al-girar",
+      "heading": "Cuidado con el núcleo: cuándo puedes dar la vuelta a la rueda y cuándo no",
+      "level": 2,
+      "paragraphs": [
+        "En patines en línea siempre se da la vuelta a la rueda al rotarla porque su perfil es simétrico. En patines quad, sin embargo, hay dos tipos de diseño de llanta o núcleo (hub). Las ruedas simétricas (centerset), como muchas ruedas de street o derby, tienen la misma distancia desde el rodamiento hasta ambos bordes y sí se pueden voltear sin problema para gastar ambos cantos por igual.",
+        "En cambio, muchas ruedas de calle anchas y de skatepark tienen núcleo desplazado (offset o sideset), donde el rodamiento va más metido por un lado y el uretano sobresale por el exterior para proteger el eje. Si volteas una rueda offset, puede rozar contra la base del truck o dejar el eje demasiado largo; en ese caso, simplemente crúzala en X manteniendo su orientación original."
+      ],
+      "bullets": [
+        "Núcleo centrado (simétrico): cruza en X y da la vuelta a la rueda.",
+        "Núcleo desplazado (offset): cruza en X sin voltear el sentido de la rueda.",
+        "Comprueba siempre que la rueda gira libre y no roza con el truck antes de apretar la tuerca final."
+      ]
+    },
+    {
+      "id": "cada-cuanto-rotar-y-revision-de-tuercas",
+      "heading": "Cada cuánto rotar según tu disciplina y cuándo cambiar las tuercas",
+      "level": 2,
+      "paragraphs": [
+        "La frecuencia ideal depende de la dureza de tus ruedas y del suelo donde patines. Con ruedas blandas de calle (78A–82A) sobre asfalto rugoso, conviene rotar cada 3 a 5 salidas de una hora, o antes si practicas muchas frenadas en T. En pista interior con ruedas duras (95A–101A), el desgaste es mucho más lento y basta con rotar cada 15 o 20 sesiones.",
+        "Aprovecha cada rotación para comprobar el estado de las tuercas autoblocantes (Nyloc). Cada vez que las desenroscas, el anillo plástico interior cede un poco. Si notas que una tuerca ya se enrosca hasta el final con los dedos sin ofrecer resistencia, cámbiala por una nueva de 5/16\" para no perder una rueda en marcha."
+      ],
+      "bullets": [
+        "Calle con ruedas 78A: cada 3–5 rutas.",
+        "Skatepark con ruedas 95A–101A: cada 8–12 sesiones.",
+        "Pista cubierta / roller dance: cada 15–20 sesiones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo rotar las ruedas quad simplemente cambiando derecha por izquierda sin cruzar delante-detrás?",
+      "answer": "Cambiar solo de lado sin cruzar delante y detrás ya ayuda a equilibrar el desgaste interior/exterior, pero el patrón en X es mejor porque también compensa las diferencias de peso que cargas entre el talón y la puntera."
+    },
+    {
+      "question": "¿Se saca los rodamientos para rotar las ruedas?",
+      "answer": "No es necesario sacar los rodamientos cada vez que rotas las ruedas. Basta con quitar la tuerca, mover la rueda completa con sus dos rodamientos puestos a su nueva posición y volver a ajustar la tuerca dejando el juego justo para que gire libre."
+    },
+    {
+      "question": "¿Qué hago si mis ruedas quad ya tienen forma cónica muy marcada?",
+      "answer": "Si el desgaste ya es muy pronunciado, al cruzarlas en X notarás una sensación extraña durante los primeros diez minutos porque el borde más alto queda en el interior, pero tras un par de sesiones el uretano se irá nivelando de nuevo."
+    },
+    {
+      "question": "¿Cuánto hay que apretar la tuerca tras rotar las ruedas?",
+      "answer": "Aprieta la tuerca hasta que la rueda se frene ligeramente y luego afloja un cuarto de vuelta hasta que gire suave y continua sin moverse de lado a lado sobre el eje."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior",
+    "radar-energy-57-62-65-ruedas-quad-exterior-analisis",
+    "radar-energy-vs-atom-pulse-ruedas-quad-exterior",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

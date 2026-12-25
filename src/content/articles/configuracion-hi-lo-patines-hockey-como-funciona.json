@@ -1,0 +1,193 @@
+{
+  "id": 124,
+  "slug": "configuracion-hi-lo-patines-hockey-como-funciona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Configuración Hi-Lo en Patines (76/80mm): Cómo Funciona",
+  "metaDescription": "Por qué los patines de hockey usan dos ruedas pequeñas delante y dos grandes detrás, cómo rotarlas sin mezclar diámetros y cómo afecta la aceleración.",
+  "primaryKeyword": "configuracion hi lo patines hockey",
+  "secondaryKeywords": [
+    "configuracion hi lo patines hockey amazon",
+    "configuracion hi lo patines hockey espana",
+    "configuracion hi lo patines hockey opiniones",
+    "labeda asphalt 76mm/80mm 85a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre configuracion hi lo patines hockey.",
+  "amazonBrandsModels": [
+    "Labeda Asphalt 76mm/80mm 85A",
+    "Labeda Gripper"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "76 mm (delante) + 80 mm (detrás)",
+    "durometer": "74A–78A (pista) / 83A–85A (asfalto)",
+    "skateType": "Patines de hockey línea y guías Hi-Lo",
+    "bearingStandard": "608 (eje 8 mm o 6 mm según guía)",
+    "idealSurface": "Pista de hockey línea, cemento pulido y asfalto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1139,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La configuración Hi-Lo en patines de hockey coloca dos ruedas más pequeñas delante (normalmente 76 mm) y dos más grandes detrás (80 mm) sobre un chasis diseñado con alturas de eje compensadas. Esto inclina ligeramente el cuerpo hacia delante para mejorar la aceleración explosiva, baja el centro de gravedad y permite giros cerrados sin perder velocidad punta.",
+  "comparisonTable": {
+    "caption": "Comparativa entre configuración Hi-Lo (76/80 mm) y configuración plana (4×80 mm)",
+    "headers": [
+      "Parámetro",
+      "Configuración Hi-Lo (76-76-80-80 mm)",
+      "Configuración Plana (80-80-80-80 mm)",
+      "Impacto en el patinaje"
+    ],
+    "rows": [
+      [
+        "Aceleración desde parado",
+        "Muy Rápida (ruedas 76 mm delante)",
+        "Media",
+        "Arrancadas más explosivas en espacios cortos"
+      ],
+      [
+        "Postura del patinador",
+        "Ligeramente inclinada hacia delante",
+        "Neutra / Erguida",
+        "Facilita la flexión de rodillas y evita caer atrás"
+      ],
+      [
+        "Velocidad máxima mantenida",
+        "Alta (apoyo trasero de 80 mm)",
+        "Alta",
+        "No penaliza en contraataques largos"
+      ],
+      [
+        "Rotación de ruedas",
+        "Solo entre parejas (76 con 76 / 80 con 80)",
+        "Completa entre las 8 ruedas",
+        "Requiere atención al diámetro al desmontar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Labeda Asphalt 76mm/80mm 85A",
+      "badge": "Estándar Exterior Hi-Lo",
+      "bestFor": "Jugar hockey línea o entrenar en pistas de asfalto y cemento rugoso",
+      "diameterOrSize": "Pack combinado 4×76 mm + 4×80 mm",
+      "durometerOrSpec": "85A uretano resistente a la abrasión",
+      "discipline": "Hockey Línea Exterior / Urbano",
+      "priceRange": "55–72 €/$ (pack de 8)",
+      "keySpecs": [
+        "Pack completo ya emparejado para chasis Hi-Lo sénior (76/80 mm)",
+        "Fórmula de poliuretano 85A diseñada para resistir asfalto abrasivo",
+        "Núcleo rígido de alta transferencia de energía",
+        "Perfil de hockey con gran mordiente en frenadas bruscas"
+      ],
+      "pros": [
+        "Te ahorras comprar dos packs de 4 ruedas por separado",
+        "Duran varias veces más en calle que unas ruedas blandas de pabellón",
+        "Buen equilibrio entre agarre en giros y resistencia al desgaste"
+      ],
+      "cons": [
+        "Demasiado duras y resbaladizas para pistas interiores de parqué o loseta Sport Court",
+        "No incluyen rodamientos de serie"
+      ],
+      "analysis": "Quienes tienen patines de hockey con guía Hi-Lo suelen encontrarse con un problema al salir a la calle: las ruedas blandas de 74A o 76A de serie se deshacen en un par de tardes sobre asfalto. Las Labeda Asphalt en pack Hi-Lo (cuatro de 76 mm y cuatro de 80 mm) resuelven esa necesidad con un compuesto específico de 85A mucho más longevo. Mantienen el perfil ágil de hockey para giros y frenadas hockey-stop mientras soportan pistas exteriores de cemento o asfalto sin desmoronarse.",
+      "queryES": "Labeda Asphalt 76mm 80mm 85A ruedas",
+      "queryUS": "Labeda Asphalt Hi-Lo inline hockey wheels"
+    },
+    {
+      "name": "Labeda Gripper",
+      "badge": "Referencia en Pista Cubierta",
+      "bestFor": "Pabellones de terrazo, cemento pulido y pistas de hockey línea interior",
+      "diameterOrSize": "76 mm y 80 mm (disponible en packs de 4 o 8)",
+      "durometerOrSpec": "76A (Soft) / 78A (Medium) / 80A",
+      "discipline": "Hockey Línea Pabellón",
+      "priceRange": "45–65 €/$",
+      "keySpecs": [
+        "Tecnología Flex-Tech con núcleo más pequeño para mayor deformación de goma",
+        "Máxima tracción en aceleraciones laterales y frenadas en seco",
+        "Disponibilidad de durezas según el peso del jugador",
+        "Compatible con rodamientos estándar 608"
+      ],
+      "pros": [
+        "Agarre espectacular en pistas interiores lisas",
+        "Respuesta muy viva en cambios de dirección",
+        "Amplia gama de durezas para ajustar al suelo del pabellón"
+      ],
+      "cons": [
+        "Se destruyen rápidamente si se usan en asfalto exterior",
+        "Los jugadores pesados (>85 kg) deben elegir 78A–80A para no aplastar demasiado la rueda"
+      ],
+      "analysis": "Si juegas en pista cubierta, las Labeda Gripper siguen siendo uno de los referentes históricos del hockey línea. Gracias a su diseño con mayor espesor de uretano alrededor del núcleo, la rueda se deforma ligeramente al apoyar el filo en curva, generando una superficie de contacto mayor que te permite girar más cerrado y frenar en menos metros.",
+      "queryES": "Labeda Gripper ruedas hockey",
+      "queryUS": "Labeda Gripper inline hockey wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-chasis-hi-lo",
+      "heading": "Cómo funciona exactamente un chasis Hi-Lo y por qué no es un simple rockering",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente confunde la configuración Hi-Lo con el rockering (poner ruedas más pequeñas en los extremos para que solo apoyen dos ruedas en el centro). En un patín Hi-Lo real, las cuatro ruedas tocan el suelo exactamente al mismo tiempo. Esto se logra porque los agujeros de los ejes delanteros de la guía están taladrados 2 milímetros más abajo que los traseros para compensar la diferencia entre 76 mm y 80 mm.",
+        "El resultado es doble: por un lado, las dos ruedas delanteras más pequeñas aceleran más rápido en los primeros pasos y reducen la altura frontal de la bota; por otro, el talón queda ligeramente más elevado que la puntera, colocando al patinador en una postura de ataque natural lista para esprintar o cambiar de dirección."
+      ],
+      "bullets": [
+        "Tallas sénior habituales: 76 mm (posiciones 1 y 2) + 80 mm (posiciones 3 y 4).",
+        "Tallas júnior: suelen usar 68 mm delante y 72 mm detrás, o 72/76 mm.",
+        "No pongas nunca cuatro ruedas de 80 mm en una guía Hi-Lo: las delanteras tocarán la suela de la bota o desnivelarán el patín."
+      ]
+    },
+    {
+      "id": "como-rotar-ruedas-hi-lo-correctamente",
+      "heading": "Cómo rotar las ruedas en configuración Hi-Lo sin mezclar diámetros",
+      "level": 2,
+      "paragraphs": [
+        "Rotar las ruedas en un patín Hi-Lo requiere una regla estricta: las ruedas de 76 mm solo se intercambian con otras de 76 mm, y las de 80 mm solo con otras de 80 mm. Si por error colocas una rueda de 80 mm en la posición 2 y una de 76 mm en la posición 3, el patín apoyará de forma irregular y perderás estabilidad.",
+        "El patrón recomendado es cruzar por parejas entre el patín izquierdo y el derecho girando además la cara desgastada hacia fuera: intercambia la rueda 1 del pie izquierdo con la 2 del pie derecho (ambas de 76 mm) y viceversa; y haz lo mismo con las traseras, cambiando la 3 del izquierdo por la 4 del derecho (ambas de 80 mm)."
+      ],
+      "callout": {
+        "label": "Truco de Banquillo",
+        "text": "Si las ruedas ya no tienen el número impreso en el lateral tras mucho uso, marca con un rotulador permanente el número de posición o un punto en las pequeñas antes de sacarlas de la guía."
+      }
+    },
+    {
+      "id": "hi-lo-vs-configuracion-plana-en-ciudad",
+      "heading": "¿Vale la pena usar configuración Hi-Lo fuera del hockey?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque nació en el hockey línea de la mano de Mission y Bauer, el concepto Hi-Lo se ha extendido puntualmente al freeskate urbano (por ejemplo guías 76/80 mm). En ciudad ofrece arrancadas muy ágiles en semáforos y facilita llevar las rodillas flexionadas en bajadas.",
+        "Sin embargo, si haces rutas largas de fitness o desplazamientos de más de 10 kilómetros, una guía plana 4×80 mm o un triskate 3×110 mm resulta más cómoda porque reparte el desgaste por igual entre todas las ruedas y no exige comprar juegos de diámetros combinados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner ruedas Hi-Lo (76/80 mm) en una guía plana normal de 4×80 mm?",
+      "answer": "No debes hacerlo. En una guía plana estándar los cuatro ejes están a la misma altura; si montas 76 mm delante y 80 mm detrás, la segunda rueda de 76 mm quedará colgando en el aire o la bota se inclinará de forma inestable sobre solo dos puntos."
+    },
+    {
+      "question": "¿Qué significan los números 76/80 o 72/76 en la guía de mis patines?",
+      "answer": "Indican el diámetro máximo de rueda en milímetros que admite la pareja delantera (primer número) y la pareja trasera (segundo número) en esa guía Hi-Lo."
+    },
+    {
+      "question": "¿Cómo sé qué dureza de rueda elegir para mi patín de hockey?",
+      "answer": "Para pabellón interior liso o loseta sintética usa 74A–78A según tu peso. Para cemento pulido exterior o pistas deportivas al aire libre usa 82A–85A para que no se deshagan en pocas semanas."
+    },
+    {
+      "question": "¿Los rodamientos de las ruedas de 76 mm y 80 mm son iguales?",
+      "answer": "Sí, ambos diámetros utilizan exactamente el mismo estándar de rodamiento 608 y los mismos separadores."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

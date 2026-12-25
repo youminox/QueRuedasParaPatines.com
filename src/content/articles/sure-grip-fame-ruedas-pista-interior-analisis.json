@@ -1,0 +1,230 @@
+{
+  "id": 161,
+  "slug": "sure-grip-fame-ruedas-pista-interior-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ruedas-patines-quad",
+  "title": "Sure-Grip Fame 57mm 95A: Análisis Pista e Indoor",
+  "metaDescription": "Reseña de las ruedas Sure-Grip Fame 95A para pista cubierta, roller dance e iniciación artística: velocidad, deslizamiento controlado y comparación con RollerBones Team.",
+  "primaryKeyword": "sure grip fame ruedas 95a pista",
+  "secondaryKeywords": [
+    "sure grip fame ruedas 95a pista amazon",
+    "sure grip fame ruedas 95a pista espana",
+    "sure grip fame ruedas 95a pista opiniones",
+    "sure-grip fame 57mm 95a"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para comparar y comprar sure grip fame ruedas 95a pista en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Sure-Grip Fame 57mm 95A",
+    "RollerBones Team Logo 98A",
+    "Sure-Grip Boardwalk 65mm 78A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "57 mm × 30 mm",
+    "durometer": "95A duro de pista cubierta",
+    "skateType": "Patines de 4 ruedas (quad)",
+    "bearingStandard": "608 estándar (eje 8 mm o 7 mm)",
+    "idealSurface": "Madera, parqué, pista cubierta y roller dance"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1398,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Sure-Grip Fame 57 mm 95A son una de las mejores ruedas de relación calidad-precio para dar el salto al patinaje en pista cubierta, roller dance e iniciación artística. Su dureza 95A y su perfil estrecho de 30 mm permiten girar sobre un pie y deslizar con suavidad en madera o terrazo sin perder tanto agarre como unas 98A–101A. Frente a las RollerBones Team Logo 98A, resultan algo más económicas y permisivas en pistas ligeramente polvorientas.",
+  "comparisonTable": {
+    "caption": "Comparativa de Sure-Grip Fame 95A frente a RollerBones Team 98A y Sure-Grip Boardwalk 78A",
+    "headers": [
+      "Modelo",
+      "Dimensiones",
+      "Dureza",
+      "Perfil / Deslizamiento",
+      "Terreno ideal",
+      "Precio pack 8 aprox."
+    ],
+    "rows": [
+      [
+        "Sure-Grip Fame 57mm 95A",
+        "57 × 30 mm",
+        "95A",
+        "Estrecho, deslizamiento controlado",
+        "Madera, parqué, cemento muy liso",
+        "45–60 €/USD"
+      ],
+      [
+        "RollerBones Team Logo 98A",
+        "57 × 30 mm (o 62 mm)",
+        "98A / 101A",
+        "Muy duro, giro rápido y seco",
+        "Pista cubierta limpia y roller dance avanzado",
+        "55–75 €/USD"
+      ],
+      [
+        "Sure-Grip Boardwalk 65mm 78A",
+        "65 × 36 mm",
+        "78A",
+        "Ancho, máximo agarre y confort",
+        "Asfalto exterior, aceras y calle",
+        "60–75 €/USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sure-Grip Fame 57mm 95A",
+      "badge": "Mejor Calidad-Precio Indoor",
+      "bestFor": "Iniciación a roller dance, patinaje artístico recreativo y pistas cubiertas",
+      "diameterOrSize": "57 mm × 30 mm",
+      "durometerOrSpec": "95A uretano duro de pista",
+      "discipline": "Roller Dance / Pista cubierta / Artístico básico",
+      "priceRange": "45–60 €/$ (pack 8)",
+      "keySpecs": [
+        "Tamaño compacto de 57×30 mm muy ágil para footwork y giros",
+        "Dureza 95A equilibrada entre velocidad y control",
+        "Se vende habitualmente en juego completo de 8 ruedas",
+        "Borde ligeramente biselado para facilitar cruces y transiciones"
+      ],
+      "pros": [
+        "Precio muy accesible por el juego completo de 8 unidades",
+        "No resbalan de golpe en pistas de cemento liso o madera con algo de polvo",
+        "Gran agilidad para pasos de baile, giros en puntera y spins"
+      ],
+      "cons": [
+        "Demasiado duras e incómodas para asfalto rugoso de calle",
+        "En pistas de competición ultra limpias pueden resultar algo menos veloces que 98A–101A"
+      ],
+      "analysis": "Las Sure-Grip Fame 57 mm 95A son el punto de entrada favorito de quienes empiezan en pistas cubiertas o clases de roller dance y quieren quitarse de encima las ruedas blandas de serie que vienen en muchos patines recreativos. Con 57 mm de diámetro y solo 30 mm de ancho, la diferencia en agilidad es espectacular: cruzar los pies, girar sobre dos ruedas o deslizar el pie de apoyo en una pirueta sale con naturalidad porque el perfil estrecho reduce la resistencia al giro. Su dureza 95A está muy bien calibrada para principiantes e intermedios: ofrece la firmeza necesaria para coger velocidad en madera o terrazo sin exigir el control milimétrico que pide una rueda 101A, perdonando pequeños errores de filo sin irse al suelo.",
+      "queryES": "Sure Grip Fame 57mm 95A ruedas patines",
+      "queryUS": "Sure Grip Fame 57mm 95A indoor roller skate wheels"
+    },
+    {
+      "name": "RollerBones Team Logo 98A",
+      "badge": "Salto Avanzado",
+      "bestFor": "Roller dance técnico, pistas de madera limpias y giros rápidos",
+      "diameterOrSize": "57 mm × 30 mm",
+      "durometerOrSpec": "98A (también disponible en 101A)",
+      "discipline": "Roller Dance / Artístico / Bowl liso",
+      "priceRange": "55–75 €/$ (pack 8)",
+      "keySpecs": [
+        "Uretano de competición con gran rebote y respuesta seca",
+        "Dureza 98A para máxima velocidad en pistas de interior",
+        "Disponible en 57 mm y 62 mm",
+        "Acabado de precisión en el asiento de rodamientos"
+      ],
+      "pros": [
+        "Velocidad punta y deslizamiento más sueltos que las Fame 95A",
+        "Excelente durabilidad sin planos (flat spots) en derrapes",
+        "Tacto muy directo apreciado por bailarines avanzados"
+      ],
+      "cons": [
+        "Más resbaladizas en suelos de cemento con polvo",
+        "Suelen costar entre 15 y 20 euros más el juego completo"
+      ],
+      "analysis": "Si ya patinas con soltura en pista cubierta y notas que las 95A todavía te frenan un poco al hacer spins rápidos o slides, las RollerBones Team Logo 98A son el siguiente paso lógico. Comparten las dimensiones exactas de 57×30 mm pero con un compuesto más duro y reactivo que vuela sobre parqué limpio y hormigón de skatepark.",
+      "queryES": "RollerBones Team Logo 98A ruedas quad",
+      "queryUS": "RollerBones Team Logo 98A 57mm wheels"
+    },
+    {
+      "name": "Sure-Grip Boardwalk 65mm 78A",
+      "badge": "Complemento para Calle",
+      "bestFor": "Tener un segundo juego blando si también sales a rodar por asfalto",
+      "diameterOrSize": "65 mm × 36 mm",
+      "durometerOrSpec": "78A exterior blando",
+      "discipline": "Quad exterior / Paseo urbano",
+      "priceRange": "60–75 €/$ (pack 8)",
+      "keySpecs": [
+        "Fórmula blanda 78A pensada específicamente para asfalto",
+        "65 mm de diámetro que supera grietas y juntas",
+        "Estética clásica translúcida de la gama Boardwalk",
+        "Compatible con los mismos rodamientos 608"
+      ],
+      "pros": [
+        "Permite usar tus mismos patines de pista en rutas exteriores cómodas",
+        "Gran absorción de vibraciones en aceras",
+        "Desgaste uniforme y buen agarre en curva"
+      ],
+      "cons": [
+        "Incompatibles con giros rápidos en pista cubierta por su agarre excesivo",
+        "Más pesadas que las Fame 57 mm"
+      ],
+      "analysis": "Es importante no confundir las gamas de Sure-Grip: mientras las Fame 95A están pensadas para interior y pistas lisas, las Sure-Grip Boardwalk 65 mm 78A son su contraparte exacta para el asfalto exterior. Muchos patinadores compran ambos juegos con rodamientos montados para cambiar de pista a calle en minutos.",
+      "queryES": "Sure Grip Boardwalk 65mm 78A ruedas",
+      "queryUS": "Sure Grip Boardwalk 65mm 78A outdoor wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-57x30mm-y-95a",
+      "heading": "Por qué 57×30 mm y 95A es la medida mágica para pista y roller dance",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pasas de ruedas de calle (62–65 mm, 78A) a unas Sure-Grip Fame 57×30 mm 95A, lo primero que notas es lo cerca que quedan tus pies del suelo y lo fácil que es inclinar los patines de un canto al otro. Al reducir la anchura de 36–40 mm a solo 30 mm, la huella de goma sobre la madera se estrecha drásticamente.",
+        "Eso permite pivotar sobre las ruedas delanteras o traseras para hacer giros y pasos de baile sin que el borde de la rueda se trabe contra el suelo. Al mismo tiempo, la dureza 95A conserva un punto de agarre muy noble para que no sientas que patinas sobre hielo desde el primer día."
+      ]
+    },
+    {
+      "id": "superficies-compatibles-fame-95a",
+      "heading": "En qué suelos rinden mejor las Sure-Grip Fame 95A (y dónde fallan)",
+      "level": 2,
+      "paragraphs": [
+        "Su hábitat natural son las pistas cubiertas de madera, parqué, tarima sintética deportiva, terrazo pulido y canchas de hormigón muy liso (incluso pistas polideportivas exteriores recién pintadas con resina). En todas ellas ofrecen un rodar silencioso, rápido y con deslizamiento predecible.",
+        "Por el contrario, si intentas salir con ellas a una acera de losetas, a un carril bici de asfalto granuloso o a una plaza con cemento basto, notarás un zumbido fortísimo en las plantas de los pies y las ruedas se frenarán con cualquier china pequeña."
+      ],
+      "bullets": [
+        "Madera / Parqué limpio: agarre equilibrado, velocidad alta y giros suaves.",
+        "Terrazo / Mármol / Cancha resinada: comportamiento sobresaliente para baile.",
+        "Asfalto urbano normal: no recomendadas; usa 78A o como máximo 84A híbrida."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si entrenas en un pabellón donde el suelo de madera acumula algo de polvo y notas que las 95A resbalan un poco al principio, limpia las ruedas con una toallita húmeda antes de entrar a pista; recuperarás el agarre de inmediato."
+      }
+    },
+    {
+      "id": "fame-95a-vs-rollerbones-98a",
+      "heading": "Sure-Grip Fame 95A frente a RollerBones Team 98A: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Es la duda más frecuente al comprar ruedas de interior en Amazon. Las Sure-Grip Fame 95A son ligeramente más blandas, suelen venderse ya en packs completos de 8 ruedas a un precio muy competitivo y resultan más fáciles de controlar en pistas polideportivas donde el suelo no siempre está recién encerado.",
+        "Las RollerBones Team 98A (o 101A) son la opción para patinadores con algo más de rodaje que patinan en pistas dedicadas de madera o roller rinks bien mantenidos y buscan la máxima velocidad y facilidad de derrape."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué verificar antes de montar tus Sure-Grip Fame 95A",
+    "paragraphs": [
+      "Las Sure-Grip Fame 57 mm 95A vienen generalmente en un paquete completo de 8 ruedas (revisa siempre la descripción del vendedor en Amazon para confirmarlo), sin rodamientos incluidos. Utilizan el estándar 608 universal, por lo que puedes aprovechar los rodamientos de tus patines actuales o montar unos Bones Reds nuevos.",
+      "Un detalle práctico al pasar de ruedas de 62 o 65 mm a unas de 57 mm: tu bota bajará unos milímetros hacia el suelo, así que recuerda comprobar la altura de tu freno delantero (toe stop) regulable para evitar que toque el suelo antes de tiempo cuando hagas pasos de puntillas o transiciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las Sure-Grip Fame 95A sirven para skatepark?",
+      "answer": "Se pueden usar en skateparks de cemento muy liso para iniciarte en transiciones y giros suaves, aunque para trucos intensivos de rampa y coping la mayoría de patinadores prefiere ruedas algo más duras (98A–101A) con perfil específico de park."
+    },
+    {
+      "question": "¿Qué diferencia hay entre las Sure-Grip Fame blancas/negras y las ediciones translúcidas de colores?",
+      "answer": "Las Fame sólidas clásicas (blancas, negras o bicolor) mantienen exactamente la fórmula 95A de pista cubierta. Algunas ediciones especiales translúcidas o con purpurina de otras líneas de Sure-Grip tienen durezas distintas (como 78A para calle), así que verifica siempre que ponga 95A en la especificación."
+    },
+    {
+      "question": "¿Son buenas las Sure-Grip Fame para patinaje artístico de iniciación?",
+      "answer": "Sí, son una excelente opción económica para escuela o iniciación artística sobre parqué o terrazo antes de pasar a ruedas profesionales de competición con doble dureza."
+    },
+    {
+      "question": "¿Incluyen rodamientos las Sure-Grip Fame en Amazon?",
+      "answer": "La mayoría de listados venden únicamente las 8 ruedas sin rodamientos, aunque existen algunos packs combinados con rodamientos ABEC 5 o ABEC 7. Lee el título y las fotos del producto antes de confirmar la compra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior",
+    "radar-energy-57-62-65-ruedas-quad-exterior-analisis",
+    "radar-energy-vs-atom-pulse-ruedas-quad-exterior",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

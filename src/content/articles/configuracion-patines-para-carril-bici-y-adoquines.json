@@ -1,0 +1,221 @@
+{
+  "id": 164,
+  "slug": "configuracion-patines-para-carril-bici-y-adoquines",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Mejor Configuración de Ruedas para Adoquines y Asfalto Malo",
+  "metaDescription": "Por qué el diámetro manda más que la blandura al cruzar adoquines: soluciones reales en línea (90–110 mm 85A) y quad (65 mm 78A).",
+  "primaryKeyword": "mejores ruedas patines adoquines asfalto malo",
+  "secondaryKeywords": [
+    "mejores ruedas patines adoquines asfalto malo amazon",
+    "mejores ruedas patines adoquines asfalto malo espana",
+    "mejores ruedas patines adoquines asfalto malo opiniones",
+    "atom pulse 65mm 78a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre mejores ruedas patines adoquines asfalto malo.",
+  "amazonBrandsModels": [
+    "Atom Pulse 65mm 78A",
+    "Rollerblade Hydrogen 110mm 85A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "90–110 mm (línea) / 65 mm (quad)",
+    "durometer": "85A SHR (línea) / 78A (quad)",
+    "skateType": "Patines en línea y quad urbanos",
+    "bearingStandard": "608 (eje 8 mm)",
+    "idealSurface": "Adoquines, asfalto roto y carril bici"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1552,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cruzar adoquines y asfalto en mal estado, el diámetro de la rueda manda mucho más que la blandura del uretano. En patines en línea, una configuración 3×110 mm o 4×90 mm con dureza 85A de alto rebote supera las juntas sin trabarse, mientras que bajar a 78A–80A en ruedas de 80 mm solo genera arrastre y desgaste prematuro. En patines quad de 4 ruedas, la combinación ganadora son ruedas de 65 mm y 78A con pisada ancha.",
+  "comparisonTable": {
+    "caption": "Comparativa de configuraciones según el estado del pavimento urbano",
+    "headers": [
+      "Configuración",
+      "Tipo de Patín",
+      "Dureza Ideal",
+      "Paso por Adoquines",
+      "Velocidad y Desgaste"
+    ],
+    "rows": [
+      [
+        "4×80 mm",
+        "En línea freeskate",
+        "85A SHR",
+        "Vibración alta; exige postura en tijera",
+        "Aceleración rápida, desgaste medio"
+      ],
+      [
+        "4×90 mm",
+        "En línea urbano / ruta",
+        "85A SHR",
+        "Muy bueno; puentea juntas medianas",
+        "Excelente equilibrio agilidad-inercia"
+      ],
+      [
+        "3×110 mm (Triskate)",
+        "En línea triskate",
+        "85A–86A SHR",
+        "Sobresaliente; supera grietas y baldosas",
+        "Inercia máxima, gran duración"
+      ],
+      [
+        "65 mm × 37 mm (Quad)",
+        "Patines de 4 ruedas",
+        "78A uretano blando",
+        "Muy cómodo gracias a su pisada ancha",
+        "Menor velocidad punta, alta absorción"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Hydrogen 110mm 85A",
+      "badge": "Referencia en Línea 110 mm",
+      "bestFor": "Patinadores en línea con guía triskate que ruedan sobre asfalto rugoso y tramos de adoquín",
+      "diameterOrSize": "110 mm",
+      "durometerOrSpec": "85A Premium Formula",
+      "discipline": "Freeskate y rutas urbanas",
+      "priceRange": "65–80 €/$ (pack de 6)",
+      "keySpecs": [
+        "Diámetro de 110 mm que reduce el ángulo de ataque ante juntas",
+        "Uretano 85A fabricado en EE. UU. con alto rebote",
+        "Núcleo rígido con nervios internos para transferir empuje",
+        "Compatible con rodamientos 608 estándar"
+      ],
+      "pros": [
+        "Mantiene la inercia sobre asfalto granulado sin frenarse",
+        "Desgaste muy uniforme incluso tras sesiones largas en ciudad",
+        "Absorbe vibraciones mejor que ruedas genéricas 88A"
+      ],
+      "cons": [
+        "Requiere guía triskate compatible con 110 mm",
+        "Precio superior al de ruedas básicas de serie"
+      ],
+      "analysis": "La Rollerblade Hydrogen 110mm 85A demuestra por qué el diámetro grande combinado con uretano de calidad resuelve mejor el asfalto roto que una rueda pequeña y blanda. Su perfil elíptico corta el viento y permite mantener el ritmo sobre carril bici rugoso o losetas con separación entre juntas. Gracias a la fórmula 85A de alto rebote, no se hunde bajo el peso del patinador ni genera sensación chiclosa en subidas, convirtiéndose en el estándar de referencia para rutas urbanas exigentes.",
+      "queryES": "Rollerblade Hydrogen 110mm 85A ruedas patines",
+      "queryUS": "Rollerblade Hydrogen 110mm 85A inline skate wheels"
+    },
+    {
+      "name": "Atom Pulse 65mm 78A",
+      "badge": "Estándar Quad Exterior",
+      "bestFor": "Patinadores en patines de 4 ruedas que circulan por aceras irregulares, parques y adoquines",
+      "diameterOrSize": "65 mm × 37 mm",
+      "durometerOrSpec": "78A con tecnología Hollow Core",
+      "discipline": "Quad calle y paseo",
+      "priceRange": "40–55 €/$ (pack de 4)",
+      "keySpecs": [
+        "Diámetro de 65 mm, el máximo habitual sin rozar la bota",
+        "Dureza 78A diseñada para absorber rugosidad",
+        "Núcleo hueco (Hollow Core) que aligera el conjunto",
+        "Ancho de 37 mm para máxima estabilidad lateral"
+      ],
+      "pros": [
+        "Filtra de forma notable el traqueteo en las plantas de los pies",
+        "Pasa por encima de chinas pequeñas y grietas de acera",
+        "Núcleo ligero pese a su gran volumen de uretano"
+      ],
+      "cons": [
+        "Menos ágil para giros cerrados o baile técnico",
+        "En algunos patines quad con plancha baja puede exigir ajustar ejes"
+      ],
+      "analysis": "En patines de 4 ruedas la geometría es distinta a la de línea, y aquí las Atom Pulse 65mm 78A marcan la pauta para sobrevivir a pavimentos castigados. Sus 65 mm de altura permiten rodar sobre uniones de losas sin que el patín se clave de golpe, mientras que el ancho de 37 mm ofrece una base muy noble para principiantes y patinadores de ruta. El uretano 78A amortigua la vibración antes de que llegue a los tobillos.",
+      "queryES": "Atom Pulse 65mm 78A ruedas patines quad",
+      "queryUS": "Atom Pulse 65mm 78A quad roller skate wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-diametro-manda-sobre-blandura",
+      "heading": "Por qué el diámetro manda más que la blandura en adoquines",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al sufrir vibraciones en los pies es buscar ruedas de 78A u 80A en patines en línea de 80 mm. La física del rodamiento demuestra que el ángulo de ataque frente a un obstáculo depende directamente del radio de la rueda: una rueda de 110 mm toca el borde de un adoquín mucho más arriba de su eje que una de 80 mm, lo que le permite rodar por encima en lugar de chocar frontalmente.",
+        "Cuando montas uretano demasiado blando (78A) en un patín en línea para adulto, el peso concentrado sobre cuatro puntos estrechos deforma la huella de contacto. Esto multiplica la resistencia a la rodadura, hace que los patines se sientan pesados y provoca que los trozos de uretano se arranquen con facilidad al rozar aristas vivas de piedra."
+      ],
+      "bullets": [
+        "Mayor diámetro = menor ángulo de choque contra grietas, juntas de dilatación y ramas pequeñas.",
+        "En línea, 85A de alto rebote (SHR) ofrece mejor compromiso que 78A porque recupera su forma al instante.",
+        "En quad, al tener huella plana y ancha de 32–40 mm, el peso se reparte más y sí conviene bajar a 78A."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Pasar de 80 mm a 110 mm en patines en línea reduce drásticamente la caída de la rueda dentro de las juntas entre adoquines, ahorrando hasta un 30 % de esfuerzo en tramos urbanos irregulares."
+      }
+    },
+    {
+      "id": "configuraciones-en-linea-4x90-y-3x110",
+      "heading": "Configuraciones recomendadas en patines en línea: 4×90 mm vs 3×110 mm",
+      "level": 2,
+      "paragraphs": [
+        "Si tu ruta diaria mezcla carril bici con asfalto antiguo, placas de granito o adoquines, cambiar de una guía 4×80 mm a una 4×90 mm o a un chasis triskate 3×110 mm transforma por completo la experiencia. La configuración 4×90 mm mantiene cuatro puntos de apoyo, lo que aporta un extra de estabilidad en descensos y frenadas en T, y sigue siendo suficientemente manejable en ciudad.",
+        "Por su parte, el formato 3×110 mm con guía corta (alrededor de 243–255 mm) combina una maniobrabilidad sorprendentemente ágil con ruedas gigantes que devoran el asfalto rugoso. Si ya tienes una bota rígida con anclaje estándar de 165 mm o Trinity, cambiar únicamente la guía y las ruedas es una mejora directa sin comprar patines nuevos."
+      ],
+      "bullets": [
+        "4×80 mm: válido si solo cruzas tramos cortos de adoquín, usando postura en tijera y peso en talones.",
+        "4×90 mm: ideal para rutas mixtas de 10 a 25 km con pavimento irregular y bajadas pronunciadas.",
+        "3×110 mm: la opción reina para adoquines continuos, aceras de baldosa y asfalto muy grueso."
+      ]
+    },
+    {
+      "id": "soluciones-en-patines-quad-de-4-ruedas",
+      "heading": "Qué montar en patines quad (4 ruedas) para sobrevivir al asfalto roto",
+      "level": 2,
+      "paragraphs": [
+        "En patines de 4 ruedas no existe la posibilidad de montar diámetros de 100 mm, por lo que la estrategia cambia: se busca el máximo diámetro compatible con la plancha (62 mm o 65 mm) junto a una dureza blanda de 78A y un perfil ancho. La goma blanda actúa como una suspensión pasiva que absorbe el impacto continuo de cada junta.",
+        "Ten en cuenta que al pasar de una rueda de 57 mm a una de 65 mm en quad, el centro de gravedad sube 4 milímetros y aumenta ligeramente el riesgo de mordida de rueda (wheel bite) contra la suela de la bota si llevas los ejes muy sueltos. Comprueba que quede al menos 3–5 mm de margen libre al inclinar los trucks al máximo."
+      ],
+      "bullets": [
+        "65 mm × 37–40 mm en 78A: máxima comodidad en asfalto granulado y losetas con relieve.",
+        "62 mm × 32 mm en 78A: mejor equilibrio si además quieres hacer giros cerrados o cruces en la calle.",
+        "Evita ruedas de 85A o más duras si tu prioridad son adoquines; transmitirán toda la vibración a tus rodillas."
+      ]
+    },
+    {
+      "id": "tecnica-de-paso-y-mantenimiento",
+      "heading": "Técnica de paso por adoquines y cuidados tras rodar en mal firme",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con las mejores ruedas, la postura marca la diferencia entre pasar fluido o tropezar. Al aproximarte a una zona de adoquines, adelanta un pie medio patín respecto al otro (posición en tijera), flexiona bien las rodillas y lleva el peso ligeramente hacia los talones para que la puntera no se clave si una rueda encuentra un escalón.",
+        "Mantén los tornillos de los ejes revisados con fijador de roscas medio, ya que la vibración constante del asfalto malo tiende a aflojar los pasadores. También conviene rotar las ruedas con mayor frecuencia porque el pavimento abrasivo desgasta el canto interior más rápido que un carril bici liso."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si notas un hormigueo molesto en la planta del pie tras cruzar adoquines, añade unas plantillas deportivas de gel o espuma EVA de 3 mm bajo el botín; junto a ruedas 85A SHR o 78A quad reducirán la fatiga de inmediato."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor poner ruedas 78A en patines en línea para el asfalto malo?",
+      "answer": "No es recomendable para adultos en patines en línea. Una rueda de 78A u 80A en formato estrecho de línea se aplasta bajo el peso corporal, frena tu avance y se degrada rápido en asfalto abrasivo. Es mucho más efectivo usar dureza 85A de alto rebote con mayor diámetro (90 mm o 110 mm)."
+    },
+    {
+      "question": "¿Puedo poner ruedas de 90 mm o 110 mm en mis patines actuales?",
+      "answer": "Depende de la guía o chasis que lleves. Cada guía tiene un diámetro máximo grabado en el aluminio; una guía de 4×80 mm no admite ruedas de 90 mm porque chocarían entre sí. Sin embargo, si tu bota tiene anclaje desmontable de 165 mm o Trinity, puedes sustituir la guía completa por una de 4×90 mm o 3×110 mm."
+    },
+    {
+      "question": "¿Qué diámetro quad es más seguro para aceras con grietas?",
+      "answer": "El diámetro de 65 mm combinado con dureza 78A (como Atom Pulse o Moxi Gummy) es el más seguro para aceras rotas y adoquines. Su mayor altura supera mejor las juntas y su pisada ancha evita que la rueda quede atrapada en rendijas longitudinales."
+    },
+    {
+      "question": "¿Los rodamientos ABEC influyen en pasar mejor los adoquines?",
+      "answer": "Los rodamientos no absorben vibraciones ni cambian el paso sobre obstáculos. Lo importante en calles con polvo y arenilla es usar rodamientos sellados con tapa de goma desmontable (como 608-2RS) y limpiarlos si ruedan bajo humedad."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

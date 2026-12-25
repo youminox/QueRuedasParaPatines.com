@@ -1,0 +1,211 @@
+{
+  "id": 54,
+  "slug": "por-que-necesitas-8-ruedas-y-16-rodamientos-en-quad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-quad",
+  "title": "Packs de 4 vs 8 Ruedas Quad: Evita el Error Más Común",
+  "metaDescription": "Por qué marcas como Radar, Atom y Moxi venden packs de 4 unidades, cuántos rodamientos 608 necesitas y por qué tener un juego extra montado ahorra horas.",
+  "primaryKeyword": "cuantas ruedas y rodamientos llevan patines quad",
+  "secondaryKeywords": [
+    "cuantas ruedas y rodamientos llevan patines quad amazon",
+    "cuantas ruedas y rodamientos llevan patines quad espana",
+    "cuantas ruedas y rodamientos llevan patines quad opiniones",
+    "radar energy 62mm 78a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre cuantas ruedas y rodamientos llevan patines quad.",
+  "amazonBrandsModels": [
+    "Radar Energy 62mm 78A",
+    "Bones Reds"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "57–65 mm (quad)",
+    "durometer": "78A exterior / 92A–101A pista",
+    "skateType": "Patines de 4 ruedas (Quad)",
+    "bearingStandard": "16 rodamientos 608 (2 por rueda)",
+    "idealSurface": "Asfalto, carril bici y pista cubierta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1444,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un par completo de patines quad (4 ruedas por bota) necesita exactamente 8 ruedas y 16 rodamientos estándar 608 (dos rodamientos por cada rueda, uno en cada cara del núcleo). El error más frecuente al comprar online es pedir solo una caja porque marcas como Radar, Atom o Moxi venden muchas de sus ruedas en packs de 4 unidades y los rodamientos suelen venir en cajas de 8 para monopatín.",
+  "comparisonTable": {
+    "caption": "Desglose exacto de piezas necesarias para montar un par completo de patines quad",
+    "headers": [
+      "Componente",
+      "Cantidad por rueda",
+      "Total por patín",
+      "Total para el par",
+      "Formato habitual en tienda"
+    ],
+    "rows": [
+      [
+        "Ruedas Quad",
+        "1 unidad",
+        "4 ruedas",
+        "8 ruedas",
+        "Packs de 4 (necesitas 2 packs) o packs de 8"
+      ],
+      [
+        "Rodamientos (608)",
+        "2 unidades",
+        "8 rodamientos",
+        "16 rodamientos",
+        "Cajas de 8 (skate) o cajas de 16 (patines)"
+      ],
+      [
+        "Separadores (Spacers)",
+        "0 o 1 (opcional en quad)",
+        "4 unidades",
+        "8 unidades",
+        "Bolsas de 4 u 8 (si el núcleo es compatible)"
+      ],
+      [
+        "Tuercas de eje (Locknuts)",
+        "1 unidad",
+        "4 tuercas",
+        "8 tuercas",
+        "Packs de 4 u 8 (rosca 5/16\" / 8 mm o 7 mm)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Radar Energy 62mm 78A",
+      "badge": "Top Ruedas Quad Exterior",
+      "bestFor": "Patinadores quad que salen a calle y asfalto y buscan suavidad en baches y grietas",
+      "diameterOrSize": "62 mm × 32 mm",
+      "durometerOrSpec": "78A Uretano exterior",
+      "discipline": "Quad Calle / Paseo / Urbano",
+      "priceRange": "32–38 €/$ (pack de 4)",
+      "keySpecs": [
+        "Tamaño intermedio de 62 mm ideal para estabilidad y agilidad",
+        "Dureza blanda 78A que absorbe piedritas y asfalto rugoso",
+        "Núcleo Micro Hub rígido que evita deformaciones al girar",
+        "Se venden en packs de 4 unidades (debes añadir 2 packs al carrito)"
+      ],
+      "pros": [
+        "Deslizamiento suave y silencioso sobre aceras y carril bici",
+        "Ancho de 32 mm que permite cruzar los pies sin que choquen las ruedas",
+        "Disponibles en varios colores para combinar por eje"
+      ],
+      "cons": [
+        "Al venderse en paquetes de 4, el precio de portada en Amazon puede confundir",
+        "No incluyen rodamientos"
+      ],
+      "analysis": "Las Radar Energy 62 mm 78A son el ejemplo perfecto de por qué hay que leer la ficha técnica antes de pulsar el botón de compra. La marca las comercializa en cajas de 4 unidades pensando en quienes combinan dos colores en el mismo patín o reemplazan solo un eje gastado. Si vas a renovar tus patines por completo para salir a rodar por asfalto, recuerda seleccionar cantidad 2 en el carrito para reunir las 8 ruedas necesarias. Su fórmula de uretano 78A transforma cualquier patín quad rígido en un crucero cómodo capaz de pasar sobre juntas de dilatación sin frenarse.",
+      "queryES": "Radar Energy 62mm 78A ruedas quad",
+      "queryUS": "Radar Energy 62mm 78A roller skate wheels"
+    },
+    {
+      "name": "Bones Reds",
+      "badge": "Rodamientos Más Fiables",
+      "bestFor": "Montar un segundo juego de ruedas completo y cambiar de exterior a pista en 5 minutos",
+      "diameterOrSize": "608 (8 mm × 22 mm × 7 mm)",
+      "durometerOrSpec": "Skate Rated + Speed Cream",
+      "discipline": "Quad / Línea / Skate",
+      "priceRange": "22–42 €/$ (8 o 16 uds)",
+      "keySpecs": [
+        "Disponibles en pack individual de 8 o pack doble de 16 unidades",
+        "Escudo rojo removible para limpieza rápida",
+        "Compatible con el 95% de ejes quad modernos de 8 mm",
+        "Giro suave desde el primer uso sin periodo largo de rodaje"
+      ],
+      "pros": [
+        "Tener 16 rodamientos dedicados por cada juego de ruedas ahorra muchísimo tiempo",
+        "Precio contenido para equipar dos juegos de ruedas distintos",
+        "Fácil mantenimiento en casa"
+      ],
+      "cons": [
+        "La caja roja clásica trae 8 unidades: verifica que compras el pack de 16",
+        "No compatible con ejes antiguos de 7 mm sin adaptador"
+      ],
+      "analysis": "Cuando tienes un juego de ruedas blandas para calle y otro juego duro para pista cubierta o skatepark, sacar los 16 rodamientos a mano cada fin de semana termina dañando los escudos y quitándote las ganas de patinar. Comprar un juego de 16 Bones Reds para dejarlos instalados de forma permanente en tus segundas ruedas es la mejor inversión práctica en patinaje quad: solo necesitas desenroscar ocho tuercas con tu llave y estarás listo para cambiar de superficie.",
+      "queryES": "Bones Reds 16 pack rodamientos patines",
+      "queryUS": "Bones Reds 16 pack roller skate bearings"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-venden-en-packs-de-4",
+      "heading": "Por qué las marcas quad venden las ruedas en packs de 4 unidades",
+      "level": 2,
+      "paragraphs": [
+        "Si vienes del mundo del patín en línea o estás comprando tu primer recambio quad, es muy fácil llevarte una sorpresa al abrir el paquete y ver solo cuatro ruedas. La razón es una costumbre arraigada en la industria del roller derby y el quad americano: marcas como Radar, Atom, Moxi o Sure-Grip empaquetan sus ruedas de cuatro en cuatro.",
+        "Esta presentación permite a los patinadores combinar durezas diferentes en el mismo patín (por ejemplo, ruedas más adherentes en la parte interior para empujar y más duras en el exterior para deslizar en derby) o simplemente mezclar dos colores distintos sin gastar el doble. Sin embargo, para un montaje estándar completo siempre necesitarás añadir dos unidades del pack de 4 a tu cesta."
+      ],
+      "bullets": [
+        "Packs de 4 ruedas: habituales en Radar Energy, Atom Pulse, Moxi Gummy y ruedas de derby.",
+        "Packs de 8 ruedas: frecuentes en kits completos de iniciación o marcas como Chaya e Impala.",
+        "Comprueba siempre la fotografía de la caja y la descripción: 'Set of 4' significa medio par."
+      ],
+      "callout": {
+        "label": "Checklist Antes de Pagar",
+        "text": "Multiplica mentalmente antes de confirmar el pedido: 2 patines × 4 ruedas = 8 ruedas en total. Y 8 ruedas × 2 caras = 16 rodamientos en total."
+      }
+    },
+    {
+      "id": "por-que-cada-rueda-lleva-dos-rodamientos",
+      "heading": "Por qué necesitas 16 rodamientos y qué medida usar (8 mm vs 7 mm)",
+      "level": 2,
+      "paragraphs": [
+        "Cada rueda de patín apoya sobre el eje metálico del truck mediante dos rodamientos insertados a presión por ambos lados del núcleo (uno en la cara externa visible y otro en la cara interna que mira hacia la plancha). Trabajar con dos puntos de apoyo distribuye la carga lateral cuando te inclinas y evita que la rueda baile sobre el tornillo.",
+        "En más del 90% de los patines quad actuales (Riedell, Moxi, Chaya, Impala, Sure-Grip, Rookie), el eje mide 8 milímetros de grosor y utiliza el estándar universal 608. La única excepción importante son algunas planchas clásicas de patinaje artístico tradicional (como Roll-Line o ciertos modelos antiguos europeos) que emplean ejes de 7 milímetros y requieren rodamientos 627."
+      ],
+      "bullets": [
+        "Eje de 8 mm (estándar moderno): rodamiento 608 (agujero interior de 8 mm).",
+        "Eje de 7 mm (artístico clásico europeo): rodamiento 627 (agujero interior de 7 mm).",
+        "Si compras rodamientos de skate (Bones, Bronson, Spitfire), recuerda que la caja estándar trae 8: necesitas 2 cajas."
+      ]
+    },
+    {
+      "id": "ventaja-segundo-juego-montado",
+      "heading": "Por qué tener un juego extra de ruedas ya montado ahorra horas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos patinadores empiezan cambiando las ruedas entre semana y el fin de semana usando los mismos 16 rodamientos. Al principio parece buena idea ahorrar dinero, pero extraer 16 rodamientos incrustados en uretano blando (que suele agarrar el acero con mucha fuerza) y volver a prensarlos en otro juego exige tiempo, fuerza en los dedos y paciencia.",
+        "Además, hacer palanca con el propio eje del patín una y otra vez puede doblar los escudos protectores de los rodamientos o desgastar las roscas del truck. Dejar unas ruedas de calle (78A) con sus propios 16 rodamientos montados y unas ruedas de pista o skatepark (92A–98A) con otro juego propio convierte el cambio de escenario en una tarea limpia de menos de cinco minutos."
+      ],
+      "bullets": [
+        "Evitas dañar los escudos y jaulas de los rodamientos al sacarlos constantemente.",
+        "Reduces el riesgo de estropear el asiento de plástico de los núcleos.",
+        "Cambias de asfalto a pista cubierta con solo una llave de 1/2 pulgada (13 mm)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular tu pedido completo sin equivocarte",
+    "paragraphs": [
+      "Antes de comprar ruedas nuevas para tus patines quad, revisa tres datos en la ficha del producto: el número de unidades por paquete (4 u 8), el diámetro máximo que admite tu plancha sin rozar la suela (en botas planas de derby o sin tacón suele ser 62 mm máximo; en botas con tacón caben 65 mm) y si tus ejes son de 8 mm estándar.",
+      "Si es tu primer cambio de ruedas de calle, una combinación ganadora y sin complicaciones consiste en pedir dos packs de Radar Energy 62 mm 78A (8 ruedas en total) junto con un pack de 16 rodamientos Bones Reds. Así conservarás tus ruedas originales intactas con sus propios rodamientos por si algún día entras a patinar en interior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar ruedas con diferente dureza en el mismo patín?",
+      "answer": "Sí, es muy común en roller derby y patinaje técnico combinar 4 ruedas más blandas en el interior y 4 más firmes en el exterior, siempre que todas tengan exactamente el mismo diámetro en milímetros para que las cuatro puntas apoyen a la vez."
+    },
+    {
+      "question": "¿Los patines quad necesitan separadores (spacers) entre los rodamientos?",
+      "answer": "No siempre son obligatorios en quad porque muchas ruedas de patín de 4 ruedas tienen un tope interno moldeado en el propio núcleo. Sin embargo, si el núcleo es hueco y al apretar la tuerca notas que la rueda se frena, sí debes instalar separadores de 8 mm."
+    },
+    {
+      "question": "¿Qué pasa si compro una sola caja de 8 rodamientos por error?",
+      "answer": "Solo podrás montar 4 ruedas (un único patín). Tendrás que pedir una segunda caja de 8 unidades o reutilizar 8 de los rodamientos viejos en el otro patín de forma temporal, aunque no es recomendable mezclar rodamientos muy desgastados con nuevos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior",
+    "radar-energy-57-62-65-ruedas-quad-exterior-analisis",
+    "radar-energy-vs-atom-pulse-ruedas-quad-exterior",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

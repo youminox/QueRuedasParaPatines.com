@@ -1,0 +1,184 @@
+{
+  "id": 110,
+  "slug": "como-sacar-rodamientos-ruedas-patines-sin-extractor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodamientos-frenos-herramientas",
+  "title": "Cómo Sacar Rodamientos de las Ruedas sin Dañarlos",
+  "metaDescription": "Método seguro usando el propio eje del patín o un extractor en T, cómo lidiar con separadores flotantes de 8 mm y cómo asentarlos a fondo al montar.",
+  "primaryKeyword": "como sacar rodamientos ruedas patines sin herramienta",
+  "secondaryKeywords": [
+    "como sacar rodamientos ruedas patines sin herramienta amazon",
+    "como sacar rodamientos ruedas patines sin herramienta espana",
+    "como sacar rodamientos ruedas patines sin herramienta opiniones",
+    "rollerblade blade tool pro"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como sacar rodamientos ruedas patines sin herramienta.",
+  "amazonBrandsModels": [
+    "Rollerblade Blade Tool Pro",
+    "Sonic Pro Skate Tool"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "Rodamientos 608 / 627 (22×7 mm)",
+    "durometer": "Separadores de 6 mm y 8 mm",
+    "skateType": "Patines en línea, triskates y quad",
+    "bearingStandard": "ISO 608 / ISO 627",
+    "idealSurface": "Mantenimiento en taller doméstico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1263,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sacar rodamientos de las ruedas sin extractor especializado, utiliza el propio tornillo o eje de 8 mm del patín (o un eje de skate): introduce la punta apenas 4–5 mm hasta apoyar solo en el anillo interior del primer rodamiento y haz palanca lateral suave apoyando sobre el borde del núcleo, nunca sobre el escudo de goma. Si llevas separadores de 6 mm con escalón, simplemente empuja con la llave Allen desde el lado contrario.",
+  "comparisonTable": {
+    "caption": "Métodos seguros para extraer rodamientos según el tipo de separador de tu patín",
+    "headers": [
+      "Tipo de separador / eje",
+      "Método recomendado sin prensa",
+      "Qué NO debes hacer nunca",
+      "Dificultad"
+    ],
+    "rows": [
+      [
+        "Separador de 6 mm con escalón",
+        "Empujar el separador hacia un lado con llave Allen de 4 mm",
+        "Golpear con martillo directamente sobre el rodamiento",
+        "Muy fácil (sale por empuje directo)"
+      ],
+      [
+        "Separador flotante de 8 mm (tubo liso)",
+        "Palanca suave con eje de 8 mm o extractor gancho",
+        "Apoyar un destornillador fino sobre la tapa protectora",
+        "Media (el separador bloquea el paso recto)"
+      ],
+      [
+        "Núcleo de aluminio o competición muy justo",
+        "Extractor tipo gancho en T (Blade Tool / Sonic Tool)",
+        "Forzar en frío con destornillador plano contra el aluminio",
+        "Media-Alta (requiere tracción centrada)"
+      ],
+      [
+        "Patines Quad (sin separador interno)",
+        "Palanca suave usando el eje de la plancha (truck)",
+        "Dejar caer las bolas al doblar la jaula interna",
+        "Muy fácil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Blade Tool Pro",
+      "badge": "Extractor Integrado Compacto",
+      "bestFor": "Extraer rodamientos con separador flotante de 8 mm sin doblar tapas ni dañar núcleos",
+      "diameterOrSize": "Allen 4 mm + Torx T25 + gancho extractor",
+      "durometerOrSpec": "Acero endurecido con mango ergonómico",
+      "discipline": "Mantenimiento Urbano / Fitness / Freeskate",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Gancho extractor lateral diseñado para enganchar el anillo interior del rodamiento",
+        "Puntas Allen 4 mm y Torx T25 para desmontar cualquier eje de patín en línea",
+        "Diseño compacto desmontable para llevar en mochila o riñonera",
+        "Evita rayar o mellar núcleos de plástico y aluminio"
+      ],
+      "pros": [
+        "Saca rodamientos atascados en segundos sin hacer fuerza brusca",
+        "No toca nunca los sellos de goma ni los escudos metálicos",
+        "Sirve tanto para desmontar ruedas como para extraer rodamientos"
+      ],
+      "cons": [
+        "En núcleos de aluminio muy apretados requiere algo más de tracción manual que una prensa de banco"
+      ],
+      "analysis": "Aunque es perfectamente posible sacar rodamientos usando el propio eje del patín, en ruedas con separador flotante de 8 mm y núcleo apretado la operación puede resultar pesada si tienes que limpiar 16 rodamientos. La Rollerblade Blade Tool Pro resuelve ese engorro integrando un gancho extractor en el propio cuerpo de la llave: introduces la uña metálica por el centro del rodamiento, tiras en ángulo y el rodamiento sale limpio sin haber tocado jamás el sello protector.",
+      "queryES": "Rollerblade Blade Tool Pro llave extractor rodamientos",
+      "queryUS": "Rollerblade Blade Tool Pro bearing puller"
+    },
+    {
+      "name": "Sonic Pro Skate Tool",
+      "badge": "Uso Intensivo / Taller",
+      "bestFor": "Patinadores frecuentes que cambian ruedas o limpian rodamientos cada mes",
+      "diameterOrSize": "Allen 4 mm + Torx T25 + extractor",
+      "durometerOrSpec": "Acero S2 alta dureza",
+      "discipline": "Freeskate / Triskate / Velocidad",
+      "priceRange": "18–26 €/$",
+      "keySpecs": [
+        "Mango largo en T que multiplica la palanca al extraer rodamientos duros",
+        "Punta extractora biselada que entra incluso con separadores de 8 mm justos",
+        "Llaves de acero S2 resistentes al desgaste de tornillos con fijador"
+      ],
+      "pros": [
+        "Ergonomía superior para hacer fuerza sin lastimarse la palma",
+        "Muy rápida para limpiar juegos completos de 12 o 16 rodamientos"
+      ],
+      "cons": [
+        "Más voluminosa para llevar en el bolsillo mientras patinas"
+      ],
+      "analysis": "La Sonic Pro Skate Tool está pensada para el mantenimiento en casa antes o después de rodar. Su empuñadura rígida te da un punto de apoyo firme para desclavar rodamientos que llevan meses sin salir del núcleo por culpa del polvo húmedo o la oxidación superficial, protegiendo tanto la pista interior como el alojamiento de la rueda.",
+      "queryES": "Sonic Pro Skate Tool herramienta patines",
+      "queryUS": "Sonic Pro Skate Tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-donde-apoyar-fuerza",
+      "heading": "La regla de oro: nunca toques el escudo ni las bolas al hacer palanca",
+      "level": 2,
+      "paragraphs": [
+        "El error que destruye más rodamientos en casa es meter un destornillador plano y hacer fuerza contra la tapa protectora (ya sea de goma roja/negra o de chapa metálica). En cuanto hundes la tapa medio milímetro hacia dentro, roza contra la jaula de las bolas y frena el rodamiento para siempre.",
+        "Toda la fuerza de extracción debe aplicarse exclusivamente sobre el anillo metálico interior (la pista central por donde pasa el eje) o empujando desde el lado opuesto a través del separador. Si respetas esa regla, puedes desmontar y montar los mismos rodamientos decenas de veces sin dañarlos."
+      ],
+      "bullets": [
+        "Nunca golpees un rodamiento con un martillo metálico ni uses alicates por el borde exterior.",
+        "No apliques fuerza sobre los radios finos de plástico del núcleo de la rueda."
+      ]
+    },
+    {
+      "id": "metodo-con-el-propio-eje-o-llave",
+      "heading": "Cómo sacar rodamientos sin extractor usando el propio eje o una llave Allen",
+      "level": 2,
+      "paragraphs": [
+        "El método depende directamente del tipo de separador que lleve tu rueda. Si tu patín utiliza tornillos finos de 6 mm con separador escalonado, estás de suerte: como el agujero central mide 6 mm pero el separador apoya en el rodamiento de 8 mm, basta con introducir la parte trasera de la llave Allen (o un destornillador grueso de 7 mm) por un lado de la rueda hasta apoyar en el escalón del separador y empujar firme hacia abajo sobre una mesa. El rodamiento contrario saldrá entero por pura presión recta.",
+        "Si tu patín usa ejes de 8 mm y separador flotante liso (como casi todos los freeskate y triskate), no puedes empujar desde el otro lado porque la llave pasaría de largo por el tubo de 8 mm. En ese caso, usa el propio eje del patín (o el eje de un patín quad): mete la punta del eje solo hasta la mitad del primer rodamiento, apoya la rueda plana sobre un trapo y haz una palanca suave inclinada hacia un lado. Gira la rueda 90 grados y repite; en dos o tres toques suaves el rodamiento sale sin esfuerzo."
+      ],
+      "callout": {
+        "label": "Truco con Separador 8 mm",
+        "text": "Con separadores flotantes de 8 mm, a veces puedes desplazar el tubo interior medio milímetro hacia un lado con la punta de la llave Allen para crear un pequeño escalón y empujar el rodamiento contrario desde dentro."
+      }
+    },
+    {
+      "id": "como-volver-a-montar-y-asentar-a-fondo",
+      "heading": "Cómo volver a montarlos y asegurarte de que asientan hasta el fondo",
+      "level": 2,
+      "paragraphs": [
+        "Montar un rodamiento torcido es tan peligroso para el núcleo como sacarlo mal. Coloca primero un rodamiento plano sobre el alojamiento de la rueda, presiona de forma uniforme con ambos pulgares usando el peso de tu cuerpo y comprueba que entra recto. Si el núcleo es muy duro, apoya el rodamiento sobre una superficie firme de madera, coloca la rueda encima y presiona hacia abajo con ambas manos.",
+        "Antes de meter el segundo rodamiento, no olvides introducir el separador interior por el hueco central. Luego encaja el segundo rodamiento por el lado contrario y presiona hasta que ambos anillos queden perfectamente enrasados con el asiento del núcleo. Una vez montada la rueda en la guía y apretado el eje, comprueba que gira libre durante varios segundos sin ruidos de roce."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no sale el rodamiento aunque empujo muy fuerte?",
+      "answer": "En ruedas nuevas o con núcleos de aluminio, el alojamiento tiene una tolerancia muy estrecha y la suciedad seca puede actuar como pegamento. Aplica una gota de lubricante multiusos alrededor del borde exterior, espera cinco minutos y haz palanca alternando lados poco a poco en lugar de tirar de un solo punto."
+    },
+    {
+      "question": "¿Qué hago si al sacar el rodamiento se queda el separador atascado?",
+      "answer": "El separador flotante de 8 mm queda suelto dentro de la rueda en cuanto sale el primer rodamiento; basta con volcar la rueda sobre la mano para que caiga. Si es de 6 mm y está sucio, empújalo suavemente con la llave Allen."
+    },
+    {
+      "question": "¿Hacia qué lado debe mirar el escudo si mis rodamientos solo tienen tapa por un lado (como los Bones Reds)?",
+      "answer": "La cara con el escudo protector (la tapa roja o de goma) debe quedar siempre mirando hacia el exterior de la rueda, para proteger las bolas del polvo y el agua. El lado abierto con la jaula a la vista queda protegido en el interior del núcleo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodamientos-patines-abec-ilq-bones",
+    "mejores-herramientas-kits-limpieza-patines",
+    "bones-reds-rodamientos-patines-analisis-opiniones",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

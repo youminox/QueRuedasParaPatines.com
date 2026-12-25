@@ -1,0 +1,202 @@
+{
+  "id": 38,
+  "slug": "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Qué Ruedas Llevan los Patines Oxelo MF500, FIT500 y FIT100",
+  "metaDescription": "Guía verificada de medidas máximas, ejes (6 mm vs 8 mm) y mejores recambios en Amazon para los patines Oxelo de Decathlon según tu talla.",
+  "primaryKeyword": "que ruedas llevan patines oxelo mf500 fit500",
+  "secondaryKeywords": [
+    "que ruedas llevan patines oxelo mf500 fit500 amazon",
+    "que ruedas llevan patines oxelo mf500 fit500 espana",
+    "que ruedas llevan patines oxelo mf500 fit500 opiniones",
+    "rollerblade hydrogen 80mm 85a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre que ruedas llevan patines oxelo mf500 fit500.",
+  "amazonBrandsModels": [
+    "Rollerblade Hydrogen 80mm 85A",
+    "Rollerblade Supreme 80mm 85A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "76 mm / 80 mm / 110 mm",
+    "durometer": "80A (FIT) – 85A/86A (MF500/MF900)",
+    "skateType": "Patines Oxelo Decathlon",
+    "bearingStandard": "608 (eje 8 mm en MF / 6–8 mm en FIT)",
+    "idealSurface": "Asfalto urbano y carril bici"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1077,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los patines Oxelo MF500 llevan de serie 4 ruedas de 80 mm (86A) en guías de 243 mm (tallas 40–47) o 4 ruedas de 76 mm en tallas 35–39 (guía de 231 mm, aunque admite hasta 80 mm muy justo en algunas versiones). Los Oxelo FIT500 montan 80 mm (80A, máximo 84 mm en guías modernas) y los FIT100 usan 76 mm (80A). Todos emplean rodamientos estándar 608.",
+  "comparisonTable": {
+    "caption": "Tabla de compatibilidad de ruedas para los principales patines Oxelo de Decathlon",
+    "headers": [
+      "Modelo Oxelo",
+      "Rueda de serie",
+      "Dureza original",
+      "Diámetro máximo",
+      "Tipo de eje / Rodamiento"
+    ],
+    "rows": [
+      [
+        "Oxelo MF500 (Tallas 40–47)",
+        "4×80 mm",
+        "86A",
+        "80 mm",
+        "Eje 8 mm / Rodamiento 608"
+      ],
+      [
+        "Oxelo MF500 (Tallas 35–39)",
+        "4×76 mm",
+        "86A",
+        "76 mm (80 mm según lote 231 mm)",
+        "Eje 8 mm / Rodamiento 608"
+      ],
+      [
+        "Oxelo MF900",
+        "3×110 mm",
+        "86A",
+        "110 mm",
+        "Eje 8 mm / Rodamiento 608"
+      ],
+      [
+        "Oxelo FIT500",
+        "4×80 mm",
+        "80A",
+        "84 mm (según guía aluminio)",
+        "Eje 8 mm / Rodamiento 608"
+      ],
+      [
+        "Oxelo FIT100",
+        "4×76 mm",
+        "80A",
+        "80 mm (verificar puente guía)",
+        "Eje 6 mm o 8 mm / 608"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Hydrogen 80mm 85A (Pack 8 uds)",
+      "badge": "Mejor Mejora para MF500",
+      "bestFor": "Patinadores de MF500 y FIT500 que buscan más agarre, rebote y duración",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "85A · Uretano SHR USA",
+      "discipline": "Freeskate / Urbano",
+      "priceRange": "65–80 €/$",
+      "keySpecs": [
+        "Uretano de altísimo rebote fabricado en Estados Unidos",
+        "Núcleo hueco reforzado con excelente transferencia de energía",
+        "Perfil urbano equilibrado para derrapes y giros rápidos"
+      ],
+      "pros": [
+        "Mejora drástica en velocidad y agarre frente a las ruedas de serie Oxelo",
+        "Desgaste uniforme y vida útil muy larga en asfalto rugoso"
+      ],
+      "cons": [
+        "Precio cercano a la mitad del valor de unos FIT500",
+        "Se venden sin rodamientos ni separadores"
+      ],
+      "analysis": "Cambiar las ruedas originales de unos Oxelo MF500 por un juego de Rollerblade Hydrogen 80 mm 85A transforma por completo el tacto del patín. Aunque la dureza de serie de Oxelo es 86A, el uretano de las Hydrogen ofrece mucho mayor rebote (efecto muelle en cada zancada) y un agarre más predecible en asfalto liso o pasos de cebra sin sacrificar resistencia a la abrasión.",
+      "queryES": "Rollerblade Hydrogen 80mm 85A pack 8 ruedas",
+      "queryUS": "Rollerblade Hydrogen 80mm 85A 8 pack"
+    },
+    {
+      "name": "Rollerblade Supreme 80mm 85A (Pack 8 uds)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Sustitución económica fiable para MF500 y FIT500",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "85A · Perfil estándar",
+      "discipline": "Urbano / Fitness",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Excelente equilibrio entre agarre, dureza y coste por rueda",
+        "Compatible con todos los rodamientos estándar 608",
+        "Disponible en 80 mm, 84 mm y 110 mm (para MF900)"
+      ],
+      "pros": [
+        "Muy superior en fluidez a las ruedas blandas 80A del FIT500",
+        "Precio contenido para cambiar las 8 ruedas de golpe"
+      ],
+      "cons": [
+        "Menor rebote puro que las Hydrogen en sprints"
+      ],
+      "analysis": "Si usas unos Oxelo FIT500 o MF500 para rutas semanales y quieres un recambio duradero sin gastar 75 euros, las Rollerblade Supreme 85A son la opción más equilibrada. En el FIT500, pasar de la goma blanda original 80A a unas Supreme 85A evita que las ruedas se cuadren en pocas semanas y alarga la vida útil al doble.",
+      "queryES": "Rollerblade Supreme 80mm 85A pack 8 ruedas",
+      "queryUS": "Rollerblade Supreme 80mm 85A 8 pack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "oxelo-mf500-cuidado-con-la-talla",
+      "heading": "Oxelo MF500: la diferencia clave según tu talla de pie",
+      "level": 2,
+      "paragraphs": [
+        "El Oxelo MF500 es uno de los patines freeskate de iniciación más populares, pero muchos usuarios cometen el error de comprar ruedas de 80 mm sin mirar la longitud de su guía. Decathlon monta dos chasis distintos según el número de bota.",
+        "De la talla 40 a la 47, el MF500 equipa una guía de aluminio de 243 mm preparada para 4 ruedas de 80 mm. Sin embargo, entre las tallas 35 y 39, la guía es más corta (231 mm) y viene de fábrica con ruedas de 76 mm. Antes de comprar 80 mm para una talla pequeña, mide la separación entre ejes: en guías de 231 mm el máximo real de montaje limpio suele ser 76 mm."
+      ],
+      "bullets": [
+        "Tallas 35–39: guía de 231 mm con ruedas de 76 mm de serie.",
+        "Tallas 40–47: guía de 243 mm con ruedas de 80 mm de serie."
+      ],
+      "callout": {
+        "label": "Truco de Verificación",
+        "text": "Mira el lateral de la rueda actual o de la propia guía metálica de tus Oxelo: casi siempre lleva grabado el diámetro exacto (por ejemplo '4x80mm' o 'MAX 84mm')."
+      }
+    },
+    {
+      "id": "oxelo-fit500-y-fit100-medidas-y-mejora",
+      "heading": "Oxelo FIT500 y FIT100: por qué mejorar la dureza 80A",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos fitness FIT500 y FIT100 salen de fábrica con ruedas bastante blandas (80A). Esta dureza está pensada para transmitir poco vibrado al principio, pero en adultos de más de 70 kg o sobre asfalto rugoso se desgastan con rapidez y frenan el deslizamiento.",
+        "El FIT500 lleva 4×80 mm y su guía de aluminio suele admitir hasta 84 mm (verifica el grabado en el chasis). El FIT100 lleva 4×76 mm en guía composite; puedes cambiar a ruedas de 76 mm u 80 mm (si la guía indica MAX 80 mm) con dureza 84A–85A para ganar mucha fluidez y durabilidad."
+      ]
+    },
+    {
+      "id": "ejes-y-separadores-que-necesitas-saber",
+      "heading": "Ejes, rodamientos y separadores: compatibilidad al cambiar ruedas",
+      "level": 2,
+      "paragraphs": [
+        "Todas las gamas actuales MF500, MF900 y FIT500 utilizan rodamientos estándar 608 y tornillos pasantes de 8 mm de diámetro. Esto significa que cualquier rueda estándar de patines en línea del mercado encaja sin adaptadores.",
+        "Eso sí, ten mucho cuidado al desmontar las ruedas viejas para no perder los separadores metálicos (spacers) que van dentro del núcleo entre ambos rodamientos. Si montas un modelo FIT antiguo con tornillo fino de 6 mm y casquillo reductor, conserva exactamente esos casquillos originales para reutilizarlos en tus ruedas nuevas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el recambio exacto para tus Oxelo",
+    "paragraphs": [
+      "Revisa primero el lateral de tu guía para confirmar el diámetro máximo (76, 80, 84 o 110 mm). Si buscas velocidad y longevidad en tu MF500, el salto a Rollerblade Hydrogen 80 mm 85A es la mejor actualización posible y te servirá incluso si en el futuro cambias de patín.",
+      "Para un FIT100 o FIT500 de uso ocasional en carril bici, unas Rollerblade Supreme o Powerslide Infinity en 84A–85A ofrecen un rodar mucho más vivo que las gomas originales sin castigar el presupuesto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner ruedas de 84 mm en unos Oxelo MF500?",
+      "answer": "No. La guía estándar de 243 mm del MF500 tiene los puentes y ejes diseñados para un diámetro máximo de 80 mm. Una rueda de 84 mm tocaría con la vecina o con la base de la bota."
+    },
+    {
+      "question": "¿Las ruedas nuevas vienen con rodamientos incluidos?",
+      "answer": "Por norma general no. Los packs de ruedas de marcas como Rollerblade, Hyper o Powerslide incluyen solo las ruedas (8 o 4 unidades). Debes reutilizar tus rodamientos y separadores actuales o comprar un pack nuevo por separado."
+    },
+    {
+      "question": "¿Qué ruedas usa el Oxelo MF900 de 3 ruedas?",
+      "answer": "El Oxelo MF900 monta 3 ruedas de 110 mm con dureza 86A por patín (6 ruedas en total). Puedes reemplazarlas por cualquier rueda estándar de 110 mm como Rollerblade Hydrogen 110 o Matter Image."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "que-ruedas-llevan-patines-fr-skates-frx-fr3-fr1",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

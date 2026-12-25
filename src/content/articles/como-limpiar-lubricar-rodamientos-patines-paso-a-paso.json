@@ -1,0 +1,218 @@
+{
+  "id": 33,
+  "slug": "como-limpiar-lubricar-rodamientos-patines-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodamientos-frenos-herramientas",
+  "title": "Cómo Limpiar y Lubricar Rodamientos de Patines Paso a Paso",
+  "metaDescription": "Guía de taller para desmontar escudos, desengrasar con alcohol isopropílico o cítrico, secar sin óxido y aplicar 2 gotas de aceite sintético.",
+  "primaryKeyword": "como limpiar y lubricar rodamientos patines",
+  "secondaryKeywords": [
+    "como limpiar y lubricar rodamientos patines amazon",
+    "como limpiar y lubricar rodamientos patines espana",
+    "como limpiar y lubricar rodamientos patines opiniones",
+    "bones bearing cleaner unit"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como limpiar y lubricar rodamientos patines.",
+  "amazonBrandsModels": [
+    "Bones Bearing Cleaner Unit",
+    "Bones Speed Cream"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "Rodamientos 608 (22×8×7 mm)",
+    "durometer": "Alcohol isopropílico + aceite sintético",
+    "skateType": "Patines en línea y Quad",
+    "bearingStandard": "608Z / 608RS / 608-2RS",
+    "idealSurface": "Mantenimiento en casa (15–20 min)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1196,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar rodamientos de patines sin oxidarlos, retira los escudos de goma con un alfiler, sumerge los rodamientos en alcohol isopropílico (99%) o limpiador cítrico dentro de un bote agitador durante 30–60 segundos, sécalos por completo con papel absorbente y secador de pelo en frío/tibio, aplica exactamente 2 gotas de lubricante sintético como Bones Speed Cream y vuelve a colocar los escudos.",
+  "comparisonTable": {
+    "caption": "Qué líquidos usar y cuáles evitar al limpiar y lubricar rodamientos 608",
+    "headers": [
+      "Producto / Sustancia",
+      "Función",
+      "¿Recomendado?",
+      "Motivo técnico"
+    ],
+    "rows": [
+      [
+        "Alcohol isopropílico 99%",
+        "Desengrasante",
+        "Sí (Muy recomendado)",
+        "Disuelve grasa vieja y se evapora sin dejar agua ni residuos"
+      ],
+      [
+        "Limpiador cítrico específico",
+        "Desengrasante",
+        "Sí (Recomendado)",
+        "Eficaz con grasa densa; aclarar o secar bien tras el lavado"
+      ],
+      [
+        "Agua y jabón",
+        "Limpieza",
+        "No",
+        "Oxida las pistas y bolas de acero en cuestión de minutos"
+      ],
+      [
+        "WD-40 multiusos clásico",
+        "Desplazador humedad",
+        "No como lubricante",
+        "Disuelve el aceite existente y deja el rodamiento seco al poco tiempo"
+      ],
+      [
+        "Bones Speed Cream",
+        "Lubricante final",
+        "Sí (Estándar)",
+        "Aceite sintético de baja viscosidad; 2 gotas protegen sin frenar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bones Bearing Cleaner Unit",
+      "badge": "Herramienta Imprescindible",
+      "bestFor": "Lavar juegos completos de rodamientos rápido y sin que choquen entre sí",
+      "diameterOrSize": "Capacidad 8 rodamientos 608",
+      "durometerOrSpec": "HDPE resistente a disolventes",
+      "discipline": "Mantenimiento En línea y Quad",
+      "priceRange": "16–22 €/$",
+      "keySpecs": [
+        "Vástago central con arandelas separadoras para 8 rodamientos",
+        "Botella hermética resistente a alcohol isopropílico y cítricos",
+        "Reutilizable indefinidamente"
+      ],
+      "pros": [
+        "Evita tener que pescar rodamientos sueltos de un frasco sucio",
+        "El líquido circula libremente entre bolas y jaula"
+      ],
+      "cons": [
+        "No incluye el líquido limpiador"
+      ],
+      "analysis": "Si limpias tus rodamientos un par de veces al año, el Bones Bearing Cleaner Unit convierte una tarea engorrosa en un proceso limpio de diez minutos. Al mantener los 8 rodamientos separados en su eje, el desengrasante arrastra la arenilla sin que las piezas se golpeen.",
+      "queryES": "Bones Bearing Cleaner limpiador rodamientos",
+      "queryUS": "Bones Bearings Cleaning Unit"
+    },
+    {
+      "name": "Bones Speed Cream",
+      "badge": "Lubricante Sintético",
+      "bestFor": "Lubricar rodamientos limpios para conseguir giro silencioso y rápida aceleración",
+      "diameterOrSize": "15 ml (cuentagotas)",
+      "durometerOrSpec": "Aceite sintético baja fricción",
+      "discipline": "Mantenimiento En línea y Quad",
+      "priceRange": "10–15 €/$",
+      "keySpecs": [
+        "Bote con aplicador de gota precisa",
+        "Reduce fricción térmica y protege frente a humedad leve",
+        "Rinde para más de 20 limpiezas completas"
+      ],
+      "pros": [
+        "No espesa ni atrapa polvo en exceso como las grasas densas",
+        "Seguro para jaulas de nylon y bolas de acero o cerámica"
+      ],
+      "cons": [
+        "Requiere volver a aplicar si patinas bajo lluvia intensa"
+      ],
+      "analysis": "Aplicar el lubricante correcto es igual de importante que limpiar bien. Con Bones Speed Cream basta con dejar caer dos gotas sobre las bolas de cada rodamiento antes de cerrar el escudo para recuperar la suavidad de fábrica.",
+      "queryES": "Bones Speed Cream lubricante rodamientos",
+      "queryUS": "Bones Speed Cream bearing lubricant"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-1-extraer-ruedas-y-rodamientos",
+      "heading": "Paso 1: Desmontar ruedas y extraer los rodamientos sin dañar los escudos",
+      "level": 2,
+      "paragraphs": [
+        "Suelta los tornillos de las ruedas con una llave Allen de 4 mm, Torx T25 o vaso de 1/2\" (en patines quad) y limpia primero el exterior de las ruedas con un trapo seco para no meter tierra dentro durante el desmontaje.",
+        "Para sacar los rodamientos, utiliza el extractor de tu multiherramienta o introduce la punta del propio eje del patín hasta apoyar en el aro interior del rodamiento y haz palanca suave hacia un lado. Nunca apoyes la herramienta sobre la tapa de goma o metal porque la deformarás."
+      ],
+      "bullets": [
+        "Guarda los separadores (spacers) en un cuenco aparte para no perder ninguno.",
+        "Si tus rodamientos tienen escudo de goma solo por un lado (como Bones Reds), fíjate en su orientación."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si tus rodamientos son de tipo 608ZZ con tapas metálicas fijadas por un clip en C casi invisible, puedes sacar el clip con una aguja fina; si van sellados a presión sin clip (no desmontables), no los fuerces: límpialos por fuera o sustitúyelos cuando fallen."
+      }
+    },
+    {
+      "id": "paso-2-retirar-escudos-y-desengrasar",
+      "heading": "Paso 2: Retirar escudos de goma y desengrasar en el bote",
+      "level": 2,
+      "paragraphs": [
+        "Con la punta de un alfiler o cúter fino, levanta con suavidad el borde interior del escudo de goma (donde toca el aro central) hasta que salte sin doblarse. Limpia los escudos aparte con un paño húmedo en alcohol y déjalos secar sobre papel.",
+        "Coloca los rodamientos abiertos en el vástago del Bones Bearing Cleaner (o en un frasco de cristal), cubre con alcohol isopropílico al 99% o limpiador cítrico y agita enérgicamente durante 30 a 60 segundos. Si el líquido sale muy negro, haz un segundo aclarado rápido con alcohol limpio."
+      ],
+      "bullets": [
+        "No dejes las jaulas de nylon sumergidas en disolventes agresivos (como acetona) durante horas porque pueden reblandecerse.",
+        "Gira cada rodamiento entre los dedos tras sacarlo: si notas un clic o arenilla, repite el lavado."
+      ],
+      "callout": null
+    },
+    {
+      "id": "paso-3-secado-total-sin-oxido",
+      "heading": "Paso 3: Secado inmediato para evitar la oxidación",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto el rodamiento queda completamente desengrasado, el acero queda desnudo y expuesto a la humedad ambiental. Saca los rodamientos sobre papel absorbente, golpea suavemente para expulsar restos de líquido y usa un secador de pelo en aire tibio o frío durante 2 minutos.",
+        "No hagas girar el rodamiento a toda velocidad en seco soplando con aire comprimido industrial, ya que la fricción metal contra metal sin lubricante puede rayar las pistas internas."
+      ],
+      "bullets": [
+        "Asegúrate de que no quede ni una gota de líquido en la jaula antes de lubricar."
+      ],
+      "callout": null
+    },
+    {
+      "id": "paso-4-lubricar-2-gotas-y-montar",
+      "heading": "Paso 4: Lubricar con 2 gotas exactas y volver a montar",
+      "level": 2,
+      "paragraphs": [
+        "Aplica exactamente 2 gotas de aceite sintético (como Bones Speed Cream) directamente sobre las bolas de cada rodamiento. Gíralo suavemente con la mano cuatro o cinco vueltas para repartir la película de aceite por toda la pista.",
+        "Vuelve a presionar los escudos de goma hasta que encajen planos, introduce los rodamientos en las ruedas sin olvidar el separador central y aprieta los ejes con firmeza pero sin aplastar los escudos."
+      ],
+      "bullets": [
+        "Echar demasiado aceite no hace que ruede mejor: el exceso saldrá por los lados y pegará polvo de la calle en la primera salida.",
+        "Si un rodamiento sigue sonando áspero tras limpiarlo y lubricarlo, tiene una bola picada por óxido o golpe: cámbialo."
+      ],
+      "callout": null
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo limpiar y cuándo es mejor comprar rodamientos nuevos",
+    "paragraphs": [
+      "Unos rodamientos decentes de 20 a 30 €/$ (como Bones Reds o Rollerblade SG7/ILQ-7) pueden durar varios años si los limpias cada 3 o 4 meses o inmediatamente después de rodar por suelo húmedo. No los limpies en exceso si giran suaves: cada desmontaje desgasta ligeramente el ajuste del escudo.",
+      "Sin embargo, si patinaste bajo lluvia y dejaste pasar semanas hasta que apareció óxido marrón en las bolas, ninguna limpieza devolverá la suavidad original porque el metal ya estará picado. En ese caso, lo más práctico es sustituir el juego por unos Bones Reds nuevos y reservar el kit de limpieza para mantenerlos impecables desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mis rodamientos giran más despacio recién lubricados?",
+      "answer": "Es completamente normal durante los primeros 10 minutos. Un rodamiento seco sin grasa gira libre en el aire pero se destruye con tu peso; al añadir aceite nuevo existe una mínima resistencia viscosa inicial que se asienta en cuanto sales a patinar unos metros."
+    },
+    {
+      "question": "¿Puedo usar aceite de máquina de coser o aceite 3 en 1?",
+      "answer": "No es lo ideal. Muchos aceites domésticos tienen poca estabilidad térmica, se secan rápido o atraen demasiada suciedad. Un frasco de 15 ml de lubricante específico como Bones Speed Cream cuesta unos 10–14 €/$ y dura años."
+    },
+    {
+      "question": "¿Qué hago si mis rodamientos tienen tapas metálicas sin clip y no se pueden abrir?",
+      "answer": "Si llevan tapas metálicas prensadas (608ZZ sellados), puedes sumergirlos enteros en alcohol isopropílico, agitar, dejar escurrir muy bien boca abajo y aplicar aceite por la rendija entre la tapa y el aro interior, dejando que penetre por gravedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodamientos-patines-abec-ilq-bones",
+    "mejores-herramientas-kits-limpieza-patines",
+    "bones-reds-rodamientos-patines-analisis-opiniones",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

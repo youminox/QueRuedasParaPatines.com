@@ -1,0 +1,240 @@
+{
+  "id": 69,
+  "slug": "bones-speed-cream-lubricante-rodamientos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "rodamientos-frenos-herramientas",
+  "title": "Bones Speed Cream: Análisis del Lubricante Sintético",
+  "metaDescription": "Por qué el aceite sintético de baja viscosidad Bones Speed Cream evita el agarrotamiento de rodamientos mejor que WD-40 o aceites espesos, y cómo aplicarlo.",
+  "primaryKeyword": "bones speed cream lubricante rodamientos",
+  "secondaryKeywords": [
+    "bones speed cream lubricante rodamientos amazon",
+    "bones speed cream lubricante rodamientos espana",
+    "bones speed cream lubricante rodamientos opiniones",
+    "bones speed cream"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para comparar y comprar bones speed cream lubricante rodamientos en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Bones Speed Cream",
+    "Bones Bearing Cleaner Unit",
+    "Sonic Bio-Lube"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "Frasco cuentagotas de 15 ml (1/2 oz)",
+    "durometer": "Aceite sintético de baja viscosidad",
+    "skateType": "Patines en línea, quad y skate",
+    "bearingStandard": "Compatible con 608 y 688 (acero y cerámica)",
+    "idealSurface": "Todo tipo de superficies tras limpieza"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1644,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Bones Speed Cream es un lubricante sintético de baja viscosidad formulado específicamente para rodamientos de patinaje (608 y 688). A diferencia del WD-40 —que es un desplazador de humedad y disolvente que reseca las pistas— o de las grasas espesas que frenan la rueda, Speed Cream reduce la fricción interna con solo dos gotas por rodamiento, protege contra la corrosión y no se escurre a altas temperaturas.",
+  "comparisonTable": {
+    "caption": "Comparativa de lubricantes y accesorios de mantenimiento para rodamientos de patines",
+    "headers": [
+      "Producto",
+      "Base química",
+      "Viscosidad / Giro",
+      "Protección ante óxido",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Bones Speed Cream (15 ml)",
+        "Aceite sintético de alta temperatura",
+        "Muy baja (giro libre rápido)",
+        "Alta (película estable)",
+        "Velocidad, freeskate, quad y skate"
+      ],
+      [
+        "Sonic Bio-Lube",
+        "Aceite biodegradable sintético",
+        "Baja-media",
+        "Media-alta",
+        "Mantenimiento ecológico frecuente"
+      ],
+      [
+        "Grasa de litio / industrial",
+        "Grasa espesa",
+        "Muy alta (frena al inicio)",
+        "Muy alta (lluvia)",
+        "Solo patinaje bajo lluvia extrema"
+      ],
+      [
+        "WD-40 multiusos clásico",
+        "Disolvente + aceite ligero",
+        "Se evapora rápido",
+        "Temporal (reseca después)",
+        "No usar como lubricante definitivo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bones Speed Cream (Frasco 15 ml / 1/2 oz)",
+      "badge": "Referencia del Sector",
+      "bestFor": "Lubricar rodamientos limpios de patines en línea, quad o skate buscando máximo deslizamiento",
+      "diameterOrSize": "15 ml (rinde para ~6 a 8 limpiezas completas de 16 rodamientos)",
+      "durometerOrSpec": "Aceite sintético alta temperatura / baja viscosidad",
+      "discipline": "Freeskate / Velocidad / Quad / Derby",
+      "priceRange": "10–14 €/$",
+      "keySpecs": [
+        "Fórmula sintética de baja fricción desarrollada por Skate One",
+        "Boquilla cuentagotas de precisión para dosificar 2 gotas exactas",
+        "Resiste altas temperaturas generadas en descensos y rutas largas",
+        "Apto para rodamientos de acero cromado, inoxidable y bolas cerámicas"
+      ],
+      "pros": [
+        "No frena la rueda recién aplicado como ocurre con la grasa densa",
+        "Cunde muchísimo: un bote pequeño dura más de un año de uso normal",
+        "Protege las pistas internas frente a la humedad ambiental"
+      ],
+      "cons": [
+        "Al ser aceite fluido, requiere relubricar cada 1–3 meses según el polvo de la ruta",
+        "El tapón puede gotear si se aprieta demasiado o se guarda tumbado"
+      ],
+      "analysis": "Bones Speed Cream lleva décadas siendo el estándar indiscutible en talleres de patinaje por una razón sencilla: consigue el equilibrio exacto entre ligereza de giro y protección mecánica. Cuando aplicas dos gotas dentro de un rodamiento recién desengrasado, el aceite se distribuye por la corona de bolas en cuestión de segundos sin crear resistencia hidráulica. Muchos patinadores cometen el error de usar aceites de máquina de coser (demasiado volátiles, se secan en dos salidas) o aceites de motor de coche (demasiado densos, atraen arenilla). Speed Cream permanece adherido a las pistas metálicas a alta velocidad y soporta sin degradarse las temperaturas de una bajada prolongada en patines de 100 o 110 mm. Eso sí, recuerda que es un aceite, no un limpiador: si lo echas sobre polvo viejo, formarás una pasta abrasiva.",
+      "queryES": "Bones Speed Cream lubricante rodamientos",
+      "queryUS": "Bones Speed Cream bearing lubricant"
+    },
+    {
+      "name": "Bones Bearing Cleaner Unit (Bote limpiador)",
+      "badge": "Compañero Obligatorio",
+      "bestFor": "Desengrasar los 8 o 16 rodamientos a la vez sin dañar las jaulas antes de aplicar Speed Cream",
+      "diameterOrSize": "Capacidad para 8 rodamientos 608 simultáneos",
+      "durometerOrSpec": "Plástico resistente a disolventes con eje espaciador",
+      "discipline": "Mantenimiento universal",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Varilla central roscada con espaciadores que separan cada rodamiento",
+        "Evita que los rodamientos choquen entre sí al agitar el bote",
+        "Compatible con alcohol isopropílico, acetona o desengrasantes cítricos",
+        "Tapa hermética antiderrames"
+      ],
+      "pros": [
+        "Ahorra muchísimo tiempo frente a limpiar rodamientos uno por uno",
+        "Permite reutilizar el disolvente filtrando los sedimentos del fondo",
+        "Evita deformar los retenes de nailon al mantener cada unidad separada"
+      ],
+      "cons": [
+        "No incluye el líquido limpiador en la caja",
+        "La tapa debe cerrarse firme para evitar evaporación del alcohol"
+      ],
+      "analysis": "Aplicar Bones Speed Cream sobre un rodamiento sucio es tirar el dinero. El complemento práctico más eficiente en Amazon es el bote limpiador oficial de Bones. Su truco está en la varilla interior con arandelas espaciadoras: colocas hasta 8 rodamientos sin sus tapas protectoras, llenas con alcohol isopropílico o limpiador cítrico y agitas durante 30 segundos. Al quedar suspendidos sin tocar el fondo, la arena y la grasa vieja caen por gravedad y los rodamientos salen listos para secarse y recibir su dosis de Speed Cream.",
+      "queryES": "Bones Bearing Cleaner Unit limpiador rodamientos",
+      "queryUS": "Bones Bearing Cleaner Unit"
+    },
+    {
+      "name": "Sonic Bio-Lube (Lubricante ecológico)",
+      "badge": "Alternativa Vegetal",
+      "bestFor": "Patinadores que prefieren una fórmula biodegradable sin derivados del petróleo",
+      "diameterOrSize": "15 ml / 30 ml",
+      "durometerOrSpec": "Aceite sintético de origen vegetal",
+      "discipline": "Fitness / Paseo / Interior",
+      "priceRange": "10–15 €/$",
+      "keySpecs": [
+        "Fórmula biodegradable y no tóxica",
+        "Viscosidad ligeramente superior al Speed Cream para mayor silencio",
+        "Apto para rodamientos 608 y 688",
+        "Envase con aplicador fino"
+      ],
+      "pros": [
+        "Reduce ligeramente el ruido metálico en rodamientos con algo de desgaste",
+        "Respetuoso con el medio ambiente y sin olor químico fuerte",
+        "Buena adherencia en climas templados"
+      ],
+      "cons": [
+        "Giro inicial marginalmente menos suelto que el Speed Cream",
+        "Menor disponibilidad en stock que Bones en Amazon España"
+      ],
+      "analysis": "Sonic Bio-Lube es la alternativa directa para quienes buscan un aceite específico de patinaje con base biodegradable. Su viscosidad es un punto más espesa que la de Bones Speed Cream, lo que lo hace muy agradable si quieres amortiguar el sonido seco de rodamientos ya rodados en rutas de fitness. Sin embargo, para velocidad pura o rodamientos cerámicos, Bones sigue ofreciendo menor resistencia al arranque.",
+      "queryES": "Sonic Bio Lube lubricante rodamientos patines",
+      "queryUS": "Sonic Bio-Lube skate bearing oil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-wd40-ni-grasa-espesa",
+      "heading": "Por qué Bones Speed Cream supera al WD-40 y a las grasas industriales",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más extendidos al escuchar un chirrido en las ruedas es rociar WD-40 multiusos directamente sobre el rodamiento. Aunque el WD-40 logra que la rueda gire rápido durante un par de horas porque disuelve la suciedad acumulada, su base es un disolvente derivado del petróleo que arrastra el lubricante real y se evapora rápido, dejando las bolas metálicas rodando en seco y acelerando el desgaste.",
+        "En el extremo opuesto está la grasa espesa (como la grasa de litio o marina). Aunque protege muy bien frente al agua, su alta viscosidad crea una resistencia constante dentro de la pista de rodadura: en patines en línea de 8 ruedas (16 rodamientos), esa resistencia acumulada se nota como si patinaras con un leve viento en contra. Bones Speed Cream resuelve ambos extremos con una película sintética fina que no se evapora y no frena."
+      ],
+      "callout": {
+        "label": "Advertencia sobre rodamientos sellados",
+        "text": "Muchos rodamientos de serie (como los SG5 o ABEC-5 económicos) traen dos escudos metálicos sellados con anillo fijo que no se pueden abrir sin doblarlos. Speed Cream está pensado para rodamientos con tapa de goma desmontable (como Bones Reds, ILQ-9 o Twincam)."
+      }
+    },
+    {
+      "id": "como-aplicar-speed-cream-paso-a-paso",
+      "heading": "Cómo limpiar y aplicar Bones Speed Cream paso a paso (sin pasarse)",
+      "level": 2,
+      "paragraphs": [
+        "Con el lubricante de patines menos es más. Echar un chorro abundante no hace que el rodamiento vaya más rápido; al contrario, el exceso rebosa por los laterales de la tapa de goma y actúa como un imán para el polvo del asfalto, creando una pasta negra en dos días.",
+        "Sigue esta rutina cada vez que notes que tus ruedas suenan secas o giran menos de 3 segundos al impulsarlas con la mano:"
+      ],
+      "bullets": [
+        "1. Retira las tapas de goma con la punta de un alfiler o cúter levantando suavemente desde el borde interior.",
+        "2. Desengrasa en un bote limpiador con alcohol isopropílico o limpiador cítrico hasta que salga transparente.",
+        "3. Seca por completo con aire o papel absorbente sin pelusas (la humedad atrapada oxida las bolas).",
+        "4. Aplica exactamente 2 gotas de Bones Speed Cream sobre las bolas en cada rodamiento.",
+        "5. Gira la pista interior con los dedos para repartir el aceite y vuelve a encajar la tapa de goma."
+      ]
+    },
+    {
+      "id": "duracion-del-frasco-y-frecuencia-mantenimiento",
+      "heading": "Cuánto rinde un frasco de 15 ml y cada cuánto relubricar",
+      "level": 2,
+      "paragraphs": [
+        "Un bote de Bones Speed Cream de 15 ml parece minúsculo cuando lo sacas del paquete, pero contiene alrededor de 300 gotas. Si usas patines de 4 ruedas por pie (16 rodamientos en total) y aplicas 2 gotas por unidad, consumes 32 gotas por mantenimiento completo. Eso equivale a unas 9 limpiezas integrales.",
+        "Para un patinador urbano que sale dos veces por semana en clima seco, eso supone entre 12 y 18 meses de mantenimiento con un solo frasco de poco más de diez euros. Si patinas en zonas costeras con salitre o en pistas con mucho polvo de tiza, te tocará repetir el proceso cada mes."
+      ]
+    },
+    {
+      "id": "compatibilidad-ceramica-y-otros-usos",
+      "heading": "Compatibilidad con rodamientos cerámicos, acero y skate",
+      "level": 2,
+      "paragraphs": [
+        "Aunque algunos fabricantes de rodamientos cerámicos permiten rodar casi en seco, las pistas internas de acero endurecido siguen necesitando una película lubricante para evitar la corrosión y reducir el ruido de alta frecuencia. Bones Speed Cream es totalmente neutro con las bolas de nitruro de silicio (Si3N4) y las jaulas de nailon.",
+        "También es válido para patines de 4 ruedas (quad), longboards, patinetes freestyle y skates tradicionales, ya que todos comparten el estándar industrial de rodamiento 608."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de Compra: ¿Merece la pena comprar Bones Speed Cream?",
+    "paragraphs": [
+      "Si tienes rodamientos de calidad con escudos de goma desmontables (Bones Reds, Super Reds, Swiss, Bronson, Wicked o Rollerblade ILQ), comprar un bote de Bones Speed Cream es la inversión más rentable de todo tu kit de mantenimiento. Alarga la vida útil de un juego de rodamientos de 30 o 60 euros durante años y te devuelve la sensación de estreno tras cada limpieza.",
+      "Solo ten en cuenta dos detalles antes de pedirlo en Amazon: primero, asegúrate de tener un disolvente adecuado (como alcohol isopropílico de 99%) para limpiar primero los rodamientos, ya que el lubricante por sí solo no elimina la arena. Segundo, si tus patines son de gama muy básica con rodamientos completamente sellados en metal por ambos lados y sin clip en C, no podrás abrirlos para aplicar las gotas de forma limpia y te convendrá antes cambiar a un set de rodamientos desmontables."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas gotas de Bones Speed Cream se ponen por rodamiento?",
+      "answer": "La dosis exacta recomendada por el fabricante es de 2 gotas por rodamiento (en dos puntos opuestos de la corona de bolas). Poner 4 o 5 gotas no mejora la velocidad y provoca que el aceite salga por los bordes atrayendo suciedad del suelo."
+    },
+    {
+      "question": "¿Puedo aplicar Speed Cream sin limpiar antes los rodamientos?",
+      "answer": "Solo como emergencia puntual si notas un rodamiento muy seco y no tienes tiempo de desmontar. Sin embargo, mezclarlo con el polvo acumulado forma una pasta abrasiva que raya las pistas internas, así que lo correcto es desengrasar antes."
+    },
+    {
+      "question": "¿Sirve Bones Speed Cream para proteger los rodamientos de la lluvia?",
+      "answer": "Protege frente a la humedad ambiental ligera, pero al ser un aceite fluido de baja viscosidad, el agua a presión de los charcos acabará lavándolo. Si patinas habitualmente bajo lluvia, es mejor usar rodamientos inoxidables o grasa densa resistente al agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-rodamientos-patines-abec-ilq-bones",
+    "mejores-herramientas-kits-limpieza-patines",
+    "bones-reds-rodamientos-patines-analisis-opiniones",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

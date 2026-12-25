@@ -1,0 +1,307 @@
+{
+  "id": 193,
+  "slug": "mejores-patines-en-linea-pies-anchos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "patines-en-linea",
+  "title": "Mejores Patines en Línea para Pies Anchos",
+  "metaDescription": "Modelos con horma generosa que evitan rozaduras y adormecimiento del empeine: Rollerblade RB Cruiser / RB 80, FR Skates FRX / FR1 y K2 Softboot.",
+  "primaryKeyword": "patines en linea para pies anchos",
+  "secondaryKeywords": [
+    "patines en linea para pies anchos amazon",
+    "patines en linea para pies anchos espana",
+    "patines en linea para pies anchos opiniones",
+    "rollerblade rb cruiser 80"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para comparar y comprar patines en linea para pies anchos en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Rollerblade RB Cruiser 80",
+    "Rollerblade RB 110 3WD",
+    "FR Skates FRX 80",
+    "FR Skates FR1 80",
+    "K2 Kinetic 80 Pro"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "80 mm (4×80) / 110 mm (3×110)",
+    "durometer": "84A–85A",
+    "skateType": "Patines urbanos y fitness de horma ancha",
+    "bearingStandard": "608 SG7 / MW7 / MW9",
+    "idealSurface": "Asfalto urbano, carril bici y rutas de ciudad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "9 min de lectura",
+  "wordCount": 1806,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores patines en línea para pies anchos o con empeine alto son el Rollerblade RB Cruiser 80 (la horma rígida más amplia del mercado), el FR Skates FRX 80 y FR1 80 (muy generosos en antepié y puente) y, en gama fitness blanda, el K2 Kinetic 80 Pro cuya bota Softboot cede lateralmente sin oprimir. Evita hormas estrechas como el Rollerblade Twister o Powerslide Next sin probar antes.",
+  "comparisonTable": {
+    "caption": "Comparativa de horma y especificaciones de los mejores patines para pies anchos",
+    "headers": [
+      "Modelo",
+      "Tipo de bota",
+      "Anchura antepié / empeine",
+      "Configuración ruedas",
+      "Disciplina",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Rollerblade RB Cruiser 80",
+        "Carcasa rígida ventilada",
+        "Muy ancha (la más amplia en hardboot)",
+        "4×80 mm 85A",
+        "Freeskate / Urbano",
+        "155–185 €/$"
+      ],
+      [
+        "FR Skates FRX 80",
+        "Carcasa rígida",
+        "Media-ancha (empeine muy alto)",
+        "4×80 mm 85A",
+        "Freeskate / Slalom",
+        "165–185 €/$"
+      ],
+      [
+        "FR Skates FR1 80",
+        "Carcasa rígida premium",
+        "Media-ancha (empeine muy alto)",
+        "4×80 mm 84A",
+        "Freeskate Pro",
+        "260–295 €/$"
+      ],
+      [
+        "Rollerblade RB 110 3WD",
+        "Carcasa rígida ventilada",
+        "Muy ancha (misma bota RB)",
+        "3×110 mm 85A",
+        "Rutas rápidas / Triskate",
+        "235–270 €/$"
+      ],
+      [
+        "K2 Kinetic 80 Pro",
+        "Softboot blanda textil",
+        "Adaptable (cede a lo ancho)",
+        "4×80 mm 80A",
+        "Fitness / Paseo",
+        "95–125 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade RB Cruiser 80",
+      "badge": "Rey para Pies Anchos",
+      "bestFor": "Pies muy anchos en dedos, juanetes o empeine alto que buscan patín urbano",
+      "diameterOrSize": "80 mm (4×80)",
+      "durometerOrSpec": "85A Urban",
+      "discipline": "Freeskate / Urbano",
+      "priceRange": "155–185 €/$",
+      "keySpecs": [
+        "Carcasa RB moldeada con la caja de dedos más ancha de Rollerblade",
+        "Guía de aluminio extruido de 243 mm (anclaje 165 mm)",
+        "Ruedas Urban 80 mm 85A y rodamientos SG7",
+        "Incluye taco de freno en la caja (sin montar)"
+      ],
+      "pros": [
+        "Elimina el adormecimiento lateral del pie y la presión en el dedo meñique",
+        "Precio muy competitivo para una bota rígida urbana indestructible",
+        "Ventilación lateral generosa y amortiguador en el talón"
+      ],
+      "cons": [
+        "Si tienes el talón muy estrecho y antepié ancho puede quedar algo suelto atrás",
+        "Carcasa algo más voluminosa estéticamente"
+      ],
+      "analysis": "El Rollerblade RB Cruiser 80 es la salvación para miles de patinadores que sufren calambres en la planta del pie o dolor agudo en el borde externo con otras marcas. Mientras la línea Twister de Rollerblade tiene una horma ceñida, la gama RB está diseñada específicamente con un volumen interno amplio desde el mediopié hasta la punta de los dedos. La carcasa rígida protege y sujeta el tobillo en saltos, giros y rutas urbanas, mientras el botín acolchado rellena el espacio sin aplastar el empeine. Además, trae taco de freno desmontable en la caja por si estás empezando y un chasis de aluminio 243 mm muy sólido.",
+      "queryES": "Rollerblade RB Cruiser 80 patines",
+      "queryUS": "Rollerblade RB Cruiser 80 inline skates"
+    },
+    {
+      "name": "FR Skates FRX 80",
+      "badge": "Mejor Empeine Alto",
+      "bestFor": "Pies anchos que buscan también opción de slalom (guía rockerable)",
+      "diameterOrSize": "80 mm (4×80)",
+      "durometerOrSpec": "85A Downtown",
+      "discipline": "Freeskate / Slalom",
+      "priceRange": "165–185 €/$",
+      "keySpecs": [
+        "Carcasa FR amplia en antepié y muy generosa en altura de empeine",
+        "Guía X2R 243 mm con tornillos excéntricos para rockering",
+        "Botín grueso muy cómodo tras el rodaje inicial",
+        "Ruedas 80 mm 85A y rodamientos MW7"
+      ],
+      "pros": [
+        "No aprieta el puente superior gracias a la apertura ancha de la carcasa",
+        "Permite hacer slalom o freeskate sin cambiar piezas"
+      ],
+      "cons": [
+        "El velcro del empeine sujeta algo menos que la hebilla micrométrica del FR1",
+        "No trae taco de freno incluido"
+      ],
+      "analysis": "La carcasa de FR Skates (compartida entre el FRX, el FR3 y el FR1) es famosa por su horma media-ancha y, sobre todo, por su gran volumen vertical en el empeine. El FRX 80 es la versión más accesible de esta plataforma: ofrece un espacio muy agradecido para pies anchos que no quieren renunciar a una respuesta precisa en giros y conos gracias a su guía rockerable X2R.",
+      "queryES": "FR Skates FRX 80 patines",
+      "queryUS": "FR Skates FRX 80 inline skates"
+    },
+    {
+      "name": "FR Skates FR1 80",
+      "badge": "Gama Alta Pie Ancho",
+      "bestFor": "Patinadores de pie ancho que buscan prestaciones profesionales duraderas",
+      "diameterOrSize": "80 mm (4×80)",
+      "durometerOrSpec": "84A Street Invaders II",
+      "discipline": "Freeskate Pro",
+      "priceRange": "260–295 €/$",
+      "keySpecs": [
+        "Misma horma amplia FR con placas de aluminio de 7 agujeros",
+        "Cierre micrométrico de 45° metálico en el empeine",
+        "Ruedas Street Invaders II 80 mm 84A y rodamientos MW9",
+        "Caña regulable en 4 posiciones"
+      ],
+      "pros": [
+        "Ajuste personalizable al milímetro sin aplastar el antepié",
+        "Calidad superior de ruedas, cierres y rodamientos"
+      ],
+      "cons": [
+        "Precio más alto que el RB Cruiser o el FRX",
+        "Botín grueso que requiere 6–8 horas de rodaje inicial"
+      ],
+      "analysis": "Si tienes el pie ancho y buscas el máximo nivel técnico posible, el FR Skates FR1 80 combina la amplitud de la carcasa FR con cierres micrométricos que permiten apretar fuerte el tobillo dejando suelta la zona delantera de los cordones. Sus placas de 7 agujeros también permiten centrar la guía perfectamente bajo pies con pisada ancha.",
+      "queryES": "FR Skates FR1 80 patines",
+      "queryUS": "FR Skates FR1 80 inline skates"
+    },
+    {
+      "name": "Rollerblade RB 110 3WD",
+      "badge": "Triskate Pie Ancho",
+      "bestFor": "Pies anchos que quieren velocidad en rutas largas sobre asfalto rugoso",
+      "diameterOrSize": "110 mm (3×110)",
+      "durometerOrSpec": "85A Supreme",
+      "discipline": "Freeskate / Rutas Largas",
+      "priceRange": "235–270 €/$",
+      "keySpecs": [
+        "Exacta misma carcasa ancha que el RB Cruiser 80",
+        "Guía 3WD de aluminio de 255 mm para tres ruedas de 110 mm",
+        "Ruedas Supreme 110 mm 85A y rodamientos SG7",
+        "Cierres de doble hebilla más cordones"
+      ],
+      "pros": [
+        "Comodidad de horma RB combinada con la velocidad de las 3×110 mm",
+        "Pasa por encima de adoquines y grietas con mínimo esfuerzo"
+      ],
+      "cons": [
+        "No recomendable para principiantes absolutos por su altura al suelo",
+        "No incluye freno de serie"
+      ],
+      "analysis": "El Rollerblade RB 110 3WD traslada la bendición de la carcasa ancha RB al mundo de las ruedas grandes de 110 mm. Es prácticamente la única opción triskate de serie verdaderamente cómoda para pies muy anchos, ideal para devorar kilómetros por ciudad sin sufrir adormecimiento plantar.",
+      "queryES": "Rollerblade RB 110 3WD patines",
+      "queryUS": "Rollerblade RB 110 3WD inline skates"
+    },
+    {
+      "name": "K2 Kinetic 80 Pro",
+      "badge": "Fitness Adaptable",
+      "bestFor": "Principiantes con pie ancho que solo buscan paseos suaves de fitness",
+      "diameterOrSize": "80 mm (4×80)",
+      "durometerOrSpec": "80A",
+      "discipline": "Fitness / Recreativo",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Bota blanda Softboot de tejido flexible lateralmente",
+        "Sistema Speed Lacing para ajustar tensión sin nudos rígidos",
+        "Chasis compuesto F.B.I. antivibración",
+        "Taco de freno incluido"
+      ],
+      "pros": [
+        "El tejido cede fácilmente en empeines altos y juanetes",
+        "Confort inmediato desde la primera salida"
+      ],
+      "cons": [
+        "No ofrece el soporte rígido de un RB Cruiser para saltos o derrapes",
+        "Ruedas 80A blandas"
+      ],
+      "analysis": "En el terreno puramente fitness y económico, la ausencia de una carcasa plástica dura en los laterales convierte al K2 Kinetic 80 Pro en una opción muy amable para pies anchos. La tela de la bota Softboot se adapta a la forma natural del antepié sin provocar rozaduras en el hueso del dedo gordo o meñique.",
+      "queryES": "K2 Kinetic 80 Pro patines",
+      "queryUS": "K2 Kinetic 80 Pro inline skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-duelen-los-pies-anchos-al-patinar",
+      "heading": "Por qué se duermen o duelen los pies anchos en patines estándar",
+      "level": 2,
+      "paragraphs": [
+        "El error clásico al tener el pie ancho es comprar una talla o dos más grandes para ganar anchura lateral. El resultado es un desastre técnico: te sobran dos centímetros por delante de los dedos, el talón baila arriba y abajo provocando ampollas, y las ruedas quedan mal centradas bajo el arco plantar.",
+        "Cuando una carcasa es demasiado estrecha, comprime los huesos metatarsianos entre sí, pinza los nervios plantares y provoca ese hormigueo o ardor insoportable a los 15 minutos de patinar. La solución real no es subir de talla en un patín estrecho, sino elegir directamente un modelo fabricado sobre una horma ancha."
+      ],
+      "bullets": [
+        "Nunca compres un número más largo solo para ganar ancho; busca hormas anchas en tu talla exacta en cm.",
+        "Las marcas de horma estrecha habituales a evitar son Rollerblade Twister, Powerslide Next y Roces M12.",
+        "Las marcas y gamas generosas son Rollerblade RB (Cruiser / 110), FR Skates (FRX / FR3 / FR1) y K2 Softboot."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Si ya tienes unos patines ligeramente estrechos en un punto concreto (como un juanete), puedes ablandar localmente la carcasa de plástico con una pistola de calor y empujar desde dentro con el mango redondeado de un destornillador (heat molding puntual)."
+      }
+    },
+    {
+      "id": "trucos-de-cordones-y-plantillas",
+      "heading": "Trucos de cordones y plantillas para liberar el empeine sin cambiar de patín",
+      "level": 2,
+      "paragraphs": [
+        "Incluso dentro de una horma generosa como la de FR Skates o Rollerblade RB, la forma de pasar los cordones cambia drásticamente la presión sobre el empeine. Si sientes hormigueo en la parte superior del pie, salta un par de ojales justo encima de la zona dolorida creando una 'ventana' paralela con el cordón antes de seguir atando hacia el tobillo.",
+        "También puedes sustituir las plantillas gruesas de serie por unas plantillas deportivas finas y planas, o usar calcetines de patinaje finos sin costuras gruesas en el empeine para ganar esos dos milímetros extra de volumen interno."
+      ],
+      "bullets": [
+        "Usa la técnica de atado en ventana (window lacing) sobre empeines altos.",
+        "Aprieta fuerte la carraca de 45° y la caña superior para fijar el talón, pero deja el cordón delantero relajado.",
+        "En botas rígidas con botín extraíble, ten paciencia las primeras 5 sesiones mientras la espuma se comprime."
+      ]
+    },
+    {
+      "id": "carcasa-rigida-vs-softboot-en-pies-anchos",
+      "heading": "Carcasa rígida ancha vs. Softboot: cuál conviene más según tu uso",
+      "level": 2,
+      "paragraphs": [
+        "Muchos patinadores con pie ancho dudan entre una bota blanda textil (Softboot) y una carcasa rígida ancha como el RB Cruiser. La bota blanda cede rápidamente al ancho del pie, pero si pesas más de 80–85 kg o patinas fuerte, el propio pie ancho tiende a desbordar lateralmente sobre una base blanda.",
+        "Una carcasa rígida diseñada con horma ancha (RB Cruiser o FRX/FR1) contiene el pie lateralmente manteniendo las ruedas perfectamente verticales bajo tu tobillo, lo que reduce muchísimo la fatiga del arco plantar en rutas de más de media hora."
+      ],
+      "bullets": [
+        "Softboot (K2 Kinetic 80 Pro): mejor para paseos suaves y pies muy sensibles.",
+        "Hardboot ancho (Rollerblade RB Cruiser / FRX 80): mejor sujeción, más durabilidad y cero cansancio en el arco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía definitiva para elegir patines si tienes el pie ancho",
+    "paragraphs": [
+      "Mide siempre tanto el largo como el ancho de tu pie apoyado en el suelo al final del día. Si buscas un patín urbano versátil, duradero y apto para aprender o hacer rutas exigentes, el Rollerblade RB Cruiser 80 es la apuesta más segura por su incomparable amplitud en la puntera.",
+      "Si además de pie ancho tienes el empeine muy alto o te interesa probar el slalom entre conos, la familia FR Skates (FRX 80 para presupuesto ajustado, FR1 80 para gama alta) ofrece el mejor volumen vertical. Y si solo quieres paseos relajados por carril bici sin complicaciones, el K2 Kinetic 80 Pro te dará confort instantáneo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el patín en línea más ancho del mercado?",
+      "answer": "Dentro de las botas rígidas urbanas, la gama RB de Rollerblade (RB Cruiser 80, RB 80 Pro y RB 110 3WD) tiene la horma más ancha en antepié y dedos, seguida muy de cerca por la carcasa clásica de FR Skates (FRX, FR3, FR1)."
+    },
+    {
+      "question": "¿Debo comprar una talla más si tengo el pie ancho?",
+      "answer": "No es recomendable subir de talla en patines estrechos porque te quedará espacio sobrante en la punta y perderás control. Es mucho mejor comprar tu talla exacta en centímetros dentro de un modelo de horma ancha como el RB Cruiser."
+    },
+    {
+      "question": "¿Los patines Powerslide sirven para pies anchos?",
+      "answer": "La mayoría de modelos populares de Powerslide (como el Next o el Imperial) tienen hormas estrechas o medias-estrechas. Dentro de Powerslide, únicamente gamas específicas como el Zoom tienen algo más de amplitud, pero siguen siendo más estrechos que un RB Cruiser."
+    },
+    {
+      "question": "¿Cuánto cede el botín de unos patines rígidos a lo ancho?",
+      "answer": "La espuma del botín interno suele ceder entre 3 y 5 mm en anchura tras unas 6–10 horas de patinaje, pero la carcasa exterior de plástico no estira por sí sola. Si al probarlos en casa sientes dolor agudo en un hueso lateral sin moverte, necesitas un modelo más ancho."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patines-en-linea-adultos-amazon",
+    "mejores-patines-infantiles-extensibles-ninos",
+    "mejores-patines-en-linea-principiantes",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

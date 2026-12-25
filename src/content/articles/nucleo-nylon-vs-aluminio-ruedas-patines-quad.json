@@ -1,0 +1,187 @@
+{
+  "id": 78,
+  "slug": "nucleo-nylon-vs-aluminio-ruedas-patines-quad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-quad",
+  "title": "Núcleo de Nylon vs Aluminio en Ruedas Quad y Derby",
+  "metaDescription": "Diferencias de peso, rigidez en curvas rápidas y respuesta de empuje entre ruedas sin núcleo, núcleo de nylon y núcleo mecanizado de aluminio.",
+  "primaryKeyword": "nucleo nylon vs aluminio ruedas quad",
+  "secondaryKeywords": [
+    "nucleo nylon vs aluminio ruedas quad amazon",
+    "nucleo nylon vs aluminio ruedas quad espana",
+    "nucleo nylon vs aluminio ruedas quad opiniones",
+    "atom poison savant"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre nucleo nylon vs aluminio ruedas quad.",
+  "amazonBrandsModels": [
+    "Atom Poison Savant",
+    "Radar Energy 62mm 78A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "57 mm – 62 mm",
+    "durometer": "84A – 101A",
+    "skateType": "Patines de 4 ruedas (quad, derby y pista)",
+    "bearingStandard": "608 (asiento rígido en aluminio o nylon)",
+    "idealSurface": "Pista cubierta, derby, skatepark y calle"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1139,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El núcleo (hub) es el centro rígido sobre el que se moldea el uretano de una rueda quad. Las ruedas con núcleo de aluminio mecanizado ofrecen la máxima rigidez en curvas rápidas y aceleración instantánea —eliminando cualquier flexión bajo patinadores pesados o en roller derby—, mientras que las de núcleo de nylon son más ligeras, económicas y absorben mejor las vibraciones en exterior. Las ruedas sin núcleo (todo uretano) priorizan la amortiguación sobre la velocidad.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de tipos de núcleo en ruedas de patines quad y derby",
+    "headers": [
+      "Tipo de núcleo",
+      "Rigidez lateral en giro",
+      "Peso / Aceleración",
+      "Comodidad / Absorción",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Sin núcleo (Uretano sólido / Hollow)",
+        "Baja (flexa el cuerpo)",
+        "Media-alta en peso",
+        "Máxima amortiguación",
+        "Asfalto rugoso y paseo exterior (78A)"
+      ],
+      [
+        "Núcleo de Nylon / Composite",
+        "Media-alta",
+        "Muy ligero (arranque ágil)",
+        "Equilibrada (filtra vibración)",
+        "Iniciación, pista, baile y derby medio"
+      ],
+      [
+        "Núcleo de Aluminio mecanizado",
+        "Máxima (cero deformación)",
+        "Medio (máxima transferencia)",
+        "Seca (transmite todo el suelo)",
+        "Roller derby competitivo, velocidad y patinadores +80 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Atom Poison Savant (Núcleo híbrido moldeado)",
+      "badge": "Híbrida de Pista y Derby",
+      "bestFor": "Patinadores de roller derby o pista cubierta resbaladiza que buscan buen agarre sin perder velocidad de empuje",
+      "diameterOrSize": "59 mm × 38 mm",
+      "durometerOrSpec": "84A con núcleo Savant sobredimensionado",
+      "discipline": "Roller Derby / Pista cubierta / Exterior liso",
+      "priceRange": "42–55 €/$ (pack 4)",
+      "keySpecs": [
+        "Núcleo Savant sobredimensionado de nylon reforzado que aumenta la velocidad",
+        "Labio moldeado que mantiene el agarre de la goma 84A en curvas cerradas",
+        "Peso muy reducido por rueda frente a las Poison originales",
+        "Excelente tracción en pistas de cemento pulido o madera"
+      ],
+      "pros": [
+        "Combina agarre de rueda blanda 84A con aceleración rápida gracias al núcleo grande",
+        "Mucho más ligera que una rueda de aluminio equivalente",
+        "No se deforma al apoyar los cantos en bloqueos de derby"
+      ],
+      "cons": [
+        "No tiene la rigidez absoluta de un núcleo de aluminio CNC en patinadores muy pesados",
+        "El uretano 84A se desgasta rápido si se usa a diario en asfalto abrasivo"
+      ],
+      "analysis": "La serie Atom Poison Savant demuestra hasta dónde puede llegar un núcleo de nylon bien diseñado. Al agrandar el diámetro del núcleo rígido y reducir el espesor de uretano alrededor, la rueda reduce la deformación elástica al empujar y acelera con mucha más alegría que las ruedas sin núcleo, conservando la comodidad y el agarre característicos del compuesto 84A.",
+      "queryES": "Atom Poison Savant ruedas quad",
+      "queryUS": "Atom Poison Savant quad wheels"
+    },
+    {
+      "name": "Radar Energy 62mm 78A (Núcleo Micro-Hub)",
+      "badge": "Exterior Confort",
+      "bestFor": "Paseos urbanos en asfalto y aceras donde la prioridad es filtrar baches y rugosidad",
+      "diameterOrSize": "62 mm × 32 mm",
+      "durometerOrSpec": "78A con núcleo Micro-Hub de nylon",
+      "discipline": "Calle / Paseo exterior",
+      "priceRange": "34–44 €/$ (pack 4)",
+      "keySpecs": [
+        "Pequeño núcleo rígido central rodeado de gran volumen de uretano 78A",
+        "Perfil estrecho de 32 mm para giros ágiles en calle",
+        "Asiento preciso para rodamientos 608",
+        "Excelente absorción de grietas y piedras pequeñas"
+      ],
+      "pros": [
+        "Comodidad sobresaliente sobre asfalto roto",
+        "El micro-núcleo evita que el rodamiento baile tras muchos kilómetros",
+        "Muy ligera para su diámetro"
+      ],
+      "cons": [
+        "No apta para velocidad pura en pista ni frenadas laterales agresivas de derby",
+        "Demasiado blanda para baile o giros en cemento pulido"
+      ],
+      "analysis": "En exterior ocurre exactamente lo contrario que en derby: aquí no quieres un núcleo gigante rígido, sino mucho espesor de uretano blando que haga de neumático. Las Radar Energy 62 utilizan un micro-núcleo de nylon únicamente para garantizar que los rodamientos queden alineados y no se salgan, dejando el resto del volumen al uretano 78A.",
+      "queryES": "Radar Energy 62mm 78A ruedas quad",
+      "queryUS": "Radar Energy 62mm 78A outdoor wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hace-el-nucleo-en-una-rueda-quad",
+      "heading": "Qué función cumple el núcleo en una rueda quad y por qué cambia tu empuje",
+      "level": 2,
+      "paragraphs": [
+        "Cuando empujas lateralmente para acelerar o tomas una curva cerrada en pista, tu peso corporal comprime el uretano de la rueda contra el suelo. Si toda la rueda es de goma maciza (sin núcleo), parte de tu fuerza muscular se pierde deformando el propio bloque de goma en lugar de impulsarte hacia delante.",
+        "El núcleo rígido actúa como la llanta de un coche: sostiene los rodamientos perfectamente paralelos, impide que la rueda se achate bajo carga lateral y transfiere la fuerza del pie directamente a la banda de rodadura. Cuanto más grande y rígido sea el núcleo, más rápida y reactiva se siente la rueda."
+      ],
+      "callout": {
+        "label": "Asiento de rodamientos",
+        "text": "Otra ventaja práctica del núcleo rígido (especialmente de aluminio) es que mantiene la tolerancia exacta de 22 mm del alojamiento 608. En ruedas muy blandas sin núcleo, los rodamientos pueden acabar cogiendo holgura al sacarlos y meterlos."
+      }
+    },
+    {
+      "id": "ventajas-e-inconvenientes-nucleo-nylon",
+      "heading": "Núcleo de nylon o composite: ligereza, precio y absorción",
+      "level": 2,
+      "paragraphs": [
+        "El núcleo de nylon reforzado con fibra es el estándar en el 80 % de las ruedas modernas de pista, skatepark y roller derby de gama media. Su principal virtud es el peso: un juego de 8 ruedas con núcleo de nylon pesa bastante menos que uno de aluminio, lo que se nota en arrancadas, saltos y sesiones largas.",
+        "Además, el nylon posee una mínima flexibilidad elástica que filtra las vibraciones de suelos algo rugosos y cuesta prácticamente la mitad que una rueda de aluminio CNC. Solo muestra sus límites cuando un patinador de más de 85 kg realiza empujes laterales explosivos en derby o velocidad: ahí el nylon puede ceder unas décimas de milímetro y generar un ligero arrastre."
+      ]
+    },
+    {
+      "id": "cuando-compensa-pagar-por-nucleo-aluminio",
+      "heading": "Cuándo compensa invertir en núcleo mecanizado de aluminio",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas con núcleo de aluminio anodizado (como las Radar Halo Alloy, Roll-Line Helium/Giottos o Bont Evolve) son el tope de gama en pista cubierta y roller derby de competición. El metal no flexa absolutamente nada bajo carga: en cuanto inclinas el patín para un crossover o un frenazo en plow stop, la respuesta es instantánea y milimétrica.",
+        "También ayudan a disipar mejor el calor en rodamientos durante sesiones de velocidad intensa y permiten usar compuestos de uretano algo más blandos sin que la rueda se sienta esponjosa. ¿El inconveniente? Su precio (fácilmente el doble), su mayor dureza de tacto ante cualquier imperfección del suelo y el cuidado al extraer rodamientos para no arañar el asiento metálico."
+      ],
+      "bullets": [
+        "Elige aluminio si compites en roller derby, pesas más de 80 kg o haces velocidad en pista limpia.",
+        "Elige nylon si patinas en skatepark, baile, paseo urbano o buscas la mejor relación calidad-precio.",
+        "Elige micro-núcleo o sin núcleo si ruedas exclusivamente por asfalto rugoso con dureza 78A."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es más difícil meter y sacar rodamientos en ruedas con núcleo de aluminio?",
+      "answer": "Sí, el aluminio no cede al presionar como el nylon o el uretano. Conviene usar una prensa de rodamientos (bearing press) o hacer palanca con mucho cuidado y nunca golpear el rodamiento con un martillo, para no marcar el borde metálico del alojamiento."
+    },
+    {
+      "question": "¿Las ruedas con núcleo de aluminio duran más que las de nylon?",
+      "answer": "El núcleo de aluminio es prácticamente eterno, pero lo que se gasta de una rueda es el uretano exterior. Al no deformarse el núcleo, el desgaste del uretano suele ser más uniforme, aunque la vida útil total depende sobre todo de la calidad y dureza del poliuretano."
+    },
+    {
+      "question": "¿Se puede usar núcleo de aluminio para patinar por la calle?",
+      "answer": "Técnicamente puedes montarlo, pero no es recomendable en asfalto rugoso: transmite todas las vibraciones directamente a la planta del pie y los baches pueden dañar los rodamientos o el propio borde del núcleo si el perfil de goma es fino."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior",
+    "radar-energy-57-62-65-ruedas-quad-exterior-analisis",
+    "radar-energy-vs-atom-pulse-ruedas-quad-exterior",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": 62,
+  "slug": "freno-delantero-fijo-bolt-on-vs-ajustable-rosca-quad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patines-cuatro-ruedas",
+  "title": "Freno Delantero Fijo vs Ajustable en Patines Quad",
+  "metaDescription": "Diferencias clave entre toe stops de tornillo fijo (bolt-on), rosca métrica europea y rosca imperial 5/8 pulgada, y cómo regular su altura ideal.",
+  "primaryKeyword": "freno fijo vs ajustable rosca patines quad",
+  "secondaryKeywords": [
+    "freno fijo vs ajustable rosca patines quad amazon",
+    "freno fijo vs ajustable rosca patines quad espana",
+    "freno fijo vs ajustable rosca patines quad opiniones",
+    "chaya cherry bomb"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre freno fijo vs ajustable rosca patines quad.",
+  "amazonBrandsModels": [
+    "Chaya Cherry Bomb",
+    "Gumball Toe Stops"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "Rosca 5/8\" / Métrica / Bolt-on",
+    "durometer": "Caucho natural 75A–85A",
+    "skateType": "Patines de 4 ruedas (Quad)",
+    "bearingStandard": "Tuerca 15/16\" o Allen 5 mm",
+    "idealSurface": "Asfalto, cemento y pista"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1363,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los frenos delanteros (toe stops) fijos tipo bolt-on se sujetan con un tornillo central a una altura única no regulable y suelen montarse en patines quad básicos. En cambio, los frenos ajustables de rosca permiten regular la altura exacta según el tamaño de tus ruedas y tu estilo; existen en rosca imperial de 5/8\" (la más común en Moxi, Sure-Grip, Chaya y Riedell modernos) y en rosca métrica europea (habitual en planchas artísticas clásicas como Roll-Line).",
+  "comparisonTable": {
+    "caption": "Comparativa de los tres sistemas de freno delantero en patines quad",
+    "headers": [
+      "Tipo de Freno",
+      "Sistema de Fijación",
+      "Ajuste de Altura",
+      "Planchas Compatibles"
+    ],
+    "rows": [
+      [
+        "Fijo (Bolt-on)",
+        "Tornillo central pasante (5/16\")",
+        "No (altura fija)",
+        "Patines básicos de iniciación (Impala básicos, Rookie)"
+      ],
+      [
+        "Ajustable Imperial (5/8\")",
+        "Vástago roscado grueso + tuerca/abrazadera",
+        "Sí (libre en altura)",
+        "Moxi, Sure-Grip, Chaya, Riedell, Antik"
+      ],
+      [
+        "Ajustable Métrico",
+        "Vástago roscado fino (M16×1.5)",
+        "Sí (libre en altura)",
+        "Roll-Line, Boiani y patines artísticos europeos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chaya Cherry Bomb",
+      "badge": "Mejor Freno Largo Duración",
+      "bestFor": "Patinadores urbanos, de skatepark y derby que buscan un freno ancho con agarre inmediato sin dejar marcas",
+      "diameterOrSize": "Rosca imperial 5/8\" (vástago corto o largo)",
+      "durometerOrSpec": "Caucho natural de alta adherencia",
+      "discipline": "Quad Urbano / Skatepark / Derby",
+      "priceRange": "20–28 €/$ (par)",
+      "keySpecs": [
+        "Superficie de frenado plana y amplia para mayor estabilidad en puntas",
+        "Compuesto de caucho natural que no mancha pistas cubiertas",
+        "Vástago de aluminio ligero resistente a frenadas bruscas",
+        "Compatible con rosca estándar estadounidense de 5/8 de pulgada"
+      ],
+      "pros": [
+        "Frenada muy firme y silenciosa en asfalto y hormigón",
+        "Gran durabilidad frente a frenos de plástico duro o goma económica",
+        "Ideal para correr sobre las puntas en derby o subir rampas en skatepark"
+      ],
+      "cons": [
+        "No compatible con patines de freno fijo (bolt-on) ni rosca métrica artística",
+        "Si tu plancha usa tuerca fina, revisa tener llave de 15/16\" para apretarla"
+      ],
+      "analysis": "El Chaya Cherry Bomb es uno de los frenos de rosca más equilibrados del mercado actual. A diferencia de los topes redondos pequeños que vienen de serie en muchos patines retro, su base plana de gran diámetro ofrece un apoyo sólido cuando frenas dando la vuelta (turnaround toe stop) o cuando caminas sobre las puntas para subir un bordillo o una rampa. Además, su compuesto de goma natural agarra con firmeza sin dejar rayas negras en suelos de madera o cemento pulido.",
+      "queryES": "Chaya Cherry Bomb freno patines quad",
+      "queryUS": "Chaya Cherry Bomb toe stops"
+    },
+    {
+      "name": "Gumball Toe Stops",
+      "badge": "Clásico Derby y Calle",
+      "bestFor": "Quienes buscan máxima amortiguación y agarre instantáneo en exteriores y roller derby",
+      "diameterOrSize": "Rosca imperial 5/8\" (vástago 17 mm o 30 mm)",
+      "durometerOrSpec": "Goma natural blanda 75A–83A",
+      "discipline": "Roller Derby / Quad Exterior",
+      "priceRange": "24–32 €/$ (par)",
+      "keySpecs": [
+        "Compuesto de goma muy adherente disponible en dos durezas (75A original y 83A Superball)",
+        "Base extra ancha que facilita paradas rápidas en sprint",
+        "Opciones de vástago corto para llevar el freno muy pegado a la plancha",
+        "Rosca estándar 5/8\" compatible con la mayoría de planchas"
+      ],
+      "pros": [
+        "Frenada inmediata incluso en cemento liso o asfalto con algo de polvo",
+        "La versión Superball (83A) resiste mucho mejor la abrasión de la calle",
+        "Gran estabilidad al apoyar todo el peso sobre un solo freno"
+      ],
+      "cons": [
+        "La goma original 75A se desgasta rápido si frenas arrastrando mucho en asfalto grueso",
+        "Su tamaño ancho puede parecer voluminoso para baile técnico"
+      ],
+      "analysis": "Los Gumball Toe Stops son un estándar en roller derby y patinaje urbano por su mordida inmediata. Mientras que los frenos duros de plástico o goma sintética barata rebotan o resbalan en el asfalto, la goma natural de los Gumball se clava al instante y absorbe parte del impacto en tobillos y rodillas. Si patinas principalmente en exteriores rugosos, elegir la variante Gumball Superball te dará el mismo agarre con una vida útil bastante más larga.",
+      "queryES": "Gumball Toe Stops freno patines",
+      "queryUS": "Gumball Toe Stops roller skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-bolt-on-vs-rosca-ajustable",
+      "heading": "Freno fijo (bolt-on) vs ajustable de rosca: cómo identificar el tuyo",
+      "level": 2,
+      "paragraphs": [
+        "Mirando la parte delantera de tu plancha sabrás en cinco segundos qué sistema llevas. Si el taco de goma tiene un agujero central por donde entra un tornillo con cabeza Phillips o Allen que se atornilla directo a la plancha, tienes un freno fijo o bolt-on. Este sistema solo permite usar repuestos bolt-on a una altura predeterminada y es habitual en modelos de iniciación económica.",
+        "Si en cambio ves un vástago metálico grueso roscado que entra dentro de la plancha (sujeto por una contratuerca hexagonal grande o por un tornillo lateral de llave Allen), tienes un sistema ajustable de rosca. Este diseño es muy superior porque te permite subir o bajar el freno según tus ruedas y cambiarlo por marcas especializadas."
+      ],
+      "bullets": [
+        "Bolt-on: económico, altura fija, menor superficie de goma y menos agarre.",
+        "Rosca ajustable: regulable en altura, vástago resistente y amplia variedad de gomas y formas.",
+        "No intentes nunca forzar un freno de rosca en una plancha bolt-on: son incompatibles."
+      ],
+      "callout": {
+        "label": "Cuidado con la Rosca Métrica",
+        "text": "Si tienes patines de patinaje artístico tradicional europeo (como Roll-Line, Boiani o Edea), la rosca es métrica y más fina que la imperial americana de 5/8\". Forzar un freno de 5/8\" en una plancha métrica estropeará la rosca para siempre."
+      }
+    },
+    {
+      "id": "como-regular-la-altura-ideal-del-freno",
+      "heading": "La regla de los tres dedos: cómo ajustar la altura perfecta",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al instalar un freno ajustable nuevo es dejarlo demasiado bajo (tocando casi el suelo en cada zancada) o demasiado alto (obligándote a doblar el tobillo en un ángulo imposible para llegar a frenar). Para encontrar tu altura base, calza los patines y colócate sobre una superficie dura.",
+        "Levanta el talón de un patín hasta apoyar el freno delantero en el suelo manteniendo las dos ruedas delanteras en el aire. El espacio libre entre las ruedas traseras y el suelo debe medir aproximadamente la altura de tres dedos (entre 4 y 5 centímetros). Si estás empezando o haces skatepark, puedes bajarlo un poco (dos dedos) para reaccionar rápido; si haces baile o jam skating, suele preferirse más alto (cuatro dedos) o sustituirlo por un jam plug."
+      ],
+      "bullets": [
+        "Altura baja (2 dedos / 3 cm): frenada rápida, ideal para principiantes y rampas.",
+        "Altura media (3 dedos / 4–5 cm): equilibrio estándar para calle y roller derby.",
+        "Altura alta (4 dedos / 6+ cm): evita tropiezos al hacer pasos de baile y giros de punta."
+      ]
+    },
+    {
+      "id": "fijacion-segura-contratuerca-vs-allen",
+      "heading": "Cómo apretar el freno para que no se pierda patinando",
+      "level": 2,
+      "paragraphs": [
+        "Nada da más rabia que perder un freno en mitad de una ruta porque se desenroscó con las vibraciones. Existen dos métodos de bloqueo en las planchas ajustables: el sistema de contratuerca y arandela (que se aprieta con una llave plana de 15/16 pulgadas contra la plancha) y el sistema de abrazadera lateral con tornillo Allen (de 4 o 5 mm).",
+        "En ambos casos, recuerda dejar al menos entre 1 y 1,5 centímetros de vástago roscado dentro de la plancha antes de apretar. Si sacas demasiado el freno y solo muerden dos o tres hilos de rosca, el peso al frenar puede arrancar la rosca de aluminio de la plancha."
+      ],
+      "bullets": [
+        "Aprieta la contratuerca firmemente contra la arandela estriada.",
+        "En sistemas Allen, no aprietes hasta pasar el tornillo: firme pero sin forzar la rosca.",
+        "Revisa de vez en cuando con la mano que ninguno de los dos frenos gira suelto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu próximo freno delantero quad",
+    "paragraphs": [
+      "Lo primero y obligatorio es confirmar si tu plancha es bolt-on, métrica europea o imperial 5/8\". Si tu patín tiene rosca imperial 5/8\", cambiar los frenos duros de plástico que vienen de serie por unos Chaya Cherry Bomb o unos Gumball Toe Stops es una de las mejoras de seguridad más baratas y notables que puedes hacer.",
+      "Elige vástago corto si llevas ruedas pequeñas (57–58 mm) y quieres subir bastante el freno, o vástago largo si usas ruedas grandes de exterior (65 mm) y necesitas bajar el tope para frenar cómodo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo convertir un patín de freno fijo (bolt-on) a freno ajustable?",
+      "answer": "No directamente en la misma plancha, porque la plancha bolt-on no tiene el alojamiento roscado grueso. Para pasar a frenos ajustables de rosca tendrías que cambiar la plancha completa del patín."
+    },
+    {
+      "question": "¿Cómo sé si mi freno está desgastado y toca cambiarlo?",
+      "answer": "Muchos frenos llevan una línea indicadora o el dibujo de la base borrado, pero el límite real es cuando el desgaste se acerca a menos de 5 mm de la placa metálica interior del vástago. Además, si se ha gastado muy inclinado por un solo lado, puedes girarlo media vuelta para aprovechar la goma nueva."
+    },
+    {
+      "question": "¿Para qué sirven los 'jam plugs' que reemplazan al freno?",
+      "answer": "Son pequeños tapones de goma o plástico que se enroscan en el hueco del freno cuando un patinador de baile (jam skating) o freestyle quiere eliminar por completo el tope delantero para hacer trucos en puntas sin tropezar. No sirven para frenar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patines-4-ruedas-quad-adultos",
+    "mejores-patines-4-ruedas-principiantes",
+    "mejores-patines-4-ruedas-calle-exterior",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

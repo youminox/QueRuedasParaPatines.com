@@ -1,0 +1,187 @@
+{
+  "id": 120,
+  "slug": "como-lavar-quitar-mal-olor-botines-patines",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "patines-en-linea",
+  "title": "Cómo Lavar y Quitar el Mal Olor de los Botines de Patines",
+  "metaDescription": "Limpieza segura de botines extraíbles (liners) y botas fijas sin deformar espumas ni despegar colas, más consejos de secado rápido tras sesiones intensas.",
+  "primaryKeyword": "como lavar botines patines quitar mal olor",
+  "secondaryKeywords": [
+    "como lavar botines patines quitar mal olor amazon",
+    "como lavar botines patines quitar mal olor espana",
+    "como lavar botines patines quitar mal olor opiniones",
+    "rollerblade skate bag"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como lavar botines patines quitar mal olor.",
+  "amazonBrandsModels": [
+    "Rollerblade Skate Bag",
+    "Athletico Skate Bag"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "Botines extraíbles y botas integradas",
+    "durometer": "Espumas EVA / Neopreno / Malla técnica",
+    "skateType": "Patines en línea, agresivo y quad",
+    "bearingStandard": "Limpieza sin desmontar rodamientos",
+    "idealSurface": "Mantenimiento higiénico post-sesión"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1137,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lavar botines de patines sin deformar las espumas ni despegar las colas, extráelos de la carcasa y lávalos a mano en agua fría o tibia (máximo 30 °C) con jabón neutro, sin suavizante ni secadora. En botas fijas de fitness o quad que no permiten extraer el botín, limpia el interior con un paño húmedo con bicarbonato o spray enzimático y sécalos siempre al aire a la sombra.",
+  "comparisonTable": {
+    "caption": "Método de limpieza seguro según el tipo de bota y botín",
+    "headers": [
+      "Tipo de patín",
+      "Lavado recomendado",
+      "Qué evitar siempre",
+      "Tiempo de secado"
+    ],
+    "rows": [
+      [
+        "Bota rígida con botín extraíble (Freeskate / Agresivo)",
+        "A mano en barreño con agua fría (<30 °C) y detergente neutro",
+        "Agua caliente, secadora y centrifugado agresivo",
+        "24 a 36 horas al aire"
+      ],
+      [
+        "Bota blanda fija (Fitness / Infantil)",
+        "Paño húmedo con jabón neutro + plantillas lavadas aparte",
+        "Sumergir el patín entero con rodamientos montados",
+        "12 a 18 horas ventilado"
+      ],
+      [
+        "Bota de piel o carbono (Artístico / Velocidad)",
+        "Spray antibacteriano enzimático + limpieza superficial húmeda",
+        "Empapar el cuero o usar alcohol agresivo en microfibra",
+        "6 a 12 horas con hormas o papel"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Skate Bag",
+      "badge": "Mochila Ventilada de Transporte",
+      "bestFor": "Evitar que el sudor quede encerrado en bolsas herméticas tras patinar",
+      "diameterOrSize": "Capacidad para 1 par de patines + protecciones",
+      "durometerOrSpec": "Poliéster 600D con paneles de malla transpirable",
+      "discipline": "Urbano / Fitness / Artístico",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "Paneles laterales de malla para ventilación constante",
+        "Base interior reforzada rígida fácil de limpiar",
+        "Bolsillo independiente para calcetines o llaves",
+        "Correa acolchada para hombro y asa superior"
+      ],
+      "pros": [
+        "Permite que el sudor del botín se evapore durante el trayecto a casa",
+        "Mantiene separados los patines del resto de tu ropa",
+        "Tejido resistente a roces de guías y frenos"
+      ],
+      "cons": [
+        "No tiene compartimento específico para portátil",
+        "En patines de caña muy alta con ruedas de 125 mm entra algo justa"
+      ],
+      "analysis": "La causa principal del mal olor persistente en los patines no es el sudor en sí, sino guardar los botines húmedos dentro de una bolsa de plástico o una mochila cerrada durante horas. Ese ambiente cálido y sin aire multiplica las bacterias responsables del olor. La Rollerblade Skate Bag incorpora paneles amplios de malla transpirable pensados precisamente para que el aire circule alrededor de la bota desde el mismo momento en que terminas tu ruta, reduciendo drásticamente la proliferación bacteriana.",
+      "queryES": "Rollerblade Skate Bag bolsa patines",
+      "queryUS": "Rollerblade Skate Bag inline"
+    },
+    {
+      "name": "Athletico Skate Bag",
+      "badge": "Gran Capacidad con Ventilación",
+      "bestFor": "Llevar patines, casco y juego completo de protecciones bien aireados",
+      "diameterOrSize": "Amplio compartimento principal + bolsillos laterales",
+      "durometerOrSpec": "Poliéster Ripstop resistente con rejillas de aireación",
+      "discipline": "Quad / Freeskate / Roller Derby",
+      "priceRange": "28–40 €/$",
+      "keySpecs": [
+        "Rejillas de ventilación en ambos compartimentos",
+        "Espacio suficiente para patines de 4 ruedas o en línea grandes",
+        "Bolsillo lateral para botella de agua y herramienta",
+        "Base impermeable fácil de pasar con un trapo"
+      ],
+      "pros": [
+        "Muy espaciosa para guardar también rodilleras y casco sin aplastarlos",
+        "Evita olores acumulados gracias a sus laterales ventilados",
+        "Buena relación calidad-precio"
+      ],
+      "cons": [
+        "Formato mochila/bandolera algo voluminoso en transporte público",
+        "Las cremalleras requieren cierre cuidadoso si va muy llena"
+      ],
+      "analysis": "Si además de los patines transportas rodilleras, coderas y muñequeras sudadas, el olor de las protecciones termina contagiando al botín. La Athletico Skate Bag ofrece un volumen generoso con ventilación cruzada para que tanto los patines como el kit de protecciones respiren después de cada clase o partido de derby.",
+      "queryES": "Athletico Skate Bag mochila patines",
+      "queryUS": "Athletico Skate Bag ventilated"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limpieza-botin-extraible-paso-a-paso",
+      "heading": "Cómo lavar un botín extraíble (liner) sin estropear la espuma",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes patines de bota rígida (freeskate o agresivo), estás de suerte: puedes sacar el botín tirando de él tras soltar los cordones y la caña. Antes de mojarlo, retira también las plantillas interiores y los cordones para lavarlos por separado, ya que es donde se concentra la mayor parte del sudor y las sales.",
+        "Llena un barreño con agua fría o ligeramente tibia (nunca más de 30 °C) y añade una cucharada de detergente líquido neutro. Sumerge los botines, presiona suavemente la espuma con las manos para que el agua jabonosa circule por dentro y déjalos en remojo 20 minutos. Después, aclara con agua limpia abundante hasta que no salga espuma y presiona contra una toalla seca para escurrir sin retorcer."
+      ],
+      "bullets": [
+        "No uses suavizante: deja una película grasa que tapona los poros transpirables del tejido técnico.",
+        "Si decides usar lavadora en casos extremos, mete cada botín en una bolsa de lavado, programa delicado en frío y sin centrifugado.",
+        "Aprovecha que el botín está fuera para limpiar el interior de la carcasa de plástico con un paño húmedo."
+      ]
+    },
+    {
+      "id": "como-limpiar-botas-fijas-sin-botin-extraible",
+      "heading": "Cómo limpiar y desodorizar botas fijas de fitness o patines quad",
+      "level": 2,
+      "paragraphs": [
+        "En patines de fitness con bota blanda integrada o en botas artísticas cosidas a la suela, no es posible sacar el forro interior. Sumergir el patín completo en agua es una mala idea porque humedece los remaches metálicos, los refuerzos de cartón prensado de algunas suelas económicas y puede oxidar los rodamientos.",
+        "En estos casos, saca únicamente la plantilla interior para lavarla aparte. Después, pulveriza el interior de la bota con un limpiador enzimático específico para calzado deportivo o frota el forro con un paño humedecido en agua con una pizca de bicarbonato de sodio y unas gotas de vinagre blanco diluido. Deja que se ventile por completo con la lengüeta abierta hacia fuera."
+      ],
+      "callout": {
+        "label": "Truco Post-Sesión",
+        "text": "Espolvorear una pizca mínima de bicarbonato o usar bolsitas de carbón activado/gel de sílice dentro del patín seco neutraliza los olores entre lavados sin mojar las espumas."
+      }
+    },
+    {
+      "id": "secado-seguro-y-prevencion-diaria",
+      "heading": "Secado rápido seguro y hábitos para que no vuelvan a oler",
+      "level": 2,
+      "paragraphs": [
+        "El enemigo número uno de los botines modernos es el calor excesivo. Secar un liner sobre un radiador, con estufa o al sol directo en pleno verano deforma las espumas de memoria y despega las colas que sujetan el forro interior. La forma más rápida y segura de secarlo es introducir bolas de papel de periódico o papel absorbente en la puntera durante las primeras dos horas (cambiándolo si se empapa) y dejar el botín en una habitación ventilada.",
+        "Para espaciar los lavados al máximo, patina siempre con calcetines técnicos limpios que absorban la humedad en lugar de algodón, abre completamente los cordones al llegar a casa y nunca dejes los patines encerrados en el maletero del coche tras una ruta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter los botines de patines en la secadora?",
+      "answer": "No. El calor de la secadora encoge los tejidos exteriores, derrite o deforma las espumas termomoldeables y puede despegar la suela o los refuerzos plásticos del talón."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene lavar los botines en profundidad?",
+      "answer": "Si patinas dos o tres veces por semana y ventilas bien los patines tras cada salida, basta con un lavado completo cada 2 o 3 meses, lavando las plantillas con algo más de frecuencia."
+    },
+    {
+      "question": "¿Sirven los sprays desodorantes de farmacia para el interior del patín?",
+      "answer": "Los sprays antibacterianos o enzimáticos funcionan bien para prevenir el olor, pero los desodorantes muy perfumados sin acción antibacteriana solo enmascaran el problema durante un par de horas."
+    },
+    {
+      "question": "¿Qué hago si el mal olor viene del cuero o microfibra de unos patines artísticos?",
+      "answer": "Saca las plantillas, limpia el interior con un paño apenas humedecido en agua y jabón neutro y usa hormas de madera de cedro sin barnizar entre entrenamientos para absorber la humedad residual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-patines-en-linea-adultos-amazon",
+    "mejores-patines-infantiles-extensibles-ninos",
+    "mejores-patines-en-linea-principiantes",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

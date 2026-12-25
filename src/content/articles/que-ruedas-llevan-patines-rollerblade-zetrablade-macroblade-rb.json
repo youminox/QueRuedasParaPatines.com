@@ -1,0 +1,210 @@
+{
+  "id": 39,
+  "slug": "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Qué Ruedas Llevan los Patines Rollerblade (Por Modelo)",
+  "metaDescription": "Tabla de compatibilidad exacta para Zetrablade, Macroblade 80/84/90/3WD, RB Cruiser, Twister XT y Microblade: diámetros máximos y separadores.",
+  "primaryKeyword": "que ruedas llevan patines rollerblade",
+  "secondaryKeywords": [
+    "que ruedas llevan patines rollerblade amazon",
+    "que ruedas llevan patines rollerblade espana",
+    "que ruedas llevan patines rollerblade opiniones",
+    "rollerblade hydrogen 80mm 85a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre que ruedas llevan patines rollerblade.",
+  "amazonBrandsModels": [
+    "Rollerblade Hydrogen 80mm 85A",
+    "Rollerblade Supreme 80mm 85A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "72 / 80 / 84 / 90 / 110 mm",
+    "durometer": "80A–85A SHR",
+    "skateType": "Patines Rollerblade (Fitness, Freeskate, Infantil)",
+    "bearingStandard": "608 (eje 8 mm o 6 mm en infantiles)",
+    "idealSurface": "Asfalto urbano, carril bici y pista"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1053,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cada gama de Rollerblade usa un diámetro específico según su guía: Zetrablade, Macroblade 80, RB Cruiser y Twister XT llevan de serie 4×80 mm; los Macroblade 84 y 90 montan 84 mm y 90 mm respectivamente; las versiones 3WD (RB 110, Twister 110, Macroblade 110) montan 3×110 mm; y los infantiles Microblade equipan 4×72 mm (con posibilidad de pasar a 3×80 mm).",
+  "comparisonTable": {
+    "caption": "Tabla de compatibilidad de ruedas, durezas y máximos por modelo Rollerblade",
+    "headers": [
+      "Modelo Rollerblade",
+      "Configuración de serie",
+      "Dureza original",
+      "Diámetro máximo",
+      "Eje / Rodamiento"
+    ],
+    "rows": [
+      [
+        "Zetrablade / Zetrablade Elite",
+        "4×80 mm",
+        "82A",
+        "80 mm",
+        "Eje 8 mm / 608 (SG5)"
+      ],
+      [
+        "Macroblade 80 / 80 ABT",
+        "4×80 mm",
+        "82A",
+        "84 mm (según año chasis)",
+        "Eje 8 mm / 608 (SG5)"
+      ],
+      [
+        "Macroblade 84 / 90",
+        "4×84 mm / 4×90 mm",
+        "84A / 84A",
+        "84 mm / 90 mm",
+        "Eje 8 mm / 608 (SG7/SG9)"
+      ],
+      [
+        "RB Cruiser / Twister XT",
+        "4×80 mm",
+        "85A (Supreme / Hydrogen)",
+        "80 mm (guía 243 mm)",
+        "Eje roscado 8 mm / 608"
+      ],
+      [
+        "RB 110 3WD / Twister 110 / Macroblade 110",
+        "3×110 mm",
+        "85A",
+        "110 mm",
+        "Eje 8 mm / 608"
+      ],
+      [
+        "Microblade (Infantil)",
+        "4×72 mm",
+        "80A",
+        "72 mm (en 4×) o 3×80 mm",
+        "Eje 6 mm o 8 mm / 608"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Hydrogen 80mm 85A (Pack 8 uds)",
+      "badge": "Mejora Premium Original",
+      "bestFor": "RB Cruiser, Twister XT, Zetrablade y Macroblade 80 que buscan máxima calidad",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "85A · Uretano SHR USA",
+      "discipline": "Freeskate / Urbano / Fitness",
+      "priceRange": "65–80 €/$",
+      "keySpecs": [
+        "Rueda de serie en los Twister XT de gama alta",
+        "Uretano americano de alto rebote y gran duración",
+        "Disponible también en 84 mm, 90 mm, 100 mm y 110 mm"
+      ],
+      "pros": [
+        "Aumenta notablemente la velocidad punta frente a las ruedas 82A de Zetrablade",
+        "Agarre sólido incluso en curvas rápidas sobre asfalto liso"
+      ],
+      "cons": [
+        "Inversión elevada si el patín es de gama de entrada",
+        "Sin rodamientos incluidos"
+      ],
+      "analysis": "Las Rollerblade Hydrogen son la referencia oficial de la propia marca para sus modelos tope de gama como el Twister XT. Instalarlas en un Zetrablade, un Macroblade 80 o un RB Cruiser transforma el patín de forma inmediata: el uretano de fabricación estadounidense reduce la deformación bajo peso y multiplica los kilómetros antes de necesitar rotación.",
+      "queryES": "Rollerblade Hydrogen 80mm 85A ruedas",
+      "queryUS": "Rollerblade Hydrogen 80mm 85A wheels"
+    },
+    {
+      "name": "Rollerblade Supreme 80mm 85A (Pack 8 uds)",
+      "badge": "Recambio Calidad-Precio",
+      "bestFor": "Sustitución equilibrada para Zetrablade, Macroblade y RB Cruiser",
+      "diameterOrSize": "80 mm (también 84/90/110 mm)",
+      "durometerOrSpec": "85A · Uretano urbano",
+      "discipline": "Urbano / Fitness",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Rueda original de serie en RB Cruiser",
+        "Dureza 85A muy equilibrada para asfalto rugoso",
+        "Núcleo rígido compatible con separadores de 8 mm"
+      ],
+      "pros": [
+        "Salto claro de durabilidad respecto a las ruedas 82A de fitness",
+        "Precio muy ajustado para renovar las 8 ruedas"
+      ],
+      "cons": [
+        "Algo menos de rebote y agarre en húmedo que las Hydrogen"
+      ],
+      "analysis": "Las Rollerblade Supreme 85A son el recambio natural cuando quieres mantener las prestaciones de fábrica de un RB Cruiser o dar más vida útil a un Zetrablade o Macroblade sin llegar al precio de las Hydrogen.",
+      "queryES": "Rollerblade Supreme 80mm 85A ruedas",
+      "queryUS": "Rollerblade Supreme 80mm 85A wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "zetrablade-y-macroblade-gama-fitness",
+      "heading": "Zetrablade y Macroblade: qué cambia entre 80, 84, 90 y 110 mm",
+      "level": 2,
+      "paragraphs": [
+        "La familia fitness de Rollerblade cubre prácticamente todos los diámetros comerciales. El Zetrablade y el Zetrablade Elite montan una guía composite integrada pensada estrictamente para 4 ruedas de 80 mm (82A de serie). No admite 84 mm porque el espacio entre ruedas y la base de la bota es justo.",
+        "En la serie Macroblade con guía de aluminio Twinblade, el modelo Macroblade 80 suele aceptar hasta 84 mm en sus chasis recientes (verifica siempre el grabado 'MAX 84MM' en la guía). Por su parte, los Macroblade 84, Macroblade 90 y Macroblade 110 3WD deben respetar sus diámetros nominales respectivos, ya que subir de medida provocaría roce directo entre ruedas."
+      ],
+      "bullets": [
+        "Zetrablade: máximo real 80 mm.",
+        "Macroblade 80: 80 mm de serie (muchas guías admiten 84 mm).",
+        "Macroblade 84 / 90 / 110: respetar el diámetro grabado en el chasis."
+      ],
+      "callout": {
+        "label": "Nota sobre el Freno ABT",
+        "text": "Si tienes unos Macroblade con sistema de freno ABT integrado en la caña, al pasar de 80 mm a 84 mm deberás reajustar la altura de la leva del taco trasero para no rozar en llano."
+      }
+    },
+    {
+      "id": "rb-cruiser-y-twister-xt-freeskate",
+      "heading": "RB Cruiser, RB Pro X y Twister XT: estándar freeskate 243 mm",
+      "level": 2,
+      "paragraphs": [
+        "Los patines de bota rígida (hardboot) de Rollerblade utilizan el estándar freeskate universal. Tanto el RB Cruiser como el Twister XT montan guías de aluminio extruido de 243 mm diseñadas para exactamente 4 ruedas de 80 mm, con ejes roscados directos a la guía (tipo racing de una sola pieza).",
+        "La única excepción dentro de estas familias son las versiones 3WD (como RB 110 3WD y Twister 110 3WD), que emplean guías de 255 mm para 3 ruedas de 110 mm, y algunas tallas grandes de Twister con guía de 255 mm que admiten hasta 84 mm."
+      ]
+    },
+    {
+      "id": "microblade-infantil-configuracion-hibrida",
+      "heading": "Microblade infantiles: el secreto de la guía híbrida 4×72 / 3×80 mm",
+      "level": 2,
+      "paragraphs": [
+        "Los patines extensibles Rollerblade Microblade incorporan una característica muy práctica que muchos padres desconocen: su guía integrada lleva agujeros preparados para montar 4 ruedas de 72 mm (como viene de fábrica) o cambiar a una configuración triskate de 3 ruedas de 80 mm cuando el niño gana soltura y busca más velocidad.",
+        "Eso sí, ten en cuenta que las tallas más pequeñas de Microblade suelen traer ejes de 6 mm con casquillos reductores o ejes específicos; conserva siempre los tornillos y separadores originales al hacer el cambio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejo rápido para acertar con tu recambio Rollerblade",
+    "paragraphs": [
+      "Antes de pulsar comprar, lee el número grabado en el flanco de tus ruedas actuales (por ejemplo '80mm / 82A') y comprueba el 'MAX' grabado en la guía de aluminio o composite. Si patinas sobre asfalto urbano, aprovecha el cambio para subir de 80A/82A a dureza 85A.",
+      "Unas ruedas 85A como las Rollerblade Supreme o Hydrogen te darán mejor deslizamiento, menor desgaste en frenadas en T y mayor estabilidad bajo el peso corporal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner ruedas de otra marca (Hyper, Powerslide, Oxelo) en unos Rollerblade?",
+      "answer": "Sí, completamente. Mientras respetes el diámetro máximo en milímetros de tu guía, todas las ruedas de patines en línea usan el estándar de ancho de 24 mm y alojamiento para rodamientos 608."
+    },
+    {
+      "question": "¿Qué dureza es mejor para unos Rollerblade Zetrablade si peso más de 80 kg?",
+      "answer": "Cambia las ruedas originales 82A por unas de 85A (como Supreme o Hydrogen). Soportan mejor el peso sin aplastarse y evitan que el uretano se degrade en pocas salidas."
+    },
+    {
+      "question": "¿Los rodamientos SG5 o SG7 de Rollerblade son compatibles con ruedas nuevas?",
+      "answer": "Sí, los rodamientos SG5, SG7 y SG9 de Rollerblade tienen medida estándar 608, exactamente igual que cualquier rodamiento ABEC o ILQ."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-fr-skates-frx-fr3-fr1",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

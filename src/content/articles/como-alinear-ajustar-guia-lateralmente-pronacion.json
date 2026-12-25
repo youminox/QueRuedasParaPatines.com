@@ -1,0 +1,198 @@
+{
+  "id": 118,
+  "slug": "como-alinear-ajustar-guia-lateralmente-pronacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "compatibilidad-configuraciones",
+  "title": "Cómo Alinear la Guía Lateralmente para Corregir Pronación",
+  "metaDescription": "Si tus tobillos se meten hacia dentro al patinar, desplazar la guía 2–4 mm hacia el interior en botas 165 mm o Trinity mejora el equilibrio al instante.",
+  "primaryKeyword": "como alinear guia patines lateralmente pronacion",
+  "secondaryKeywords": [
+    "como alinear guia patines lateralmente pronacion amazon",
+    "como alinear guia patines lateralmente pronacion espana",
+    "como alinear guia patines lateralmente pronacion opiniones",
+    "rollerblade blade tool pro"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre como alinear guia patines lateralmente pronacion.",
+  "amazonBrandsModels": [
+    "Rollerblade Blade Tool Pro",
+    "Rollerblade Twister XT"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "80 mm – 110 mm (ajustable en guía)",
+    "durometer": "Anclaje 165 mm / 195 mm / Trinity",
+    "skateType": "Patines en línea freeskate y velocidad",
+    "bearingStandard": "608 (eje 8 mm)",
+    "idealSurface": "Asfalto liso y pista para test de equilibrio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1275,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tus tobillos tienden a vencerse hacia el interior al patinar (pronación), debes desplazar la guía entre 2 y 4 milímetros hacia el lado interno del pie, aflojando los tornillos de montaje 165 mm o Trinity sin sacar las ruedas. Mover la guía bajo el centro de gravedad real del pie permite apoyar sobre el filo neutro con menor esfuerzo muscular.",
+  "comparisonTable": {
+    "caption": "Dirección de ajuste lateral de la guía según el defecto de pisada",
+    "headers": [
+      "Síntoma al patinar",
+      "Desgaste típico de ruedas",
+      "Hacia dónde mover la guía",
+      "Rango recomendado"
+    ],
+    "rows": [
+      [
+        "Tobillos caen hacia dentro (Pronación)",
+        "Cara interna muy comida y en ángulo",
+        "Hacia el interior del pie (lado del dedo gordo)",
+        "2 mm a 4 mm en puntera y talón"
+      ],
+      [
+        "Tobillos caen hacia fuera (Supinación)",
+        "Cara externa desgastada antes",
+        "Hacia el exterior del pie (lado del meñique)",
+        "1,5 mm a 3 mm"
+      ],
+      [
+        "El patín tiende a girar solo en línea recta",
+        "Desgaste desigual delante vs detrás",
+        "Alinear eje longitudinal con centro del talón y segundo dedo",
+        "Corrección angular de 1° a 2°"
+      ],
+      [
+        "Dificultad para mantener filo exterior en empuje",
+        "Ruedas gastadas solo por dentro",
+        "Desplazar guía 2 mm hacia el interior",
+        "2 mm progresivos por sesión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Blade Tool Pro",
+      "badge": "Llave Precisa para Guías",
+      "bestFor": "Aflojar tornillos de montaje de guía y ejes sin dañar cabezas",
+      "diameterOrSize": "Allen 4 mm / Torx T25 / extractor",
+      "durometerOrSpec": "Acero endurecido con mango anatómico",
+      "discipline": "Freeskate / Urbano / Slalom",
+      "priceRange": "18–25 €/$",
+      "keySpecs": [
+        "Punta Allen de 4 mm y Torx T25 intercambiables",
+        "Mango largo para aplicar torque uniforme en tornillos de bota",
+        "Punta recta sin holguras para proteger las placas metálicas",
+        "Compacta para llevar al parque o pista de pruebas"
+      ],
+      "pros": [
+        "Permite hacer microajustes de guía en la misma pista durante el test",
+        "Suficiente palanca para soltar tornillos de anclaje con fijador de fábrica",
+        "Sirve también para rotar todas las ruedas"
+      ],
+      "cons": [
+        "No incluye llave de 5 mm para tornillos de montaje antiguos",
+        "Algo más cara que una llave en L suelta"
+      ],
+      "analysis": "Ajustar lateralmente la guía requiere aflojar y apretar los tornillos que unen el chasis con las placas metálicas de la bota, los cuales suelen ir bastante apretados. La Rollerblade Blade Tool Pro ofrece la longitud de palanca adecuada para soltar esos tornillos sin que la punta patine y dañe el acero. Llevarla en la mochila durante una sesión de pruebas te permite mover la guía dos milímetros, rodar cinco minutos para sentir el equilibrio sobre un solo pie y volver a apretar hasta dar con el punto neutro exacto.",
+      "queryES": "Rollerblade Blade Tool Pro herramienta patines",
+      "queryUS": "Rollerblade Blade Tool Pro skate tool"
+    },
+    {
+      "name": "Rollerblade Twister XT",
+      "badge": "Bota con Ajuste Lateral Completo",
+      "bestFor": "Patinadores que buscan bota rígida con placas metálicas multiposición",
+      "diameterOrSize": "4 × 80 mm (guía 243 mm aluminio extruido)",
+      "durometerOrSpec": "Hydrogen 85A / ILQ-9 Classic Plus",
+      "discipline": "Freeskate / Urbano / Slalom",
+      "priceRange": "240–290 €/$",
+      "keySpecs": [
+        "Anclaje 165 mm con ranuras laterales amplias para alinear",
+        "Placas de aluminio integradas en la base de la carcasa",
+        "Caña regulable con cierre micrométrico de precisión",
+        "Ruedas Hydrogen 85A de serie con gran agarre"
+      ],
+      "pros": [
+        "Permite corregir pronación fácilmente desplazando la guía lateralmente",
+        "Bota rígida que ya ofrece un excelente soporte de tobillo de base",
+        "Compatible con cualquier guía estándar de 165 mm"
+      ],
+      "cons": [
+        "Horma estrecha en el empeine para pies muy anchos",
+        "Precio de gama alta"
+      ],
+      "analysis": "No todos los patines permiten mover la guía lateralmente: muchos modelos económicos de fitness llevan la guía remachada o atornillada en agujeros fijos. El Rollerblade Twister XT es un ejemplo perfecto de patín freeskate con ranuras ovaladas tanto en la guía como en los bloques metálicos de la bota. Esto facilita desplazar el chasis hacia el interior o exterior con precisión milimétrica, combinando ese ajuste mecánico con una caña firme que estabiliza el tobillo desde el primer día.",
+      "queryES": "Rollerblade Twister XT patines freeskate",
+      "queryUS": "Rollerblade Twister XT inline skates"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-produce-la-pronacion",
+      "heading": "Por qué se doblan los tobillos hacia dentro y cuándo es problema de guía",
+      "level": 2,
+      "paragraphs": [
+        "La pronación al patinar ocurre cuando las ruedas quedan situadas ligeramente por fuera de la línea natural de carga de tu pierna. Aunque el tobillo intenta compensarlo haciendo fuerza, en cuanto te cansas o deslizas sobre un solo pie, la bota se inclina hacia el filo interior. Esto genera fatiga en los gemelos, dolor en el arco plantar y un desgaste acelerado de la cara interna de las ruedas.",
+        "Antes de tocar herramientas, verifica dos factores previos: que la caña y la carraca superior estén bien ajustadas y que no estés usando una talla demasiado grande. Si el pie baila dentro del botín o llevas los cordones flojos, el tobillo pronará aunque la guía esté perfectamente centrada."
+      ],
+      "bullets": [
+        "Falta de técnica o fuerza inicial: es normal pronar algo durante las primeras semanas.",
+        "Arco plantar plano o tobillo laxo: suele requerir además una plantilla deportiva con soporte de arco.",
+        "Guía descentrada de fábrica: muy habitual cuando la posición estándar no coincide con tu anatomía."
+      ]
+    },
+    {
+      "id": "como-mover-la-guia-paso-a-paso",
+      "heading": "Cómo desplazar la guía lateralmente paso a paso (165 mm y Trinity)",
+      "level": 2,
+      "paragraphs": [
+        "El principio biomecánico es contraintuitivo para muchos principiantes: si tu tobillo cae hacia dentro (pronación), debes mover la guía hacia el mismo lado al que cae, es decir, hacia el interior del pie. Al acercar las ruedas bajo el arco interno y el dedo gordo, eliminas el brazo de palanca que hacía volcar la bota.",
+        "Para hacerlo en patines con montaje 165 mm o 195 mm, retira únicamente la rueda delantera y la trasera (o las que tapen los tornillos de la base) usando una llave Allen de 4 mm. Afloja ambos tornillos un par de vueltas sin quitarlos del todo, desliza la guía entre 2 y 3 milímetros hacia el interior manteniendo la puntera y el talón paralelos, y vuelve a apretar con firmeza."
+      ],
+      "bullets": [
+        "En sistema Powerslide Trinity de 3 puntos: los dos tornillos delanteros y el trasero también cuentan con ranuras laterales para este ajuste.",
+        "Usa un rotulador fino o cinta de carrocero en la base de la bota para marcar la posición original antes de mover nada.",
+        "Haz cambios pequeños de 2 mm cada vez y prueba el patín rodando en línea recta sobre un solo pie."
+      ],
+      "callout": {
+        "label": "Prueba del Equilibrio",
+        "text": "La guía está en tu punto neutro cuando puedes deslizarte sobre un solo patín durante 5 metros en línea recta sin que las ruedas quieran girar ni hacia dentro ni hacia fuera."
+      }
+    },
+    {
+      "id": "ajuste-delantero-vs-trasero-y-plantillas",
+      "heading": "Diferencia entre mover toda la guía en paralelo o solo el talón",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de patinadores con pronación simétrica mejoran desplazando tanto el anclaje delantero como el trasero los mismos milímetros hacia el interior. Sin embargo, algunas personas tienen las piernas ligeramente arqueadas o las rodillas en valgo, lo que hace que solo la parte delantera o trasera cargue de más.",
+        "Si notas que la punta del patín se abre hacia fuera al deslizarte recto, desplaza solo un milímetro hacia dentro el tornillo delantero respecto al trasero hasta que la trayectoria sea completamente neutra. Combina este ajuste mecánico con una plantilla anatómica dentro del botín si tienes el puente del pie muy pronunciado o muy caído."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todos los patines en línea permiten ajustar la guía lateralmente?",
+      "answer": "No. Muchos patines de iniciación o fitness económico tienen guías remachadas o atornilladas con agujeros circulares fijos. Para poder desplazar la guía necesitas una bota con anclaje desmontable 165 mm, 195 mm, UFS o Trinity con ranuras ovaladas."
+    },
+    {
+      "question": "¿Cuánto puedo desplazar la guía como máximo sin que roce?",
+      "answer": "El margen útil suele estar entre 2 y 5 milímetros hacia cada lado, dependiendo del ancho de las ranuras de la guía y de la placa de la bota. Casi nunca hace falta mover más de 4 mm para corregir una pronación notable."
+    },
+    {
+      "question": "¿Debo mover la guía exactamente igual en el pie izquierdo y en el derecho?",
+      "answer": "No necesariamente. Es muy común tener más pronación en un tobillo que en el otro por diferencias musculares o antiguas lesiones. Ajusta cada patín de forma independiente probando el deslizamiento sobre un solo pie."
+    },
+    {
+      "question": "¿Qué pasa si muevo la guía hacia el lado contrario por error?",
+      "answer": "Si tienes pronación y mueves la guía hacia el exterior del pie, aumentarás la palanca hacia dentro y sentirás todavía más inestabilidad y presión en el tobillo interno."
+    }
+  ],
+  "relatedSlugs": [
+    "patines-4x80mm-vs-triskate-3x110mm-cual-comprar",
+    "que-ruedas-llevan-patines-oxelo-mf500-fit500",
+    "que-ruedas-llevan-patines-rollerblade-zetrablade-macroblade-rb",
+    "mejores-ruedas-patines-en-linea-calidad-precio"
+  ]
+}

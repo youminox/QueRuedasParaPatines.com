@@ -1,0 +1,197 @@
+{
+  "id": 204,
+  "slug": "por-que-se-desgastan-mas-ruedas-por-dentro-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-linea",
+  "title": "Por Qué se Desgastan tus Ruedas por Dentro y Solución",
+  "metaDescription": "El desgaste biselado en el canto interior es normal por el empuje lateral: aprende a corregirlo con rotación periódica y revisando la alineación de la guía.",
+  "primaryKeyword": "por que se desgastan ruedas patines por dentro",
+  "secondaryKeywords": [
+    "por que se desgastan ruedas patines por dentro amazon",
+    "por que se desgastan ruedas patines por dentro espana",
+    "por que se desgastan ruedas patines por dentro opiniones",
+    "rollerblade blade tool pro"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre por que se desgastan ruedas patines por dentro.",
+  "amazonBrandsModels": [
+    "Rollerblade Blade Tool Pro",
+    "Rollerblade Hydrogen 80mm 85A"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "72–125 mm",
+    "durometer": "80A–88A",
+    "skateType": "Patines en línea (todas las disciplinas)",
+    "bearingStandard": "608 (8 mm)",
+    "idealSurface": "Asfalto, carril bici y pista"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1290,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Que las ruedas de tus patines se desgasten más por el canto interior es completamente normal: al empujar hacia fuera en cada zancada y al frenar en T o en cuña, apoyas el peso sobre el borde interno de la rueda. La solución consiste en rotar las ruedas cada 3 o 4 salidas volteando la cara gastada hacia fuera y, si el desgaste es extremo, revisar la alineación de la guía y la postura de tus tobillos.",
+  "comparisonTable": {
+    "caption": "Patrón de rotación estándar para patines de 4 ruedas (4×80 / 4×84 / 4×90)",
+    "headers": [
+      "Posición original",
+      "Nueva posición en el otro patín",
+      "Orientación del canto (cara impresa)",
+      "Objetivo técnico"
+    ],
+    "rows": [
+      [
+        "Rueda 1 (punta) Patín Izquierdo",
+        "Posición 3 Patín Derecho",
+        "Voltear cara interna hacia fuera",
+        "Compensar empuje frontal y biselado"
+      ],
+      [
+        "Rueda 2 Patín Izquierdo",
+        "Posición 4 (talón) Patín Derecho",
+        "Voltear cara interna hacia fuera",
+        "Igualar desgaste de freno en T / talón"
+      ],
+      [
+        "Rueda 3 Patín Izquierdo",
+        "Posición 1 (punta) Patín Derecho",
+        "Voltear cara interna hacia fuera",
+        "Mantener altura homogénea en guía"
+      ],
+      [
+        "Rueda 4 (talón) Patín Izquierdo",
+        "Posición 2 Patín Derecho",
+        "Voltear cara interna hacia fuera",
+        "Evitar rockering involuntario desigual"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Blade Tool Pro",
+      "badge": "Herramienta Oficial de Rotación",
+      "bestFor": "Desmontar ejes de 4 mm/Torx y sacar rodamientos/baleros sin dañar la guía.",
+      "diameterOrSize": "Llave Allen 4 mm + extractor",
+      "durometerOrSpec": "Acero tratado + mango anatómico",
+      "discipline": "Mantenimiento / Rotación",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Llave hexagonal de 4 mm de precisión para ejes de aluminio",
+        "Extractor de rodamientos 608 integrado en el cuerpo",
+        "Diseño en T con buen brazo de palanca para tornillos apretados",
+        "Compacta y ligera para llevar en cualquier mochila"
+      ],
+      "pros": [
+        "Evita redondear las cabezas de los ejes con llaves baratas",
+        "Facilita sacar rodamientos si aprovechas la rotación para limpiarlos",
+        "Muy cómoda en la mano"
+      ],
+      "cons": [
+        "Si tu guía usa ejes Torx T25 (como Powerslide Trinity), necesitarás punta Torx aparte",
+        "No sirve para tuercas de ejes de patines quad"
+      ],
+      "analysis": "La única forma de evitar que el desgaste interior arruine tus ruedas es rotarlas antes de que el biselado sea irreversible, y para eso necesitas una llave fiable. La Rollerblade Blade Tool Pro ofrece un mango ergonómico que permite hacer fuerza sin clavarte el metal en los dedos, además de una punta de 4 mm bien mecanizada que no redondea los tornillos blandos de aluminio. Incluye también un extractor para empujar rodamientos/baleros cuando quieras limpiar el polvo acumulado en los separadores.",
+      "queryES": "Rollerblade Blade Tool Pro llave patines",
+      "queryUS": "Rollerblade Blade Tool Pro skate tool"
+    },
+    {
+      "name": "Rollerblade Hydrogen 80mm 85A",
+      "badge": "Máxima Resistencia al Desgaste Asimétrico",
+      "bestFor": "Patinadores que gastan rápido el canto interior con ruedas blandas de serie.",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "85A SHR",
+      "discipline": "Freeskate / Urbano / Fitness",
+      "priceRange": "65–85 €/$ (pack 8)",
+      "keySpecs": [
+        "Uretano SHR de alta densidad resistente a la abrasión lateral",
+        "Núcleo Scooped rígido que mantiene el perfil estable bajo carga",
+        "Diámetro 80 mm compatible con la mayoría de guías urbanas",
+        "Estándar 608"
+      ],
+      "pros": [
+        "Se biselan mucho más lento que las ruedas de 80A–82A",
+        "Al rotarlas recuperan enseguida un apoyo limpio",
+        "Excelente relación kilómetros por euro"
+      ],
+      "cons": [
+        "Inversión inicial más alta que un pack básico",
+        "Requiere rotación periódica igualmente para durar al máximo"
+      ],
+      "analysis": "Si sientes que tus ruedas se comen por dentro en apenas tres salidas, es muy probable que estés patinando con uretano demasiado blando (78A–82A) o de baja resiliencia. Dar el salto a unas Rollerblade Hydrogen 80mm 85A no elimina la física del empuje lateral, pero reduce drásticamente la velocidad a la que se deforma el canto interno gracias a su poliuretano SHR de alta densidad.",
+      "queryES": "Rollerblade Hydrogen 80mm 85A ruedas",
+      "queryUS": "Rollerblade Hydrogen 80mm 85A wheels"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biomecanica-del-desgaste-interior",
+      "heading": "Por qué ocurre: la biomecánica del empuje y las frenadas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una bicicleta o un coche que ruedan casi siempre perpendiculares al suelo, el patinador en línea avanza impulsándose lateralmente. Para generar velocidad, inclinas el patín hacia dentro (canto interior) y empujas el asfalto hacia un lado y hacia atrás. Toda esa fuerza recae durante cientos de zancadas sobre la mitad interna de la goma.",
+        "A esto se suman dos hábitos universales: la frenada en cuña (donde ambos patines presionan fuertemente el borde interno) y la frenada en T, en la que el patín trasero se arrastra inclinado sobre su cara interior. Además, si eres principiante o tienes tobillos débiles, es frecuente que los patines se venzan ligeramente hacia dentro (pronación), acelerando todavía más ese biselado."
+      ]
+    },
+    {
+      "id": "como-rotar-ruedas-paso-a-paso",
+      "heading": "La solución principal: rotación cruzada con volteo cada 3 o 4 salidas",
+      "level": 2,
+      "paragraphs": [
+        "No basta con girar la rueda en el mismo sitio; el secreto de la rotación está en intercambiar las ruedas entre el patín izquierdo y el derecho (1↔3 y 2↔4) y, al mismo tiempo, voltear la cara que estaba mirando hacia dentro para que pase a mirar hacia fuera. De este modo, el canto nuevo e intacto pasa a recibir el empuje principal mientras el canto gastado descansa en el lado exterior.",
+        "En patines de 3 ruedas (triskate de 100, 110 o 125 mm), el principio es idéntico: pasa la rueda 1 del pie izquierdo a la 2 del derecho, la 2 a la 3 y la 3 a la 1, siempre volteando la cara impresa hacia el lado contrario al que estaba. Hazlo en cuanto notes visualmente que el borde interno empieza a perder simetría."
+      ],
+      "bullets": [
+        "Frecuencia orientativa: cada 40–60 km o cada 3–5 sesiones urbanas.",
+        "Truco visual: si todas tus ruedas llevan el dibujo hacia fuera el primer día, en la primera rotación deja los dibujos mirando hacia dentro para no perder la cuenta."
+      ]
+    },
+    {
+      "id": "alinear-la-guia-y-corregir-pronacion",
+      "heading": "Cuándo el problema está en la postura o en la guía mal centrada",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que un patín se desgasta muchísimo más por dentro que el otro, o que incluso rotando con disciplina las ruedas se afilan en un par de horas, conviene revisar dos factores mecánicos y técnicos.",
+        "Primero, comprueba si tu bota tiene caña holgada o si estás dejando los cierres superiores demasiado flojos: un tobillo sin soporte cae hacia dentro por gravedad. Segundo, si tus patines tienen guía ajustable lateralmente (como muchos modelos freeskate de bota rígida tipo FR1 o Twister), desplaza la guía 2 o 3 milímetros hacia el lado interior de tu arco plantar. Ese pequeño ajuste coloca las ruedas justo debajo de tu línea de carga real y frena el desgaste prematuro."
+      ],
+      "callout": {
+        "label": "Consejo de Taller",
+        "text": "Al volver a montar las ruedas tras rotarlas, limpia los tornillos con un trapo seco y asegúrate de que los separadores internos queden centrados antes de pasar el eje. Aprieta firme pero sin forzar la rosca de aluminio."
+      }
+    },
+    {
+      "id": "cuando-subir-dureza-de-ruedas",
+      "heading": "El papel del durómetro: ¿estás usando ruedas demasiado blandas?",
+      "level": 2,
+      "paragraphs": [
+        "Muchos patines de fitness económicos montan de serie ruedas de 78A, 80A u 82A. Aunque sobre papel ofrecen más agarre y suavidad, en asfalto urbano y bajo el peso de un adulto de más de 70 kg ese poliuretano blando se deforma en exceso en cada empuje y se lija por dentro a velocidad récord.",
+        "Si pesas más de 70–75 kg o patinas sobre asfalto rugoso, pasar a unas ruedas de 85A–86A SHR con buen núcleo reducirá drásticamente el biselado interior y mantendrá tus patines nivelados durante muchos más kilómetros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo que las ruedas se desgasten solo por dentro?",
+      "answer": "Es totalmente normal hasta cierto punto, porque demuestra que estás empujando con el canto interior al patinar. Solo se vuelve un problema si no las rotas a tiempo y se crea un escalón muy pronunciado que te hace perder equilibrio o estabilidad al ir recto."
+    },
+    {
+      "question": "¿Puedo voltear las ruedas en el mismo patín sin cambiarlas de izquierda a derecha?",
+      "answer": "Puedes hacerlo como solución rápida de emergencia, pero es menos eficaz que la rotación cruzada (1↔3 y 2↔4 entre pies). La razón es que la rueda delantera y la trasera siempre sufren más desgaste por giros y frenadas que las centrales; cruzar posiciones iguala el diámetro de las 8 ruedas."
+    },
+    {
+      "question": "¿En los patines de 4 ruedas (quad) también se desgastan más por dentro?",
+      "answer": "Sí, especialmente las ruedas delanteras interiores y las traseras interiores debido al empuje lateral y a la frenada en T o en arado. En quad también se recomienda rotar las ruedas en diagonal (cambiando de pie y volteando la cara externa hacia dentro si la rueda es simétrica)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-en-linea-calidad-precio",
+    "rollerblade-hydrogen-80mm-85a-analisis-opiniones",
+    "mejores-ruedas-80mm-85a-freeskate-urbano",
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior"
+  ]
+}

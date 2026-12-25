@@ -1,0 +1,212 @@
+{
+  "id": 202,
+  "slug": "cuando-cambiar-ruedas-patines-senales-desgaste",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ruedas-patines-linea",
+  "title": "Cuándo Cambiar las Ruedas de tus Patines: 6 Señales",
+  "metaDescription": "Aprende a medir los milímetros restantes, detectar ruedas cuadradas (flat-spots), grietas en el núcleo o pérdida de agarre antes de arriesgarte a una caída.",
+  "primaryKeyword": "cuando cambiar ruedas patines desgaste",
+  "secondaryKeywords": [
+    "cuando cambiar ruedas patines desgaste amazon",
+    "cuando cambiar ruedas patines desgaste espana",
+    "cuando cambiar ruedas patines desgaste opiniones",
+    "rollerblade supreme 80mm 85a"
+  ],
+  "searchIntentSummary": "Intención informativa y técnica en español para resolver dudas prácticas sobre cuando cambiar ruedas patines desgaste.",
+  "amazonBrandsModels": [
+    "Rollerblade Supreme 80mm 85A",
+    "Sonic Pro Skate Tool"
+  ],
+  "skateSpecBadge": {
+    "diameterMm": "72–110 mm (límite útil ~10–14 mm menos)",
+    "durometer": "80A–88A",
+    "skateType": "Patines en línea y patines de 4 ruedas (quad)",
+    "bearingStandard": "608 (eje 8 mm)",
+    "idealSurface": "Todo tipo de pavimentos urbanos y pista"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1367,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes cambiar las ruedas de tus patines cuando hayan perdido entre 10 y 14 mm de diámetro original (por ejemplo, bajar de 80 mm a menos de 66–68 mm), cuando el uretano esté a menos de 4–5 mm del núcleo plástico, si presentan zonas planas (flat-spots) que vibran al rodar, si el poliuretano se agrieta o despega del núcleo (de-hubbing) o si sientes pérdida súbita de agarre en giros.",
+  "comparisonTable": {
+    "caption": "Guía rápida de límite de desgaste según diámetro original de la rueda",
+    "headers": [
+      "Diámetro original",
+      "Desgaste normal (rotar)",
+      "Zona amarilla (preparar recambio)",
+      "Límite crítico (cambiar ya)"
+    ],
+    "rows": [
+      [
+        "72 mm (infantil / slalom)",
+        "72 → 67 mm",
+        "66 → 63 mm",
+        "≤ 62 mm"
+      ],
+      [
+        "80 mm (freeskate / fitness)",
+        "80 → 73 mm",
+        "72 → 69 mm",
+        "≤ 68 mm"
+      ],
+      [
+        "90 mm (fitness rápido / ruta)",
+        "90 → 82 mm",
+        "81 → 78 mm",
+        "≤ 77 mm"
+      ],
+      [
+        "110 mm (triskate / maratón)",
+        "110 → 100 mm",
+        "99 → 96 mm",
+        "≤ 95 mm"
+      ],
+      [
+        "58–62 mm (quad exterior/pista)",
+        "62 → 57 mm",
+        "56 → 54 mm",
+        "≤ 53 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollerblade Supreme 80mm 85A",
+      "badge": "Recambio Equilibrado Calidad-Precio",
+      "bestFor": "Patinadores urbanos y fitness que buscan renovar sus ruedas de serie con mayor duración y buen agarre.",
+      "diameterOrSize": "80 mm",
+      "durometerOrSpec": "85A",
+      "discipline": "Freeskate / Fitness urbano",
+      "priceRange": "45–60 €/$ (pack 8)",
+      "keySpecs": [
+        "Uretano 85A de desgaste uniforme y buena resistencia al asfalto",
+        "Núcleo robusto de 5 radios compatible con rodamientos 608",
+        "Perfil redondo polivalente para frenadas y giros seguros",
+        "Disponible en packs de 8 unidades para renovar ambos patines"
+      ],
+      "pros": [
+        "Salto claro de durabilidad frente a ruedas blandas de 80A–82A",
+        "Precio más contenido que la gama Hydrogen",
+        "Muy predecibles al frenar en T o en cuña"
+      ],
+      "cons": [
+        "Menor rebote SHR que las Rollerblade Hydrogen",
+        "Algo más lentas en rutas largas de alta velocidad"
+      ],
+      "analysis": "Cuando llega el momento de jubilar el juego original de unos patines de iniciación o fitness, las Rollerblade Supreme 80mm 85A representan una renovación sensata sin disparar el presupuesto. Su compuesto 85A resiste mucho mejor las frenadas en T y las aceras abrasivas que las típicas ruedas de 80A–82A que suelen venir montadas de fábrica. Mantienen un perfil redondo cómodo que filtra bien las juntas de las baldosas y ofrecen un desgaste progresivo si las rotas cada pocas semanas.",
+      "queryES": "Rollerblade Supreme 80mm 85A ruedas",
+      "queryUS": "Rollerblade Supreme 80mm 85A inline wheels"
+    },
+    {
+      "name": "Sonic Pro Skate Tool",
+      "badge": "Herramienta Esencial de Rotación",
+      "bestFor": "Rotar ruedas a tiempo, extraer rodamientos/baleros y alargar la vida útil del juego actual.",
+      "diameterOrSize": "Llave Allen 4 mm + Torx T25",
+      "durometerOrSpec": "Acero endurecido + extractor integrado",
+      "discipline": "Mantenimiento universal",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Punta Allen de 4 mm y Torx T25 para la mayoría de ejes del mercado",
+        "Palanca metálica integrada para sacar rodamientos 608 sin dañar escudos",
+        "Mango ergonómico compacto para llevar en la mochila",
+        "Construcción sólida que no redondea los tornillos de aluminio"
+      ],
+      "pros": [
+        "Permite rotar las 8 ruedas en menos de 10 minutos",
+        "Evita dañar los rodamientos al hacer palanca con destornilladores",
+        "Dura años sin deformarse"
+      ],
+      "cons": [
+        "No incluye llave de vaso para tuercas hexagonales de patines quad",
+        "Algo más cara que una llave Allen genérica de ferretería"
+      ],
+      "analysis": "La diferencia entre cambiar ruedas cada tres meses o estirar un juego casi todo el año suele estar en tener a mano una herramienta cómoda para rotarlas. La Sonic Pro Skate Tool reúne la llave Allen de 4 mm, la punta Torx T25 (muy usada en guías modernas) y un extractor de rodamientos/baleros en una sola pieza ergonómica. Al evitar que tengas que pelearte con llaves cortas que se resbalan y pasan la rosca de los ejes, hace que la rotación periódica deje de dar pereza.",
+      "queryES": "Sonic Pro Skate Tool patines",
+      "queryUS": "Sonic Pro Skate Tool inline"
+    }
+  ],
+  "sections": [
+    {
+      "id": "senal-1-perdida-de-diametro-critica",
+      "heading": "1. Pérdida de diámetro excesiva y cercanía al núcleo",
+      "level": 2,
+      "paragraphs": [
+        "La señal más objetiva para jubilar tus ruedas es medir cuántos milímetros de poliuretano quedan. Una rueda de 80 mm nueva tiene unos 18–20 mm de grosor de uretano alrededor del núcleo plástico; cuando baja de 66–68 mm, apenas quedan 4 o 5 mm de goma amortiguando cada impacto.",
+        "Seguir patinando con tan poco espesor no solo hace que el patín vaya mucho más lento y transmita vibraciones molestas a las rodillas, sino que multiplica el riesgo de que la goma se raje de golpe al pisar una piedra o bajar un bordillo."
+      ]
+    },
+    {
+      "id": "senal-2-desgaste-biselado-sin-remedio",
+      "heading": "2. Desgaste en cuña o biselado que ya no corrige la rotación",
+      "level": 2,
+      "paragraphs": [
+        "Es completamente normal que las ruedas se gasten más por la cara interior debido al empuje lateral. Si rotas tus ruedas con frecuencia, ese desgaste se compensa y la rueda mantiene un perfil utilizable. El problema aparece cuando has dejado pasar demasiados kilómetros sin rotarlas y un lado tiene 5 mm menos de radio que el otro.",
+        "Cuando el perfil está tan inclinado que al voltear la rueda sientes que los patines te tiran hacia fuera o pierdes superficie de contacto al apoyar recto, intentar 'salvarlas' suele ser incómodo e inseguro. Es mejor reemplazar el juego completo o al menos las más afectadas."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si al colocar las 4 ruedas de una guía sobre una mesa plana notas que una o dos bailan sin tocar la superficie, tienes un desgaste desigual severo o un problema de tamaño entre posiciones."
+      }
+    },
+    {
+      "id": "senal-3-flat-spots-y-vibracion",
+      "heading": "3. Zonas planas (flat-spots) y sonido de traqueteo rítmico",
+      "level": 2,
+      "paragraphs": [
+        "Un flat-spot se produce cuando la rueda deja de girar durante una frenada en T mal ejecutada o un derrape prolongado, lijando una pequeña cara plana en un único punto del perímetro. Nada más volver a rodar, lo notarás al instante: escucharás un 'tac-tac-tac' rítmico proporcional a tu velocidad y sentirás una vibración constante en la planta del pie.",
+        "Si el plano es muy leve (1 mm), a veces se redondea solo tras un par de rutas suaves. Pero si la rueda tiene una cara claramente cuadrada que hace perder el equilibrio al frenar o girar, toca sustituir al menos esa rueda (o la pareja equivalente del otro pie)."
+      ]
+    },
+    {
+      "id": "senal-4-grietas-chunking-y-dehubbing",
+      "heading": "4. Grietas, desconchones (chunking) y separación del núcleo (de-hubbing)",
+      "level": 2,
+      "paragraphs": [
+        "Revisa visualmente tus ruedas con buena luz cada dos semanas. Si ves grietas radiales que nacen desde el plástico hacia fuera, trozos de uretano arrancados (chunking) o una línea oscura entre el plástico del núcleo y la goma, estás ante un fallo estructural.",
+        "La separación del núcleo o de-hubbing es especialmente peligrosa: el anillo de poliuretano puede salirse de su asiento en mitad de un giro fuerte y bloquear la rueda en seco. En cuanto detectes holgura o despegue entre el uretano y el núcleo, esa rueda debe ir directamente a la basura."
+      ],
+      "bullets": [
+        "Causa frecuente: guardar patines cerca de radiadores, al sol o en coches cerrados en verano.",
+        "Otra causa habitual: rodar sobre gravilla cortante o vías de tren con ruedas muy blandas."
+      ]
+    },
+    {
+      "id": "senal-5-y-6-perdida-agarre-y-ruedas-cristalizadas",
+      "heading": "5 y 6. Uretano cristalizado por edad y pérdida repentina de agarre",
+      "level": 2,
+      "paragraphs": [
+        "Aunque unos patines hayan estado guardados cinco años en el armario casi sin uso, el poliuretano envejece. Con el paso del tiempo, los plastificantes se degradan, la goma se vuelve amarillenta o reseca y pierde su elasticidad natural (se cristaliza). Al patinar con ruedas viejas cristalizadas notarás que resbalan incluso en asfalto seco y suenan como plástico duro.",
+        "Del mismo modo, si notas que en curvas habituales donde antes ibas firme ahora la rueda trasera desliza sin aviso, revisa tanto el desgaste del perfil como la elasticidad de la goma presionando con la uña: si deja marca permanente o se desmorona, pide un juego nuevo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que cambiar las 8 ruedas a la vez o puedo cambiar solo las más gastadas?",
+      "answer": "Lo ideal es cambiar las 8 ruedas a la vez para mantener exactamente el mismo diámetro, dureza y agarre en ambos pies. Si una sola rueda sufrió un flat-spot o un fallo estando el resto casi nuevas, puedes cambiar solo esa pareja (una por patín en la misma posición) por el mismo modelo exacto."
+    },
+    {
+      "question": "¿Cuántos kilómetros duran unas ruedas de patines en línea?",
+      "answer": "Depende muchísimo de tu peso, del asfalto y de cómo frenes. Unas ruedas básicas de 80A–82A usadas frenando en T pueden durar apenas 150–250 km. Unas buenas ruedas SHR de 85A–86A bien rotadas superan con facilidad los 600–1.000 km antes de bajar al límite crítico."
+    },
+    {
+      "question": "¿En los patines de 4 ruedas (quad) también se cambian al perder 10 mm?",
+      "answer": "En quad el límite suele ser algo menor porque muchas ruedas tienen un núcleo más ancho o menor espesor útil de goma. Además, como son ruedas planas de 32–38 mm de ancho, suelen jubilarse antes por 'coning' (desgaste cónico que las vuelve inestables) o por grietas en los labios exteriores que por llegar al núcleo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ruedas-patines-en-linea-calidad-precio",
+    "rollerblade-hydrogen-80mm-85a-analisis-opiniones",
+    "mejores-ruedas-80mm-85a-freeskate-urbano",
+    "mejores-ruedas-patines-4-ruedas-quad-exterior-interior"
+  ]
+}
